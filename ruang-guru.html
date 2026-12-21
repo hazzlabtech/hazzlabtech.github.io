@@ -1,0 +1,200 @@
+<!doctype html>
+<!-- @file: ruang-guru.html -->
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Ruang guru</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%93%97%3C/text%3E%3C/svg%3E">
+<style>
+:root{color-scheme:light dark;--r:14px;--paper:#faf6ec;--grid:rgba(14,110,110,.07);--ink:#1b2430;--soft:#4d5868;--line:#d6cfbb;--card:#fff;--acc:hsl(176 75% 24%);--accw:hsl(176 50% 91%);--on:#fff;--bad:#b4400c;
+  --f:"Lexend","Segoe UI",system-ui,sans-serif;--fd:"Bricolage Grotesque","Trebuchet MS",var(--f)}
+@media(prefers-color-scheme:dark){:root{--paper:#17221f;--grid:rgba(255,255,255,.04);--ink:#edf1e9;--soft:#b6c1ba;--line:#3a4a43;--card:#22302b;--acc:hsl(176 70% 72%);--accw:hsl(176 25% 22%);--on:#0f1d17;--bad:#ffa57d}}
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;min-height:100dvh;background:var(--paper) linear-gradient(var(--grid) 1px,transparent 1px) 0 0/32px 32px;color:var(--ink);font:clamp(16px,.8vw + 11px,23px)/1.5 var(--f)}
+h1,h2,h3,p{margin:0}h1,h2,h3{font-family:var(--fd);line-height:1.1;text-wrap:balance}h1{font-size:clamp(1.7em,4vw,3em)}h2{font-size:1.4em}
+button,input,select,textarea{font:inherit;color:inherit}:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+#app{max-width:1400px;margin:auto;padding:20px clamp(14px,3vw,40px) 40px;display:grid;gap:1.1em}
+.atas{display:flex;flex-wrap:wrap;gap:.6em;align-items:center}.atas>:first-child{margin-right:auto}
+.aksi{display:flex;flex-wrap:wrap;gap:.6em;align-items:center}.soft{color:var(--soft)}
+.btn{border:2px solid var(--acc);background:var(--acc);color:var(--on);border-radius:var(--r);padding:.55em 1.1em;font-weight:600;cursor:pointer;min-height:44px}
+.btn.o{background:transparent;color:var(--acc)}.btn.besar{font-size:1.25em;padding:.7em 1.3em}.btn.bhy{background:transparent;color:var(--bad);border-color:var(--bad)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:.8em}
+.kartu{background:var(--card);border:2px solid var(--line);border-radius:var(--r);padding:1em 1.2em;text-align:left;display:grid;gap:.35em;align-content:start}
+button.kartu{cursor:pointer}a.kartu{color:inherit;text-decoration:none}button.kartu:hover,a.kartu:hover{border-color:var(--acc)}.kini{border-color:var(--acc);background:var(--accw)}.kartu b{font:800 1.5em/1.1 var(--fd)}
+.tag{justify-self:start;background:var(--acc);color:var(--on);border-radius:99px;padding:.1em .8em;font-size:.8em;font-weight:600}
+.posisi{font-size:1.3em}.soal{margin:0;padding:0;list-style:none;display:grid;gap:.8em;counter-reset:n}
+.soal li{counter-increment:n;background:var(--card);border:2px solid var(--line);border-radius:var(--r);padding:.8em 1.1em;font-size:clamp(1.15em,2vw,1.5em);line-height:1.4}
+.soal li::before{content:counter(n) ". ";font-weight:800;color:var(--acc)}.soal strong{display:block;color:var(--acc);margin-top:.3em}
+dialog{width:min(680px,94vw);max-height:92dvh;border:2px solid var(--ink);border-radius:16px;background:var(--paper);color:var(--ink);padding:20px 22px}
+dialog:modal{overscroll-behavior:contain}dialog::backdrop{background:rgba(20,28,38,.6);overflow:hidden;overscroll-behavior:contain}
+dialog h1{font-size:1.5em}form{display:grid;gap:.9em;margin-top:.9em}label.f,fieldset{display:grid;gap:.3em}fieldset{border:0;margin:0;padding:0}legend{padding:0;margin-bottom:.3em}
+input[type=text],select,textarea{width:100%;background:var(--card);border:2px solid var(--line);border-radius:10px;padding:.45em .7em;min-height:44px}
+.cek{display:flex;gap:.6em;align-items:center;min-height:40px}.cek input{width:1.3em;height:1.3em;accent-color:var(--acc)}
+.jd{display:grid;grid-template-columns:2fr 1fr 1fr auto;gap:.5em;align-items:end}.riw{margin:0;padding-left:1.2em;display:grid;gap:.5em}.riw:empty{display:none}
+.psn{border-left:5px solid var(--bad);padding:.5em .9em;background:var(--card)}
+</style>
+</head>
+<body>
+<main id="app"></main>
+
+<dialog id="d-kelas" aria-labelledby="jk"><h1 id="jk">Kelas</h1>
+  <form id="f-kelas">
+    <label class="f">Nama kelas <input type="text" name="nama" required maxlength="20" placeholder="mis. IX A" autofocus></label>
+    <label class="f">Mapel <select name="mt"><option value="Matematika|VIII">Matematika kelas VIII</option><option value="Matematika|IX">Matematika kelas IX</option><option value="Informatika|IX">Informatika kelas IX</option></select></label>
+    <fieldset><legend>Jadwal (boleh dikosongkan)</legend><div id="jadwal" style="display:grid;gap:.5em"></div><div><button type="button" class="btn o" id="b-jadwal">+ Tambah jadwal</button></div></fieldset>
+    <div class="aksi"><button class="btn">Simpan</button><button type="button" class="btn o" data-tutup>Batal</button></div>
+  </form></dialog>
+
+<dialog id="d-tutup" aria-labelledby="jt"><h1 id="jt">Akhiri pertemuan</h1>
+  <form id="f-tutup">
+    <label class="f" id="w-slide">Pertemuan berikutnya mulai dari <select name="slide"></select></label>
+    <label class="cek"><input type="checkbox" name="selesai"> Materi ini sudah selesai</label>
+    <fieldset><legend>Perlu diulang (boleh kosong)</legend><div id="tp"></div></fieldset>
+    <label class="f">Catatan satu kalimat (boleh kosong) <input type="text" name="catatan" maxlength="200" autocomplete="off"></label>
+    <div class="aksi"><button class="btn" autofocus>Simpan</button><button type="button" class="btn o" data-tutup>Batal</button></div>
+  </form></dialog>
+
+<dialog id="d-guru" aria-labelledby="jg"><h1 id="jg">Catatan guru</h1><div id="isi-guru" style="display:grid;gap:.9em;margin-top:.9em"></div></dialog>
+<input type="file" id="berkas" accept="application/json,.json" hidden aria-label="Pilih berkas cadangan">
+
+<script src="materi.js"></script>
+<script>
+"use strict";
+const KUNCI = 'papan-kelas:v1', POS = (k, m) => `papan-posisi:${k}:${m}`;
+const HARI = ['Ahad', 'Senin', 'Selasa', 'Rabu', 'Kamis', 'Jumat', 'Sabtu'], HARI_SEKOLAH = [6, 0, 1, 2, 3, 4];
+/* Jam pelajaran 1 sampai 9: [mulai, selesai] dalam menit sejak 00.00 */
+const JAM = ['07.20-07.55', '07.55-08.30', '08.30-09.05', '09.05-09.40', '10.10-10.45', '10.45-11.20', '11.20-11.55', '11.55-12.30', '12.30-13.05']
+  .map(s => s.split('-').map(x => { const [j, m] = x.split('.'); return j * 60 + +m; }));
+const $ = s => document.querySelector(s);
+/* Pembuat elemen. Teks selalu masuk lewat textContent, jadi isian guru tidak pernah dibaca sebagai HTML. */
+const h = (tag, p = {}, ...anak) => { const e = document.createElement(tag); for (const [k, v] of Object.entries(p)) k.startsWith('on') ? e[k] = v : k in e ? e[k] = v : e.setAttribute(k, v); e.append(...anak.flat().filter(x => x != null && x !== false)); return e; };
+const baca = k => { try { return JSON.parse(localStorage.getItem(k)); } catch { return null; } };
+let galat = '';
+const tulis = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); galat = ''; return true; } catch { galat = 'Data tidak bisa disimpan di browser ini. Periksa apakah mode samaran sedang aktif.'; return false; } };
+const sah = d => d && Array.isArray(d.kelas) && d.kelas.every(k => k && typeof k.id === 'string' && typeof k.nama === 'string' && Array.isArray(k.selesai) && Array.isArray(k.riwayat) && Array.isArray(k.jadwal));
+let D = baca(KUNCI); if (!sah(D)) D = { kelas: [] };
+const simpan = () => tulis(KUNCI, D);
+
+const daftar = k => MATERI.filter(m => m.mapel === k.mapel && m.tingkat === k.tingkat);
+const kini = k => daftar(k).find(m => !k.selesai.includes(m.id));
+const posisi = (k, m) => m && baca(POS(k.id, m.id));
+const tgl = t => new Date(t).toLocaleDateString('id-ID', { day: 'numeric', month: 'long' });
+function sedang(k, d = new Date()) { const m = d.getHours() * 60 + d.getMinutes(); return k.jadwal.some(j => j.hari === d.getDay() && m >= JAM[j.mulai - 1][0] - 5 && m < JAM[j.selesai - 1][1]); }
+
+/* ---------- Beranda ---------- */
+function beranda() {
+  const urut = [...D.kelas].sort((a, b) => sedang(b) - sedang(a) || a.nama.localeCompare(b.nama, 'id', { numeric: true }));
+  $('#app').replaceChildren(...[
+    h('header', { className: 'atas' }, h('div', {}, h('a', { href: 'index.html', style: 'color:var(--acc)' }, 'Ke halaman depan'), h('h1', {}, D.kelas.length ? 'Masuk kelas mana?' : 'Ruang guru')), h('button', { className: 'btn o', onclick: () => formKelas() }, '+ Tambah kelas')),
+    galat && h('p', { className: 'psn', role: 'alert' }, galat),
+    urut.length ? h('div', { className: 'grid' }, urut.map(k => { const m = kini(k), p = posisi(k, m), s = sedang(k);
+      return h('button', { className: 'kartu' + (s ? ' kini' : ''), onclick: () => { location.hash = 'kelas=' + k.id; } }, s && h('span', { className: 'tag' }, 'Jam ini'), h('b', {}, k.nama), h('span', {}, k.mapel),
+        h('span', { className: 'soft' }, m ? m.judul + (p ? ` · slide ${p.slide} dari ${p.daftar.length}` : ' · belum mulai') : 'Materi berikutnya belum diisi')); }))
+      : h('p', { className: 'kartu' }, 'Belum ada kelas di laptop ini. Catatan kelas hanya tersimpan di browser yang dipakai mengajar. Tekan "+ Tambah kelas" untuk memulai.'),
+    h('div', { className: 'aksi' }, h('button', { className: 'btn o', onclick: unduh }, 'Unduh cadangan'), h('button', { className: 'btn o', onclick: () => $('#berkas').click() }, 'Pulihkan cadangan'))
+  ].filter(Boolean));
+}
+
+/* ---------- Halaman kelas (aman dilihat siswa) ---------- */
+function halaman(k) {
+  const m = kini(k), p = posisi(k, m);
+  const mulai = m && m.url ? h('button', { className: 'btn besar', onclick: () => { location.href = `${m.url}?kelas=${encodeURIComponent(k.id)}#${p ? p.slide : 1}`; } }, p ? 'Lanjutkan materi →' : 'Mulai materi →') : null;
+  $('#app').replaceChildren(
+    h('header', { className: 'atas' }, h('h1', {}, `${k.nama} · ${k.mapel}`), h('button', { className: 'btn o', onclick: () => { location.hash = ''; } }, '← Semua kelas'), h('button', { className: 'btn o', onclick: () => panelGuru(k) }, 'Guru')),
+    h('section', { className: 'kartu posisi' }, m ? [h('h2', {}, m.judul), h('p', {}, p ? `Hari ini kita lanjut dari: ${p.daftar[p.slide - 1]}` : 'Hari ini kita mulai materi baru.')] : h('p', {}, 'Materi berikutnya belum diisi di materi.js.')),
+    h('div', { className: 'aksi' }, h('button', { className: 'btn besar o', onclick: () => pembuka(k) }, 'Soal pembuka'), mulai, m && h('button', { className: 'btn besar o', onclick: () => formTutup(k) }, 'Akhiri pertemuan')),
+    h('section', { id: 'pembuka', 'aria-live': 'polite' }));
+}
+
+/* Tiga soal: satu dari tujuan yang ditandai "perlu diulang", satu dari materi sekarang, satu dari materi lama. Kekurangannya diisi dari sisa soal. */
+function pilihSoal(k) {
+  const m = kini(k), p = posisi(k, m), acak = a => a.map(x => [Math.random(), x]).sort((x, y) => x[0] - y[0]).map(x => x[1]);
+  const akhir = k.riwayat.at(-1);
+  const baru = m && p ? m.soal.filter(s => s.sesudah < p.slide).map(s => ({ ...s, m: m.id })) : [];
+  const lama = daftar(k).filter(x => k.selesai.includes(x.id)).flatMap(x => x.soal.map(s => ({ ...s, m: x.id })));
+  const semua = [...baru, ...lama], ulang = akhir ? semua.filter(s => s.m === akhir.materi && akhir.ulang.includes(s.tp)) : [], hasil = [];
+  for (const grup of [ulang, baru, lama, semua, semua, semua]) { if (hasil.length === 3) break; const s = acak(grup).find(x => !hasil.some(y => y.t === x.t)); if (s) hasil.push(s); }
+  return hasil;
+}
+function pembuka(k) {
+  const q = pilihSoal(k), w = $('#pembuka');
+  if (!q.length) { w.replaceChildren(h('p', { className: 'kartu' }, 'Belum ada soal pembuka, karena belum ada bagian materi yang selesai dibahas.')); return; }
+  const li = q.map(s => h('li', {}, s.t)), b = h('button', { className: 'btn', onclick: () => { li.forEach((e, i) => e.append(h('strong', {}, q[i].j))); b.remove(); } }, 'Tampilkan jawaban');
+  w.replaceChildren(h('div', { style: 'display:grid;gap:.8em' }, h('h2', {}, 'Kerjakan di buku, tanpa membuka catatan'), h('ol', { className: 'soal' }, li), h('div', { className: 'aksi' }, b, h('button', { className: 'btn o', onclick: () => pembuka(k) }, 'Ganti soal'))));
+}
+
+/* ---------- Akhiri pertemuan ---------- */
+let aktif = null;
+function formTutup(k) {
+  const m = kini(k), p = posisi(k, m), f = $('#f-tutup'); if (!m) return; aktif = k; f.reset();
+  $('#w-slide').hidden = !p;
+  f.slide.replaceChildren(...(p ? p.daftar.map((t, i) => h('option', { value: i + 1 }, `${i + 1}. ${t}`)) : [])); if (p) f.slide.value = p.slide;
+  $('#tp').replaceChildren(...m.tp.map((t, i) => h('label', { className: 'cek' }, h('input', { type: 'checkbox', name: 'ulang', value: i }), t)));
+  $('#d-tutup').showModal();
+}
+$('#f-tutup').onsubmit = e => {
+  e.preventDefault(); const f = e.target, k = aktif, m = kini(k), p = posisi(k, m);
+  if (p) { p.slide = +f.slide.value; tulis(POS(k.id, m.id), p); }
+  k.riwayat.push({ tgl: Date.now(), materi: m.id, judul: m.judul, slide: p ? p.slide : null, bagian: p ? p.daftar[p.slide - 1] : '', selesai: f.selesai.checked, ulang: [...f.querySelectorAll('[name=ulang]:checked')].map(x => +x.value), catatan: f.catatan.value.trim() });
+  if (f.selesai.checked) k.selesai.push(m.id);
+  simpan(); $('#d-tutup').close(); rute();
+};
+
+/* ---------- Panel guru ---------- */
+function panelGuru(k) {
+  const nama = r => { const m = MATERI.find(x => x.id === r.materi); return r.ulang.map(i => m?.tp[i]).filter(Boolean).join(', '); };
+  let yakin = false;
+  const hapus = h('button', { className: 'btn bhy', onclick: () => { if (!yakin) { yakin = true; hapus.textContent = 'Tekan sekali lagi untuk menghapus'; return; }
+    MATERI.forEach(m => { try { localStorage.removeItem(POS(k.id, m.id)); } catch { /* penyimpanan diblokir */ } }); D.kelas = D.kelas.filter(x => x !== k); simpan(); $('#d-guru').close(); location.hash = ''; } }, 'Hapus kelas');
+  $('#isi-guru').replaceChildren(h('p', { className: 'soft' }, 'Panel ini ikut terlihat bila layar laptop sedang ditampilkan di proyektor.'),
+    k.riwayat.length ? h('ol', { className: 'riw' }, [...k.riwayat].reverse().map(r => h('li', { value: k.riwayat.indexOf(r) + 1 }, h('b', {}, tgl(r.tgl)), `: ${r.judul}${r.selesai ? ', selesai' : r.bagian ? `, sampai "${r.bagian}"` : ''}.`, r.ulang.length ? ` Perlu diulang: ${nama(r)}.` : '', r.catatan ? ` ${r.catatan}` : ''))) : h('p', {}, 'Belum ada pertemuan yang dicatat.'),
+    h('div', { className: 'aksi' }, h('button', { className: 'btn', autofocus: true, onclick: () => $('#d-guru').close() }, 'Tutup'), h('button', { className: 'btn o', onclick: () => { $('#d-guru').close(); formKelas(k); } }, 'Ubah kelas'), hapus));
+  $('#d-guru').showModal();
+}
+
+/* ---------- Tambah / ubah kelas ---------- */
+function barisJadwal(j = { hari: 6, mulai: 1, selesai: 2 }) {
+  const pilih = (n, o, v) => h('select', { name: n, 'aria-label': { hari: 'Hari', mulai: 'Mulai jam ke', selesai: 'Sampai jam ke' }[n] }, o.map(([a, b]) => h('option', { value: a, selected: a === v }, b)));
+  const jam = JAM.map((_, i) => [i + 1, 'Jam ' + (i + 1)]), r = h('div', { className: 'jd' }, pilih('hari', HARI_SEKOLAH.map(i => [i, HARI[i]]), j.hari), pilih('mulai', jam, j.mulai), pilih('selesai', jam, j.selesai), h('button', { type: 'button', className: 'btn o', 'aria-label': 'Hapus jadwal ini', onclick: () => r.remove() }, '✕'));
+  $('#jadwal').append(r);
+}
+$('#b-jadwal').onclick = () => barisJadwal();
+function formKelas(k) { const f = $('#f-kelas'); aktif = k || null; f.reset(); $('#jadwal').replaceChildren(); $('#jk').textContent = k ? 'Ubah kelas' : 'Tambah kelas';
+  if (k) { f.nama.value = k.nama; f.mt.value = k.mapel + '|' + k.tingkat; k.jadwal.forEach(barisJadwal); } $('#d-kelas').showModal(); }
+$('#f-kelas').onsubmit = e => {
+  e.preventDefault(); const f = e.target, [mapel, tingkat] = f.mt.value.split('|'), nama = f.nama.value.trim(); if (!nama) return;
+  const jadwal = [...$('#jadwal').children].map(r => { const [a, b, c] = [...r.querySelectorAll('select')].map(x => +x.value); return { hari: a, mulai: Math.min(b, c), selesai: Math.max(b, c) }; });
+  if (aktif) Object.assign(aktif, { nama, mapel, tingkat, jadwal });
+  else D.kelas.push({ id: Date.now().toString(36), nama, mapel, tingkat, jadwal, selesai: [], riwayat: [] });
+  simpan(); $('#d-kelas').close(); rute();
+};
+document.querySelectorAll('[data-tutup]').forEach(b => { b.onclick = () => b.closest('dialog').close(); });
+
+/* ---------- Cadangan ---------- */
+function unduh() {
+  const posisiSemua = {}; D.kelas.forEach(k => MATERI.forEach(m => { const p = posisi(k, m); if (p) posisiSemua[POS(k.id, m.id)] = p; }));
+  const a = h('a', { href: URL.createObjectURL(new Blob([JSON.stringify({ ...D, posisi: posisiSemua }, null, 1)], { type: 'application/json' })), download: `cadangan-papan-kelas-${new Date().toLocaleDateString('sv-SE')}.json` });
+  a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+}
+$('#berkas').onchange = async e => {
+  const file = e.target.files[0]; e.target.value = ''; if (!file) return; let d = null; try { d = JSON.parse(await file.text()); } catch { /* ditangani di bawah */ }
+  if (!sah(d)) { galat = 'Berkas itu bukan cadangan Papan Kelas. Data yang ada tidak diubah.'; beranda(); return; }
+  if (D.kelas.length) unduh();                       // data lama diunduh dulu sebelum diganti
+  for (const [k, v] of Object.entries(d.posisi || {})) if (k.startsWith('papan-posisi:') && Array.isArray(v?.daftar)) tulis(k, v);
+  D = { kelas: d.kelas }; simpan(); rute();
+};
+
+/* ---------- Rute: #kelas=ID, #tutup=ID ---------- */
+function rute() {
+  const [a, id] = location.hash.slice(1).split('='), k = D.kelas.find(x => x.id === id);
+  if (!k) { beranda(); return; } halaman(k);
+  if (a === 'tutup') { history.replaceState(null, '', '#kelas=' + id); formTutup(k); }
+}
+addEventListener('hashchange', rute); addEventListener('pageshow', e => { if (e.persisted) rute(); });
+setInterval(() => { if (!location.hash.includes('=') && !$('dialog[open]')) beranda(); }, 60000);
+rute();
+</script>
+</body>
+</html>

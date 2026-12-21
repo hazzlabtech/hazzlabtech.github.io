@@ -1,0 +1,43 @@
+/* @file: materi.js
+   URUTAN MATERI. Tiap kelas mengikuti daftar ini dari atas ke bawah, sesuai mapel dan tingkatnya.
+   id    : sama dengan CONFIG.id di isi.js materi itu, dan jangan diubah lagi setelah dipakai
+   url   : alamat slide; kosongkan ('') bila materi belum punya slide
+   ringkas : satu kalimat untuk halaman depan
+   tp    : tujuan pembelajaran singkat, dipakai untuk menandai "perlu diulang"
+   soal  : soal pembuka. t = soal, j = jawaban, tp = nomor tujuan (mulai 0),
+           sesudah = soal baru muncul setelah kelas melewati slide nomor ini */
+const MATERI = [
+  {
+    id: 'plsv', mapel: 'Matematika', tingkat: 'VIII', judul: 'Persamaan Linear Satu Variabel', url: 'plsv/index.html',
+    ringkas: 'Mencari isi kardus jeruk yang tertutup dengan timbangan, lalu menemukan cara menyelesaikan persamaan.',
+    tp: ['Arti variabel dan penyelesaian', 'Langkah menyelesaikan persamaan', 'Soal cerita'],
+    soal: [
+      { tp: 0, sesudah: 6, t: 'Dua kardus jeruk yang isinya sama dan 3 jeruk lepas seimbang dengan 13 jeruk. Berapa isi satu kardus?', j: '5 jeruk, karena 2 × 5 + 3 = 13' },
+      { tp: 0, sesudah: 7, t: 'Pada 4x + 7, mana koefisien dan mana konstantanya?', j: 'Koefisien 4, konstanta 7' },
+      { tp: 0, sesudah: 7, t: 'Apakah x = 3 penyelesaian dari 5x − 4 = 11? Jelaskan.', j: 'Ya, karena 5 × 3 − 4 = 11' },
+      { tp: 1, sesudah: 8, t: 'Neraca seimbang. Dua jeruk diambil dari piringan kiri saja. Apa yang terjadi, dan bagaimana membuatnya seimbang lagi?', j: 'Neraca miring ke kanan. Ambil juga dua jeruk dari piringan kanan.' },
+      { tp: 1, sesudah: 9, t: 'Selesaikan 3x + 4 = 19.', j: 'x = 5' },
+      { tp: 1, sesudah: 10, t: 'Selesaikan 6x − 5 = 2x + 7, lalu periksa jawabannya.', j: 'x = 3. Kiri: 18 − 5 = 13. Kanan: 6 + 7 = 13.' },
+      { tp: 1, sesudah: 11, t: 'Selesaikan 3(x + 2) = x + 12.', j: 'x = 3' },
+      { tp: 1, sesudah: 12, t: 'Benar atau salah: 4(x + 2) sama dengan 4x + 2?', j: 'Salah. 4(x + 2) = 4x + 8' },
+      { tp: 2, sesudah: 19, t: 'Lima bungkus permen yang isinya sama dan 4 permen lepas berjumlah 49. Tulis persamaannya, lalu cari isi satu bungkus.', j: '5x + 4 = 49, jadi x = 9 permen' }
+    ]
+  },
+  {
+    id: 'translasi', mapel: 'Matematika', tingkat: 'IX', judul: 'Translasi (Pergeseran)', url: 'translasi/index.html',
+    ringkas: 'Memindahkan titik, garis, dan bangun datar pada bidang Kartesius, mulai dari lemari yang digeser di lantai kelas.',
+    tp: ['Bayangan titik', 'Bayangan garis dan bangun datar', 'Soal cerita'],
+    soal: [
+      { tp: 0, sesudah: 6, t: 'Titik A(2, 5) ditranslasi oleh T(3, −1). Tentukan A′.', j: 'A′(5, 4)' },
+      { tp: 0, sesudah: 6, t: 'Titik P(−4, 1) ditranslasi oleh T(6, 2). Tentukan P′.', j: 'P′(2, 3)' },
+      { tp: 0, sesudah: 6, t: 'T(−2, 5) menggeser titik ke arah mana, dan berapa satuan?', j: '2 satuan ke kiri dan 5 satuan ke atas' },
+      { tp: 0, sesudah: 7, t: 'Apa beda objek dan bayangan pada translasi?', j: 'Objek: sebelum digeser. Bayangan: hasil setelah digeser.' },
+      { tp: 1, sesudah: 8, t: 'Sebuah segitiga digeser. Apa yang berubah, dan apa yang tetap?', j: 'Letaknya berubah. Bentuk, ukuran, dan arah hadapnya tetap.' },
+      { tp: 0, sesudah: 9, t: 'B(1, 4) berpindah ke B′(−2, 6). Tentukan translasinya.', j: 'T(−3, 2)' },
+      { tp: 0, sesudah: 9, t: 'C′(5, 0) adalah bayangan titik C oleh T(2, −3). Tentukan C.', j: 'C(3, 3)' },
+      { tp: 2, sesudah: 9, t: 'Pada sebuah denah, Ali berjalan dari (−2, 3) ke (4, −1). Tulis perpindahannya sebagai translasi.', j: 'T(6, −4)' },
+      { tp: 1, sesudah: 10, t: 'Segitiga K(0, 0), L(4, 0), M(0, 3) ditranslasi oleh T(−1, 2). Tentukan bayangannya.', j: 'K′(−1, 2), L′(3, 2), M′(−1, 5)' },
+      { tp: 1, sesudah: 13, t: 'Untuk menggambar bayangan sebuah garis, paling sedikit berapa titik yang perlu digeser?', j: 'Dua titik' }
+    ]
+  }
+];

@@ -1,0 +1,138 @@
+<!doctype html>
+<!-- @file: index.html (halaman depan untuk umum). Daftar materi diambil dari materi.js. -->
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Belajar bersama Pak Hazz | MTs An-Nawawi 01 Berjan</title>
+<meta name="description" content="Media belajar Matematika dan Informatika dari Pak Hazz untuk siswa MTs An-Nawawi 01 Berjan.">
+<meta property="og:title" content="Belajar bersama Pak Hazz">
+<meta property="og:description" content="Media belajar Matematika dan Informatika untuk siswa MTs An-Nawawi 01 Berjan.">
+<meta property="og:url" content="https://hazzlabtech.github.io/">
+<meta name="theme-color" content="#0b4f4a">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230b4f4a'/%3E%3Cpath d='M7 25V9l14 16z' fill='%23ffc145'/%3E%3C/svg%3E">
+<link rel="preload" href="font-judul.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:Bricolage;src:url(font-judul.woff2) format("woff2");font-weight:200 800;font-display:swap}
+@font-face{font-family:Lexend;src:url(font-isi.woff2) format("woff2");font-weight:100 900;font-display:swap}
+:root{color-scheme:light dark;--papan:#0b4f4a;--papan2:#0f625c;--kapur:#effaf6;--kapur2:#b9d9d2;--kuning:#ffc145;
+  --dasar:#fff;--tinta:#10302d;--redup:#4b6864;--garis:#c9dcd8;--aksen:#0b6a62;--tepi:clamp(20px,5vw,80px)}
+@media(prefers-color-scheme:dark){:root{--dasar:#0d1f1d;--tinta:#e7f3f0;--redup:#a3bdb8;--garis:#29443f;--aksen:#74d3c6}}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.bayangan{transition:none!important}}
+body{margin:0;background:var(--dasar);color:var(--tinta);font:400 1.0625rem/1.65 Lexend,"Segoe UI",system-ui,sans-serif}
+h1,h2,h3,p,ul,ol{margin:0;padding:0}ul,ol{list-style:none}
+h1,h2,h3{font-family:Bricolage,"Trebuchet MS",sans-serif;font-weight:700;letter-spacing:-.02em;text-wrap:balance}
+a{color:inherit}:focus-visible{outline:3px solid var(--kuning);outline-offset:4px;border-radius:4px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+/* Papan */
+.papan{background:var(--papan);color:var(--kapur)}
+.nav{display:flex;flex-wrap:wrap;gap:.3em 1.8em;align-items:center;padding:18px var(--tepi)}
+.nav a{text-decoration:none;padding:.5em 0}.nav a:hover{text-decoration:underline;text-underline-offset:.3em}
+.nav .nama{font:700 1.35rem Bricolage,sans-serif;margin-right:auto}
+.hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,4vw,64px);align-items:center;padding:clamp(12px,2vw,28px) var(--tepi) clamp(36px,5vw,64px)}
+h1{font-size:clamp(2.7rem,6.2vw,5.6rem);line-height:.98;font-weight:800;letter-spacing:-.035em}
+.hero .isi{display:grid;gap:1.5rem;justify-items:start}.hero .isi p{max-width:38ch;font-size:1.15rem;color:var(--kapur2)}
+.tombol{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:.5em 1.5em;background:var(--kuning);color:#16302d;font:600 1.1rem Lexend,sans-serif;text-decoration:none;border:0;border-radius:8px;cursor:pointer}
+.tombol:hover{background:#ffd27a}
+.bidang{display:block;width:100%;height:auto;max-height:min(62vh,600px);overflow:visible}
+.petak{stroke:var(--kapur);stroke-opacity:.13}.sumbu{stroke:var(--kapur);stroke-opacity:.7;stroke-width:1.6}
+.bidang text{fill:var(--kapur2);font:400 12px Lexend,sans-serif}.bidang .ttk{fill:var(--kapur);font-weight:600;font-size:17px}
+.asal{fill:none;stroke:var(--kapur);stroke-width:2;stroke-dasharray:6 5}
+.bayangan{cursor:grab;touch-action:none;-webkit-user-select:none;user-select:none;transition:transform .18s ease-out;outline:none}
+.bayangan.geser{cursor:grabbing}.bayangan polygon{fill:var(--kuning);fill-opacity:.9;stroke:var(--kuning);stroke-width:3;stroke-linejoin:round}
+.bayangan .ttk{fill:#16302d;font-size:15px}.bayangan:focus-visible polygon{stroke:#fff;stroke-width:5}
+.soal{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;margin-top:14px}
+.soal>p{flex:1 1 17em;min-height:3.3em}.soal b{font-weight:600;color:var(--kuning)}
+.arah{display:flex;gap:6px}.arah button,.baru{min-width:46px;min-height:46px;background:var(--papan2);color:var(--kapur);border:1px solid var(--kapur2);border-radius:8px;font:500 1.05rem Lexend,sans-serif;cursor:pointer}
+.arah button:hover,.baru:hover{background:#17766f}.baru{padding:0 1em}
+/* Isi */
+section.lebar{padding:clamp(56px,8vw,112px) var(--tepi)}h2{font-size:clamp(2rem,4vw,3.2rem);line-height:1.05}
+.mapel{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:8px clamp(24px,4vw,64px);padding:clamp(22px,3vw,36px) 0;border-top:1px solid var(--garis)}
+#daftar{margin-top:clamp(28px,4vw,52px);border-bottom:1px solid var(--garis)}
+.mapel h3{font-size:1.4rem;line-height:1.3}.mapel ul{display:grid;gap:28px}.mapel .kosong{color:var(--redup)}
+.mapel a{display:inline-block;font:700 clamp(1.7rem,3vw,2.5rem)/1.1 Bricolage,sans-serif;letter-spacing:-.02em;color:var(--aksen);text-decoration-thickness:2px;text-underline-offset:.16em}
+.mapel a:hover{text-decoration-thickness:5px}.mapel li p{margin-top:.6rem;max-width:56ch;color:var(--redup)}
+.cara{background:var(--kuning);color:#16302d}
+.cara ol{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:36px clamp(28px,4vw,64px);margin-top:clamp(28px,4vw,52px)}
+.cara h3{font-size:clamp(2rem,3.4vw,2.8rem);line-height:1}.cara li p{margin-top:.7rem;max-width:36ch}.cara .arti{font-weight:600}
+footer{display:flex;flex-wrap:wrap;gap:20px 48px;align-items:end;padding:clamp(36px,5vw,60px) var(--tepi)}footer div{margin-right:auto}footer b{font:700 1.5rem Bricolage,sans-serif}footer p{color:var(--kapur2)}
+@media(max-width:900px){.hero{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:620px){.bidang text{font-size:19px}.bidang .ttk{font-size:26px}.bayangan .ttk{font-size:21px}.mapel{grid-template-columns:minmax(0,1fr)}.nav{gap:0 1.3em}.nav .nama{flex-basis:100%}}
+</style>
+</head>
+<body>
+<div class="papan">
+  <header><nav class="nav" aria-label="Utama"><a class="nama" href="#atas">Pak Hazz</a><a href="#materi">Materi</a><a href="#cara">Cara belajar</a><a href="ruang-guru.html">Ruang guru</a></nav></header>
+  <main id="atas" class="hero">
+    <div class="isi">
+      <h1>Coba dulu, rumusnya menyusul.</h1>
+      <p>Media belajar Matematika dan Informatika untuk siswa MTs <span style="white-space:nowrap">An-Nawawi</span> 01 Berjan. Siapkan kertas dan pensil, lalu pilih materinya.</p>
+      <a class="tombol" href="#materi">Pilih materi</a>
+    </div>
+    <div>
+      <svg class="bidang" id="bidang" viewBox="-12 -12 664 472" role="group" aria-label="Bidang Kartesius dengan segitiga yang bisa digeser"></svg>
+      <div class="soal" id="soal" hidden>
+        <p id="pesan" aria-live="polite"></p>
+        <div class="arah" role="group" aria-label="Geser segitiga satu satuan"><button type="button" data-g="-1,0" aria-label="Ke kiri">←</button><button type="button" data-g="1,0" aria-label="Ke kanan">→</button><button type="button" data-g="0,1" aria-label="Ke atas">↑</button><button type="button" data-g="0,-1" aria-label="Ke bawah">↓</button></div>
+        <button type="button" class="baru" id="baru">Soal baru</button>
+      </div>
+    </div>
+  </main>
+</div>
+
+<section class="lebar" id="materi"><h2>Pilih materi</h2><div id="daftar"><noscript><p><a href="translasi/">Translasi (Pergeseran), Matematika kelas IX</a></p><p><a href="plsv/">Persamaan Linear Satu Variabel, Matematika kelas VIII</a></p></noscript></div></section>
+
+<section class="lebar cara" id="cara"><h2>Belajar dengan tiga langkah</h2>
+  <ol>
+    <li><h3>Niteni</h3><p class="arti">Amati</p><p>Mulai dari kejadian sehari-hari. Geser, hitung, catat, lalu temukan sendiri polanya.</p></li>
+    <li><h3>Nirokke</h3><p class="arti">Tirukan</p><p>Ikuti contoh langkah demi langkah di buku tulis, kemudian kerjakan soal yang mirip.</p></li>
+    <li><h3>Nambahi</h3><p class="arti">Kembangkan</p><p>Buat soalmu sendiri dan minta temanmu menyelesaikannya.</p></li>
+  </ol></section>
+
+<footer class="papan"><div><b>Pak Hazz</b><p>Guru Matematika dan Informatika<br>MTs An-Nawawi 01 Berjan, Purworejo</p></div><p>Bisa Ngaji, Bisa Sekolah</p></footer>
+
+<script src="materi.js"></script>
+<script>
+"use strict";
+/* ---------- Daftar materi ---------- */
+const MAPEL = [['Matematika', 'VIII'], ['Matematika', 'IX'], ['Informatika', 'IX']];
+const el = (t, p = {}, ...a) => { const e = Object.assign(document.createElement(t), p); e.append(...a); return e; };
+const isi = MAPEL.map(([mapel, tingkat]) => ({ mapel, tingkat, m: MATERI.filter(x => x.url && x.mapel === mapel && x.tingkat === tingkat) })).sort((a, b) => !!b.m.length - !!a.m.length);
+document.querySelector('#daftar').replaceChildren(...isi.map(g => el('div', { className: 'mapel' }, el('h3', { textContent: `${g.mapel} kelas ${g.tingkat}` }),
+  g.m.length ? el('ul', {}, ...g.m.map(x => el('li', {}, el('a', { href: x.url, textContent: x.judul }), el('p', { textContent: x.ringkas || '' })))) : el('p', { className: 'kosong', textContent: 'Belum ada materi.' }))));
+
+/* ---------- Segitiga yang bisa digeser ---------- */
+const U = 40, XM = 8, YM = 5.6, svg = document.querySelector('#bidang'), pesan = document.querySelector('#pesan');
+const X = x => (x + XM) * U, Y = y => (YM - y) * U, P = [[-5, -4], [-2, -4], [-5, 0]], N = ['A', 'B', 'C'];
+const BATAS = { a: [-2, 9], b: [-1, 5] };
+const min = n => String(n).replace('-', '−'), T = (a, b) => `T(${min(a)}, ${min(b)})`, titik = P.map(([x, y]) => X(x) + ',' + Y(y)).join(' ');
+let g = '';
+for (let x = -8; x <= 8; x++) g += `<line class="${x ? 'petak' : 'sumbu'}" x1="${X(x)}" x2="${X(x)}" y1="${Y(YM)}" y2="${Y(-YM)}"/>` + (x && Math.abs(x) < 8 ? `<text x="${X(x)}" y="${Y(0) + 17}" text-anchor="middle">${min(x)}</text>` : '');
+for (let y = -5; y <= 5; y++) g += `<line class="${y ? 'petak' : 'sumbu'}" x1="${X(-8)}" x2="${X(8)}" y1="${Y(y)}" y2="${Y(y)}"/>` + (y ? `<text x="${X(0) - 7}" y="${Y(y) + 4}" text-anchor="end">${min(y)}</text>` : '');
+const huruf = (aks, d) => P.map(([x, y], i) => `<text class="ttk" x="${X(x) + d[i][0]}" y="${Y(y) + d[i][1]}" text-anchor="middle">${N[i]}${aks}</text>`).join('');
+svg.innerHTML = g + `<polygon class="asal" points="${titik}"/>${huruf('', [[-13, 14], [13, 14], [-13, -4]])}
+  <g class="bayangan" id="bay" role="button" tabindex="0" aria-label="Segitiga kuning. Geser dengan tombol panah."><polygon points="${titik}"/>${huruf('′', [[15, -9], [-32, -9], [14, 44]])}</g>`;
+const bay = document.querySelector('#bay'); let a = 0, b = 0, soal, pegang = null;
+const jepit = (v, [r, s]) => Math.max(r, Math.min(s, v));
+const arah = (a, b) => [a && `${Math.abs(a)} ke ${a > 0 ? 'kanan' : 'kiri'}`, b && `${Math.abs(b)} ke ${b > 0 ? 'atas' : 'bawah'}`].filter(Boolean).join(' dan ');
+function tampil() {
+  bay.style.transform = `translate(${a * U}px, ${-b * U}px)`;
+  const tepat = a === soal[0] && b === soal[1], s = el('b', { textContent: tepat ? 'Tepat!' : T(...soal) });
+  pesan.replaceChildren(...(tepat ? [s, ` Setiap titik bergeser ${arah(a, b)}. Titik A(−5, −4) sekarang di A′(${min(a - 5)}, ${min(b - 4)}).`] : [`Dari segitiga putus-putus, geser segitiga kuning ${arah(...soal)}, ditulis `, s, `. Sekarang ${T(a, b)}.`]));
+}
+function ke(x, y) { x = jepit(x, BATAS.a); y = jepit(y, BATAS.b); if (x === a && y === b) return; a = x; b = y; tampil(); }
+const acak = ([r, s]) => r + Math.floor(Math.random() * (s - r + 1));
+function soalBaru() { let q; do q = [acak(BATAS.a), acak(BATAS.b)]; while (!q[0] || !q[1] || (q[0] === a && q[1] === b) || (soal && q[0] === soal[0] && q[1] === soal[1])); soal = q; tampil(); }
+const skala = () => svg.getScreenCTM().a * U;
+bay.addEventListener('pointerdown', e => { if (e.button !== 0) return; pegang = { x: e.clientX, y: e.clientY, a, b }; bay.setPointerCapture(e.pointerId); bay.classList.add('geser'); });
+bay.addEventListener('pointermove', e => { if (!pegang) return; const s = skala(); ke(pegang.a + Math.round((e.clientX - pegang.x) / s), pegang.b - Math.round((e.clientY - pegang.y) / s)); });
+bay.addEventListener('lostpointercapture', () => { pegang = null; bay.classList.remove('geser'); });
+bay.addEventListener('keydown', e => { const d = { ArrowLeft: [-1, 0], ArrowRight: [1, 0], ArrowUp: [0, 1], ArrowDown: [0, -1] }[e.key]; if (d) { e.preventDefault(); ke(a + d[0], b + d[1]); } });
+document.querySelectorAll('[data-g]').forEach(t => { t.onclick = () => { const [x, y] = t.dataset.g.split(',').map(Number); ke(a + x, b + y); }; });
+document.querySelector('#baru').onclick = soalBaru;
+document.querySelector('#soal').hidden = false;
+a = 2; b = 1; soal = [6, 4]; tampil();
+</script>
+</body>
+</html>
