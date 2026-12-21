@@ -41,6 +41,22 @@ const MATERI = [
     ]
   },
   {
+    id: 'fungsi', mapel: 'Matematika', tingkat: 'VIII', judul: 'Fungsi', url: 'fungsi/index.html',
+    ringkas: 'Kunci sandi yang baik, santri dan kamarnya: relasi yang memasangkan setiap anggota dengan tepat satu pasangan.',
+    tp: ['Fungsi atau bukan', 'Range dan banyak fungsi', 'Rumus, tabel, dan grafik'],
+    soal: [
+      { tp: 0, sesudah: 6, t: 'Apa syarat sebuah relasi disebut fungsi?', j: 'Setiap anggota daerah asal punya tepat satu pasangan.' },
+      { tp: 0, sesudah: 8, t: '{(1, a), (2, a), (3, b)} dari {1, 2, 3} ke {a, b}. Fungsi atau bukan?', j: 'Fungsi' },
+      { tp: 0, sesudah: 8, t: 'Mengapa relasi "setiap kamar → penghuninya" bukan fungsi?', j: 'Satu kamar punya beberapa penghuni.' },
+      { tp: 0, sesudah: 15, t: 'Titik (1, 2), (2, 2), (2, 3). Fungsi dari {1, 2}? Jelaskan.', j: 'Bukan, di atas angka 2 ada dua titik.' },
+      { tp: 1, sesudah: 15, t: 'f = {(1, 4), (2, 6), (3, 4)} ke B = {4, 5, 6, 7}. Tentukan range-nya.', j: '{4, 6}' },
+      { tp: 1, sesudah: 25, t: 'n(A) = 2 dan n(B) = 4. Ada berapa fungsi dari A ke B?', j: '4² = 16' },
+      { tp: 1, sesudah: 25, t: 'Mengapa banyak fungsi dari A ke B bisa berbeda dengan dari B ke A?', j: 'Karena yang dipangkatkan dan pangkatnya tertukar, misalnya 2³ = 8 tetapi 3² = 9.' },
+      { tp: 2, sesudah: 34, t: 'f(x) = 4x − 1. Tentukan f(3).', j: '11' },
+      { tp: 2, sesudah: 36, t: 'Tabel x = 1, 2, 3 dan f(x) = 3, 5, 7. Tentukan rumusnya.', j: 'f(x) = 2x + 1' }
+    ]
+  },
+  {
     id: 'translasi', mapel: 'Matematika', tingkat: 'IX', judul: 'Translasi (Pergeseran)', url: 'translasi/index.html',
     ringkas: 'Memindahkan titik, garis, dan bangun datar pada bidang Kartesius, mulai dari lemari yang digeser di lantai kelas.',
     tp: ['Bayangan titik', 'Bayangan garis dan bangun datar', 'Soal cerita'],

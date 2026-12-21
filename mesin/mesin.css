@@ -227,3 +227,8 @@ footer.nav:has(#ak-bar:not([hidden])) #cnt{margin:0 0 0 auto!important;padding-i
 .wd .btn{width:100%;font-size:1.15em}.wd ul{margin:.5em 0 0;padding-left:1.2em;columns:2}.wd .kartu{min-height:7em}
 /* Pita tahap untuk materi dengan banyak pertemuan: hanya pertemuan yang sedang dibuka */
 .menu h3{grid-column:1/-1;margin-top:.4em}
+/* ===== Fungsi: penilaian langsung, koleksi, mesin ===== */
+.vf.ya{border-color:var(--ok);background:var(--okw)}.vf.tdk{border-color:var(--bad);background:var(--badw)}.vf p{margin-top:.2em}
+.koleksi ol{margin:.3em 0 0;padding-left:1.4em;font:700 .82em/1.4 var(--fd);display:grid;column-gap:1.6em}.koleksi ol.k3{grid-template-columns:repeat(3,auto)}.koleksi ol.k2{grid-template-columns:repeat(2,auto)}.koleksi .kartu{padding:.5em .8em}
+.ms svg{width:100%;height:100%}.ms .bl{transition:transform .6s ease-in-out,opacity .3s;opacity:0}.ms .bl.cepat{transition:none}.ms .gir{transform-box:fill-box;transform-origin:center}.ms .jalan .gir{animation:putar .8s linear infinite}@keyframes putar{to{transform:rotate(360deg)}}
+.tb-m{width:100%;text-align:center;font:700 1.15em var(--fd)}.tb-m td,.tb-m th{padding:.1em .4em;border-bottom:1px solid var(--line)}.tb-m tbody{display:block;max-height:9.5em;overflow-y:auto}.tb-m thead,.tb-m tbody tr{display:table;width:100%;table-layout:fixed}

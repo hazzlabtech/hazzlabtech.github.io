@@ -160,7 +160,7 @@ const jepit = (v, r, s) => Math.max(r, Math.min(s, v));
 /* ---------- Pas layar: bila isi slide lebih tinggi dari layar, huruf slide itu dikecilkan bertahap ---------- */
 function pasLayar() {
   const st = $('#stage'), el = $$('.slide', st)[S.aktif]; if (!el) return; el.style.fontSize = ''; if (innerWidth <= 900) return;
-  const besar = { materi: 1.1, variasi: 1.12, konsep: 1.2, urutkan: 1.15, pasangkan: 1.2, kuis: 1.25, latihan: 1.25, penentu: 1.25, lengkapi: 1.2, ingat: 1.2, juara: 1.2, tinjau: 1.2, refleksi: 1.2, rekap: 1.25, 'benar-salah': 1.1 }[el.dataset.tipe] || 1;
+  const besar = { materi: 1.1, variasi: 1.12, konsep: 1.2, urutkan: 1.15, pasangkan: 1.2, kuis: 1.25, latihan: 1.25, penentu: 1.25, lengkapi: 1.2, ingat: 1.2, juara: 1.2, mesin: 1.1, tinjau: 1.2, refleksi: 1.2, rekap: 1.25, 'benar-salah': 1.1 }[el.dataset.tipe] || 1;
   const lebih = () => [st, el, ...$$('.sisi,.layar,.flip,.penuh,.jk,.cara', el)].some(x => x.clientHeight && x.scrollHeight > x.clientHeight + 2);
   let f = besar; el.style.fontSize = f + 'em'; while (f > .84 && lebih()) { f -= .03; el.style.fontSize = f + 'em'; }
 }
