@@ -62,7 +62,16 @@ const SLIDES = [
   { tipe: 'rekap', waktu: 1, n: 'Tutup', p: 1, label: 'Rekap', judul: 'Hasil belajarmu hari ini', catatan: 'Tutup pelajaran.' },
 
   { tipe: 'latihan', id: 'latihan', waktu: 0, n: 'Tambahan', p: 0, label: 'Latihan tambahan', judul: 'Soal selalu baru',
-    levelNama: ['Bilangan kecil', 'Mencari lebar', 'Soal cerita'], catatan: 'Tiap level butuh minimal satu soal bertipe gen.' }
+    levelNama: ['Bilangan kecil', 'Mencari lebar', 'Soal cerita'], catatan: 'Tiap level butuh minimal satu soal bertipe gen.' },
+
+  /* Dua slide di bawah ini hanya contoh bentuk (waktu 0). Pindahkan ke tempat yang sesuai, lalu isi waktunya. */
+  { tipe: 'lengkapi', id: 'lengkapi', waktu: 0, n: 'Tambahan', p: 0, label: 'Lengkapi langkah', judul: 'Lengkapi langkah yang kosong',
+    tahap: [{ n: 'Tinggal satu', kosong: 1, soal: 'Hitung luas persegi panjang 6 × 4.', baris: [['luas = panjang × lebar', 'tulis rumusnya'], ['luas = 6 × 4', 'masukkan ukurannya'], ['luas = 24', 'hitung hasilnya']], tanya: 'mengapa panjang dikalikan lebar?' }],
+    catatan: 'kosong = banyak baris terakhir yang dikerjakan murid. Tambah tahap berikutnya dengan kosong yang lebih besar.' },
+
+  { tipe: 'penentu', id: 'penentu', waktu: 0, n: 'Tambahan', p: 0, label: 'Penentu', judul: 'Sudah siap lanjut?', tp: ['TP1'], ulang: 'lengkapi',
+    soal: [{ id: 'P-01', tp: 'TP1', soal: 'Persegi panjang 7 × 3. Berapa luasnya?', kunci: 0, alasan: '7 × 3 = 21.', opsi: [{ t: '21' }, { t: '20', s: 'Yang dihitung kelilingnya.' }, { t: '10', s: 'Panjang dan lebar dijumlahkan.' }] }],
+    catatan: 's pada tiap opsi salah adalah salah paham yang diwakilinya. Urutan opsi diacak otomatis.' }
 ];
 
 /* BANK SOAL untuk kuis, latihan, dan generator paket soal. Penjelasan lengkap tiap kolom ada di plsv/isi.js.

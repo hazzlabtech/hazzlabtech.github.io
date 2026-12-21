@@ -197,3 +197,25 @@ svg.bk text{font-size:14px}svg.bk .nm{font-size:17px}
 @media(max-width:900px){.tahap{font-size:.6em}}
 /* Slide refleksi: lebar tombol mengikuti teksnya, supaya "Hampir paham" tidak meluber */
 @media(min-width:901px){.nilai{grid-template-columns:minmax(0,1fr) max-content}.rb{flex-wrap:nowrap}.rb button.chip{flex:1 0 auto;padding-inline:.8em}}
+/* ===== Alat kelas: undian, regu, waktu ===== */
+#da{width:min(1500px,96vw);height:92vh;font-size:var(--dasar-huruf,1em)}#da .dh{flex-wrap:wrap}#da .dh h2{margin-right:auto}#da .dh .btn{margin-left:0}
+#da input[type=number]{width:4.5em}#ak-tempel{width:100%;margin-bottom:.6em}
+[data-pk]{display:grid;gap:.8em}#ak-nama,#ak-jam{font:800 clamp(2.2em,9vw,7.5em)/1.1 var(--fd);text-align:center;text-wrap:balance;min-height:2.3em;display:grid;place-items:center;overflow-wrap:anywhere}
+#ak-nama{font-size:clamp(2em,7vw,5.6em)}#ak-nama.putar{color:var(--soft);opacity:.55}#ak-jam{font-size:clamp(3em,17vw,13em);min-height:1.2em;font-variant-numeric:tabular-nums}#ak-jam.habis{color:var(--bad)}
+#ak-undi,#ak-jalan{font-size:1.35em;padding-inline:1.6em}
+#ak-regu{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,12em),1fr));gap:.7em;font-size:.84em}#ak-regu .kartu{padding:.7em .8em}#ak-regu p{line-height:1.5;margin-top:.4em}#ak-regu .btn{min-width:0}#ak-regu h3{flex:1 1 100%!important}
+#ak-bar{display:flex;gap:.35em;overflow-x:auto;min-width:0;scrollbar-width:thin}#ak-bar button{border:2px solid var(--line);background:var(--card);color:var(--ink);border-radius:99px;padding:.15em .75em;cursor:pointer;white-space:nowrap;font-size:.86em;min-height:2.1em}#ak-bar b{color:var(--acc);font-size:1.2em;margin-left:.2em}#ak-bar button:hover{border-color:var(--acc)}
+footer.nav:has(#ak-bar:not([hidden])) #cnt{margin:0 0 0 auto!important;padding-inline:.6em;white-space:nowrap;font-size:.86em}footer.nav:has(#ak-bar:not([hidden])) .lbl{display:none}footer.nav>.btn{flex:none;white-space:nowrap}
+#ak-apung{position:fixed;right:1em;bottom:4.2em;z-index:50;border:2px solid var(--ink);background:var(--paper);color:var(--ink);border-radius:99px;padding:.3em .9em;font:800 1.5em var(--fd);font-variant-numeric:tabular-nums;cursor:pointer}
+/* ===== Penentu, lengkapi, ingat, juara ===== */
+.slide[data-tipe=penentu] .sp{font-size:1.45em;font-weight:600}.slide .pn{grid-template-columns:1fr 1fr;gap:.7em}
+.pn .opsi{cursor:default;position:relative;overflow:hidden;font-size:1.25em;min-height:3.4em}.pn .opsi:hover{border-color:var(--line)}.pn .opsi.benar{border-color:var(--ok)}.pn .opsi.benar::after{content:none}.pn .opsi>*{position:relative;z-index:1}
+.pn .tk{flex:1}.pn .hrf{background:var(--card);font-weight:800}.pn .hitung{flex:none;font-size:.82em}.pn input{width:3.2em;text-align:center;font:800 1.15em var(--fd);appearance:textfield;-moz-appearance:textfield}.pn input::-webkit-inner-spin-button{display:none}
+.pn .opsi .btg{position:static;font-style:normal;font-weight:700;font-size:.85em;white-space:nowrap}.pn .btg::before{content:"";position:absolute;inset:0 auto 0 0;width:calc(var(--p,0)*100%);background:var(--line);opacity:.55;z-index:-1;transition:width .6s}.pn .benar .btg::before{background:var(--okw);opacity:1}.pn .opsi.benar{background:var(--card)}.pn .btg{z-index:0!important}
+.pt .ket{font-size:1.1em;margin-right:auto}.slide[data-tipe=penentu] .umpan{font-size:1.1em}
+.slide[data-tipe=lengkapi] .umpan{flex:1 1 18em}.lkp{margin:0;padding:0;list-style:none;display:grid;gap:.35em;counter-reset:l}.lkp li{counter-increment:l;display:grid;grid-template-columns:1.6em minmax(0,1.15fr) minmax(0,1fr);gap:.8em;align-items:center;background:var(--card);border:2px solid var(--line);border-radius:var(--r);padding:.3em .9em;min-height:2.6em}
+.lkp li::before{content:counter(l);font-weight:800;color:var(--acc)}.lkp b{font:800 1.4em/1.2 var(--fd)}.lkp .kosong{border-style:dashed;border-color:var(--acc);background:transparent}.lkp .kosong>*{visibility:hidden;position:relative}.lkp .kosong b::before{content:"giliranmu …";visibility:visible;position:absolute;left:0;font:500 .75em/1.6 var(--f);color:var(--soft)}
+.slide[data-tipe=lengkapi] .lead{font-size:1.3em;font-weight:600}
+.ig .kartu{display:flex;gap:.8em;align-items:center}.ig .kartu>div{flex:1;font-size:1.22em}.ig .jw{color:var(--ok);font-weight:700;margin-top:.15em}.tk-h input{width:4em;text-align:center}
+.jr .st{font-size:1.18em;line-height:1.5}.jr .umpan{line-height:1.5}
+@media(max-width:900px){.slide .pn{grid-template-columns:1fr}.lkp li{grid-template-columns:1.4em 1fr}.lkp .soft{grid-column:2}#ak-bar{order:3;flex-basis:100%}footer.nav{flex-wrap:wrap}}

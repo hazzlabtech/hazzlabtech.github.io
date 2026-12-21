@@ -18,9 +18,9 @@ const MATERI = [
       { tp: 1, sesudah: 8, t: 'Neraca seimbang. Dua jeruk diambil dari piringan kiri saja. Apa yang terjadi, dan bagaimana membuatnya seimbang lagi?', j: 'Neraca miring ke kanan. Ambil juga dua jeruk dari piringan kanan.' },
       { tp: 1, sesudah: 9, t: 'Selesaikan 3x + 4 = 19.', j: 'x = 5' },
       { tp: 1, sesudah: 10, t: 'Selesaikan 6x − 5 = 2x + 7, lalu periksa jawabannya.', j: 'x = 3. Kiri: 18 − 5 = 13. Kanan: 6 + 7 = 13.' },
-      { tp: 1, sesudah: 11, t: 'Selesaikan 3(x + 2) = x + 12.', j: 'x = 3' },
-      { tp: 1, sesudah: 12, t: 'Benar atau salah: 4(x + 2) sama dengan 4x + 2?', j: 'Salah. 4(x + 2) = 4x + 8' },
-      { tp: 2, sesudah: 19, t: 'Lima bungkus permen yang isinya sama dan 4 permen lepas berjumlah 49. Tulis persamaannya, lalu cari isi satu bungkus.', j: '5x + 4 = 49, jadi x = 9 permen' }
+      { tp: 1, sesudah: 14, t: 'Selesaikan 3(x + 2) = x + 12.', j: 'x = 3' },
+      { tp: 1, sesudah: 14, t: 'Benar atau salah: 4(x + 2) sama dengan 4x + 2?', j: 'Salah. 4(x + 2) = 4x + 8' },
+      { tp: 2, sesudah: 20, t: 'Lima bungkus permen yang isinya sama dan 4 permen lepas berjumlah 49. Tulis persamaannya, lalu cari isi satu bungkus.', j: '5x + 4 = 49, jadi x = 9 permen' }
     ]
   },
   {
@@ -37,7 +37,7 @@ const MATERI = [
       { tp: 0, sesudah: 9, t: 'C′(5, 0) adalah bayangan titik C oleh T(2, −3). Tentukan C.', j: 'C(3, 3)' },
       { tp: 2, sesudah: 9, t: 'Pada sebuah denah, Ali berjalan dari (−2, 3) ke (4, −1). Tulis perpindahannya sebagai translasi.', j: 'T(6, −4)' },
       { tp: 1, sesudah: 10, t: 'Segitiga K(0, 0), L(4, 0), M(0, 3) ditranslasi oleh T(−1, 2). Tentukan bayangannya.', j: 'K′(−1, 2), L′(3, 2), M′(−1, 5)' },
-      { tp: 1, sesudah: 13, t: 'Untuk menggambar bayangan sebuah garis, paling sedikit berapa titik yang perlu digeser?', j: 'Dua titik' }
+      { tp: 1, sesudah: 14, t: 'Untuk menggambar bayangan sebuah garis, paling sedikit berapa titik yang perlu digeser?', j: 'Dua titik' }
     ]
   }
 ];

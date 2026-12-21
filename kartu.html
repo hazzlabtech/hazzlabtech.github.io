@@ -1,0 +1,23 @@
+<!doctype html>
+<!-- @file: kartu.html. Kartu jawaban A-B-C-D untuk murid tanpa HP. Satu lembar A4 untuk satu murid atau satu pasangan. -->
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kartu jawaban A-B-C-D</title>
+<style>
+@font-face{font-family:"Bricolage Grotesque";src:url(font-judul.woff2) format("woff2");font-weight:200 800}
+*{box-sizing:border-box}body{margin:0;font:18px/1.5 "Segoe UI",system-ui,sans-serif;color:#1b2430;background:#faf6ec}
+.atas{max-width:210mm;margin:auto;padding:1em;display:flex;flex-wrap:wrap;gap:.8em;align-items:center}.atas p{margin:0;flex:1 1 20em}
+button{font:inherit;font-weight:600;min-height:44px;padding:.4em 1.2em;border-radius:12px;border:2px solid #0e6e6e;background:#0e6e6e;color:#fff;cursor:pointer}
+.lembar{width:210mm;max-width:100%;aspect-ratio:210/296;margin:0 auto 1em;background:#fff;display:grid;grid-template:1fr 1fr/1fr 1fr}
+.lembar b{display:grid;place-items:center;font:800 min(88mm,40vw)/1 "Bricolage Grotesque","Trebuchet MS",sans-serif;border:1px dashed #888;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.a{color:#0b5c8a}.b{color:#a33a08}.c{color:#1d6b34}.d{color:#6a2a86}
+@page{size:A4;margin:0}@media print{body{background:#fff}.atas{display:none}.lembar{width:210mm;height:296mm;margin:0}.lembar b{font-size:88mm}}
+</style>
+</head>
+<body>
+<div class="atas"><p><b>Kartu jawaban.</b> Cetak satu lembar untuk tiap murid atau tiap pasangan, lalu potong pada garis putus-putus. Tanpa kartu, murid bisa memakai jari: A satu, B dua, C tiga, D empat.</p><button onclick="print()">Cetak</button></div>
+<div class="lembar"><b class="a">A</b><b class="b">B</b><b class="c">C</b><b class="d">D</b></div>
+</body>
+</html>

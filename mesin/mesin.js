@@ -48,10 +48,7 @@ document.body.insertAdjacentHTML('afterbegin', `
     <label><input type="checkbox" id="o-kunci"> <b>Tampilkan kunci jawaban.</b> <span class="soft">Matikan sebelum siswa mengerjakan.</span></label>
     <label>Tampilan jenjang <select id="o-jenjang"><option value="sd">SD</option><option value="smp">SMP</option><option value="sma">SMA/SMK</option></select></label>
     <div class="aksi" id="w-lkpd" hidden><button class="btn" id="b-lkpd">Cetak LKPD</button><span class="soft">Pilih kertas A4. Kunci tidak ikut tercetak.</span></div>
-    <div class="kartu"><h3>🎲 Pilih siswa acak</h3>
-      <label class="soft" for="nama">Satu nama per baris (tersimpan hanya selama halaman terbuka)</label>
-      <textarea id="nama" rows="4" style="width:100%"></textarea>
-      <div class="aksi" style="margin-top:8px"><button class="btn" id="b-acak">Pilih sekarang</button><b class="big" style="font-size:1.6em" id="terpilih" aria-live="polite"></b></div></div>
+    <div class="aksi"><button class="btn" id="b-ke-alat">Undian, regu, dan waktu</button><a class="btn o" href="../kartu.html" target="_blank" rel="noopener" style="text-decoration:none">Cetak kartu A-B-C-D</a></div>
     <div class="kartu"><h3>⏱ Jam pelajaran</h3>
       <p class="soft">Jam di atas layar menghitung mundur dari total alokasi dan membandingkannya dengan rencana tiap slide (lihat tab Rencana waktu). Pintasan: tombol J.</p>
       <div class="aksi" style="margin-top:8px"><button class="btn o" id="b-jam-reset">Atur ulang jam</button><span class="soft" id="st-jam" aria-live="polite"></span></div></div>
@@ -163,7 +160,7 @@ const jepit = (v, r, s) => Math.max(r, Math.min(s, v));
 /* ---------- Pas layar: bila isi slide lebih tinggi dari layar, huruf slide itu dikecilkan bertahap ---------- */
 function pasLayar() {
   const st = $('#stage'), el = $$('.slide', st)[S.aktif]; if (!el) return; el.style.fontSize = ''; if (innerWidth <= 900) return;
-  const besar = { materi: 1.1, variasi: 1.12, konsep: 1.2, urutkan: 1.15, pasangkan: 1.2, kuis: 1.25, latihan: 1.25, tinjau: 1.2, refleksi: 1.2, rekap: 1.25, 'benar-salah': 1.1 }[el.dataset.tipe] || 1;
+  const besar = { materi: 1.1, variasi: 1.12, konsep: 1.2, urutkan: 1.15, pasangkan: 1.2, kuis: 1.25, latihan: 1.25, penentu: 1.25, lengkapi: 1.2, ingat: 1.2, juara: 1.2, tinjau: 1.2, refleksi: 1.2, rekap: 1.25, 'benar-salah': 1.1 }[el.dataset.tipe] || 1;
   const lebih = () => [st, el, ...$$('.sisi,.layar,.flip,.penuh,.jk,.cara', el)].some(x => x.clientHeight && x.scrollHeight > x.clientHeight + 2);
   let f = besar; el.style.fontSize = f + 'em'; while (f > .84 && lebih()) { f -= .03; el.style.fontSize = f + 'em'; }
 }
@@ -187,7 +184,14 @@ const DIAM = matchMedia('(prefers-reduced-motion: reduce)');
 function pewaktu() { let a = []; return { nanti(f, ms) { if (DIAM.matches) { f(); return; } const id = setTimeout(f, ms); a.push(id); TIM.add(id); }, batal() { a.forEach(clearTimeout); a = []; } }; }
 
 
+/* ---------- Bank soal dari spreadsheet: ID yang sama menggantikan soal bawaan, ID baru menambah, Aktif = tidak mematikan ---------- */
+const SHEET_SOAL = Sheet.untuk(CONFIG.id);
+SHEET_SOAL.latihan.forEach(b => { const i = BANK.findIndex(x => x.id === b.id); if (i < 0) BANK.push(b); else BANK[i] = { ...BANK[i], ...b }; });
+for (let i = BANK.length - 1; i >= 0; i--) if (SHEET_SOAL.mati.includes(BANK[i].id) && BANK.length > 1) BANK.splice(i, 1);
+const DIPAKAI = new Set(SLIDES.filter(s => s.tipe === 'penentu').flatMap(s => s.soal.map(q => q.id)));   // soal penentu yang sudah punya slide
+
 const RENDER = {
+  ...TIPE_KELAS,
   judul(s, el) {
     const teks = `<p class="eb">${CONFIG.mapel} · Kelas ${CONFIG.kelas} · Fase ${CONFIG.fase}</p><h1>${s.judul}</h1><p class="lead">${s.sub || ''}</p>
       <div class="aksi"><button class="btn" data-go="1">Mulai belajar →</button></div><p class="soft"><b>${CONFIG.guru}</b> · ${CONFIG.sekolah}<br>${CONFIG.pertemuan} pertemuan, masing-masing ${CONFIG.jp} JP x ${CONFIG.menitJP} menit. Tekan Mulai jam (atau tombol J) saat pelajaran dimulai.</p>`;
@@ -551,11 +555,11 @@ $('#b-jam').onclick = jamToggle;
 /* ---------- Navigasi ---------- */
 const stage = $('#stage'), ONSHOW = [];
 /* Pita tahap: Buka, Niteni, Nirokke, Nambahi, Tutup. Lebarnya sebanding dengan waktu; ketuk untuk melompat. */
-const TAHAP = [...new Set(SLIDES.filter(s => s.waktu).map(s => s.n))].map(n => { const a = SLIDES.findIndex(s => s.n === n), z = SLIDES.findLastIndex(s => s.n === n && s.waktu); return { n, a, z, t0: RENCANA[a][0], t1: RENCANA[z][1] }; });
+const TAHAP = SLIDES.reduce((a, s, i) => { if (!s.waktu) return a; const k = a[a.length - 1]; if (k && k.n === s.n) { k.z = i; k.t1 = RENCANA[i][1]; } else a.push({ n: s.n, a: i, z: i, t0: RENCANA[i][0], t1: RENCANA[i][1] }); return a; }, []);
 function pasangTahap() { const pb = $('#pb'); TAHAP.forEach((t, i) => { const b = document.createElement('button'); b.type = 'button'; b.className = 'tahap'; b.style.flexGrow = t.t1 - t.t0; b.innerHTML = `<i></i><span>${t.n}</span>`; b.onclick = () => go(t.a); pb.insertBefore(b, $('#mk')); }); }
 function tampilTahap(i) { $$('.tahap').forEach((b, k) => { const t = TAHAP[k], isi = i > t.z ? 1 : i < t.a ? 0 : (RENCANA[i][1] - t.t0) / (t.t1 - t.t0); $('i', b).style.width = isi * 100 + '%'; b.setAttribute('aria-current', i >= t.a && i <= t.z); }); }
 function renderSemua() {
-  TIM.forEach(clearInterval); TIM.clear(); stage.innerHTML = ''; ONSHOW.length = 0;
+  TIM.forEach(clearInterval); TIM.clear(); TIM_PN.forEach(clearInterval); TIM_PN.clear(); stage.innerHTML = ''; ONSHOW.length = 0;
   SLIDES.forEach((s, i) => { const el = document.createElement('section'); el.className = 'slide'; el.dataset.tipe = s.tipe; el.hidden = true; el.setAttribute('aria-label', `Slide ${i + 1}: ${polos(s.judul || '')}`);
     stage.append(el); ONSHOW[i] = (RENDER[s.tipe] || RENDER.materi)(s, el) || {}; });
 }
@@ -576,15 +580,13 @@ function bukaMenu() { const tot = SLIDES.reduce((a, s) => a + (s.waktu || 0), 0)
   $('#mg').innerHTML = SLIDES.map((s, i) => `<button type="button" data-ke="${i}" ${i === S.aktif ? 'aria-current="true"' : ''}><small>${i + 1} · ${s.n}${s.p ? ' · Pertemuan ' + s.p : ''} · ${s.label || s.tipe}${s.waktu ? ' · ' + s.waktu + ' mnt' : ''}</small>${esc(polos(s.judul || ''))}</button>`).join(''); dm.showModal(); }
 function tabGuru(n) { $$('[data-tab]', dg).forEach(b => b.setAttribute('aria-selected', b.dataset.tab === n)); $$('[data-p]', dg).forEach(p => p.hidden = p.dataset.p !== n); }
 function bukaGuru(n = 'alat') { const s = SLIDES[S.aktif]; $('#cat-meta').textContent = `Slide ${S.aktif + 1} · ${s.label || s.tipe}${s.waktu ? ' · sekitar ' + s.waktu + ' menit' : ''}`; $('#cat-isi').textContent = s.catatan || 'Belum ada catatan untuk slide ini.';
-  const per = l => BANK.filter(b => b.level === l).length; $('#kisi').textContent = `Bank soal: Level 1 = ${per(1)} butir, Level 2 = ${per(2)}, Level 3 = ${per(3)}${per(4) ? `, Pengayaan = ${per(4)}` : ''}. Total ${BANK.length} butir (soal bertipe gen menghasilkan angka baru setiap kali).`; isiRencana(); tabGuru(n); if (!dg.open) dg.showModal(); }
+  const per = l => BANK.filter(b => b.level === l).length; $('#kisi').textContent = `Bank soal: Level 1 = ${per(1)} butir, Level 2 = ${per(2)}, Level 3 = ${per(3)}${per(4) ? `, Pengayaan = ${per(4)}` : ''}. Total ${BANK.length} butir (soal bertipe gen menghasilkan angka baru setiap kali). Dari spreadsheet: ${SHEET_SOAL.latihan.length + SHEET_SOAL.penentu.length + SHEET_SOAL.ingat.length + SHEET_SOAL.juara.length} soal.`; isiRencana(); tabGuru(n); if (!dg.open) dg.showModal(); }
 [dm, dg].forEach(d => d.addEventListener('click', e => { if (e.target === d || e.target.closest('[data-x]')) d.close(); }));
 $('#mg').onclick = e => { const b = e.target.closest('[data-ke]'); if (b) { dm.close(); go(+b.dataset.ke); } };
 $$('[data-tab]', dg).forEach(b => b.onclick = () => tabGuru(b.dataset.tab));
 $('#o-kunci').onchange = e => document.body.classList.toggle('kunci', e.target.checked);
 $('#o-jenjang').onchange = e => { document.documentElement.dataset.jenjang = e.target.value; };
-function acakSiswa() { const n = $('#nama').value.split('\n').map(x => x.trim()).filter(Boolean), o = $('#terpilih'); if (!n.length) { o.textContent = 'Isi daftar nama dulu.'; return; }
-  let k = 0; const id = setInterval(() => { o.textContent = P(n); if (++k > 10) { clearInterval(id); const p = P(n); o.textContent = p; say('Terpilih: ' + p); } }, 90); }
-$('#b-acak').onclick = acakSiswa;
+$('#b-ke-alat').onclick = () => { dg.close(); bukaAlat('undian'); };
 (() => { let siap = false; const b = $('#b-reset'); b.onclick = () => { if (!siap) { siap = true; b.textContent = 'Klik sekali lagi untuk menghapus'; setTimeout(() => { siap = false; b.textContent = 'Hapus semua poin siswa'; }, 3500); return; } siap = false; b.textContent = 'Hapus semua poin siswa'; resetSemua(); $('#st-reset').textContent = 'Semua poin sudah dihapus.'; }; })();
 
 /* Generator paket soal */
@@ -611,7 +613,7 @@ document.addEventListener('keydown', e => {
   else if (k === 'Home') { e.preventDefault(); go(0); } else if (k === 'End') { e.preventDefault(); go(SLIDES.length - 1); }
   else if (/^[fF]$/.test(k)) penuh(); else if (/^[mM]$/.test(k)) bukaMenu(); else if (/^[gG]$/.test(k)) bukaGuru(); else if (/^[tT]$/.test(k)) tema();
   else if (/^[jJ]$/.test(k)) jamToggle();
-  else if (/^[rR]$/.test(k)) { bukaGuru('alat'); acakSiswa(); }
+  else if (/^[rR]$/.test(k)) bukaAlat('undian'); else if (/^[wW]$/.test(k)) bukaAlat('waktu');
 });
 let tx = null;
 stage.addEventListener('touchstart', e => { tx = e.touches.length === 1 ? [e.touches[0].clientX, e.touches[0].clientY] : null; }, { passive: true });
@@ -660,7 +662,7 @@ document.documentElement.dataset.jenjang = CONFIG.jenjang; $('#o-jenjang').value
 document.documentElement.dataset.theme = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
 if (location.protocol === 'file:') $('#b-rumah').href = '../index.html';
 $('#brand').textContent = `${CONFIG.singkat} · ${CONFIG.mapel} ${CONFIG.kelas}`; document.title = `${polos(CONFIG.judul)} — ${CONFIG.mapel} · ${CONFIG.sekolah}`;
-pasangTahap(); renderSemua(); hud(); labelJam(); infoKet();
+pasangTahap(); renderSemua(); pasangAlat(); hud(); labelJam(); infoKet();
 let awal = parseInt(location.hash.slice(1), 10);
 if (PAPAN_KELAS && awal > 1) try {                                          // susunan slide berubah: cari judul yang sama
   const p = JSON.parse(localStorage.getItem(`papan-posisi:${PAPAN_KELAS}:${PAPAN_ID}`)), t = p && p.daftar[awal - 1], j = SLIDES.map(s => polos(s.judul || ''));

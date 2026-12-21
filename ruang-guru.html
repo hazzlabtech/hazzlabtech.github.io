@@ -30,7 +30,7 @@ button.kartu{cursor:pointer}a.kartu{color:inherit;text-decoration:none}button.ka
 dialog{width:min(680px,94vw);max-height:92dvh;border:2px solid var(--ink);border-radius:16px;background:var(--paper);color:var(--ink);padding:20px 22px}
 dialog:modal{overscroll-behavior:contain}dialog::backdrop{background:rgba(20,28,38,.6);overflow:hidden;overscroll-behavior:contain}
 dialog h1{font-size:1.5em}form{display:grid;gap:.9em;margin-top:.9em}label.f,fieldset{display:grid;gap:.3em}fieldset{border:0;margin:0;padding:0}legend{padding:0;margin-bottom:.3em}
-input[type=text],select,textarea{width:100%;background:var(--card);border:2px solid var(--line);border-radius:10px;padding:.45em .7em;min-height:44px}
+input[type=text],input[type=password],select,textarea{width:100%;background:var(--card);border:2px solid var(--line);border-radius:10px;padding:.45em .7em;min-height:44px}
 .cek{display:flex;gap:.6em;align-items:center;min-height:40px}.cek input{width:1.3em;height:1.3em;accent-color:var(--acc)}
 .jd{display:grid;grid-template-columns:2fr 1fr 1fr auto;gap:.5em;align-items:end}.riw{margin:0;padding-left:1.2em;display:grid;gap:.5em}.riw:empty{display:none}
 .psn{border-left:5px solid var(--bad);padding:.5em .9em;background:var(--card)}
@@ -57,9 +57,18 @@ input[type=text],select,textarea{width:100%;background:var(--card);border:2px so
   </form></dialog>
 
 <dialog id="d-guru" aria-labelledby="jg"><h1 id="jg">Catatan guru</h1><div id="isi-guru" style="display:grid;gap:.9em;margin-top:.9em"></div></dialog>
+<dialog id="d-sheet" aria-labelledby="js"><h1 id="js">Sambungan spreadsheet</h1>
+  <form id="f-sheet">
+    <p class="soft">Daftar murid dan bank soal diambil dari spreadsheet, lalu disimpan di laptop ini supaya bisa dipakai tanpa internet.</p>
+    <label class="f">Alamat aplikasi web (diakhiri /exec) <input type="text" name="url" autocomplete="off" spellcheck="false" placeholder="https://script.google.com/macros/s/…/exec"></label>
+    <label class="f">Kunci sambungan <input type="password" name="kunci" autocomplete="off"></label>
+    <p id="st-sheet" role="status"></p><div id="isi-sheet" style="display:grid;gap:.6em"></div>
+    <div class="aksi"><button class="btn" id="b-ambil">Ambil data</button><button type="button" class="btn o" data-tutup>Tutup</button><button type="button" class="btn bhy" id="b-putus">Hapus dari laptop ini</button></div>
+  </form></dialog>
 <input type="file" id="berkas" accept="application/json,.json" hidden aria-label="Pilih berkas cadangan">
 
 <script src="materi.js"></script>
+<script src="mesin/sheet.js"></script>
 <script>
 "use strict";
 const KUNCI = 'papan-kelas:v1', POS = (k, m) => `papan-posisi:${k}:${m}`;
@@ -74,6 +83,8 @@ const baca = k => { try { return JSON.parse(localStorage.getItem(k)); } catch { 
 let galat = '';
 const tulis = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); galat = ''; return true; } catch { galat = 'Data tidak bisa disimpan di browser ini. Periksa apakah mode samaran sedang aktif.'; return false; } };
 const sah = d => d && Array.isArray(d.kelas) && d.kelas.every(k => k && typeof k.id === 'string' && typeof k.nama === 'string' && Array.isArray(k.selesai) && Array.isArray(k.riwayat) && Array.isArray(k.jadwal));
+const CEK = (k, m) => `papan-cek:${k}:${m}`;                             // hasil pertanyaan penentu dan tiket keluar, hanya jumlah
+const hasilCek = (k, m) => Object.values((m && baca(CEK(k.id, m.id))) || {}).filter(x => x && x.total > 0);
 let D = baca(KUNCI); if (!sah(D)) D = { kelas: [] };
 const simpan = () => tulis(KUNCI, D);
 
@@ -90,10 +101,10 @@ function beranda() {
     h('header', { className: 'atas' }, h('div', {}, h('a', { href: 'index.html', style: 'color:var(--acc)' }, 'Ke halaman depan'), h('h1', {}, D.kelas.length ? 'Masuk kelas mana?' : 'Ruang guru')), h('button', { className: 'btn o', onclick: () => formKelas() }, '+ Tambah kelas')),
     galat && h('p', { className: 'psn', role: 'alert' }, galat),
     urut.length ? h('div', { className: 'grid' }, urut.map(k => { const m = kini(k), p = posisi(k, m), s = sedang(k);
-      return h('button', { className: 'kartu' + (s ? ' kini' : ''), onclick: () => { location.hash = 'kelas=' + k.id; } }, s && h('span', { className: 'tag' }, 'Jam ini'), h('b', {}, k.nama), h('span', {}, k.mapel),
+      return h('button', { className: 'kartu' + (s ? ' kini' : ''), onclick: () => { location.hash = 'kelas=' + k.id; } }, s && h('span', { className: 'tag' }, 'Jam ini'), h('b', {}, k.nama), h('span', {}, k.mapel + (Sheet.murid(k.nama).length ? ` · ${Sheet.murid(k.nama).length} murid` : '')),
         h('span', { className: 'soft' }, m ? m.judul + (p ? ` · slide ${p.slide} dari ${p.daftar.length}` : ' · belum mulai') : 'Materi berikutnya belum diisi')); }))
       : h('p', { className: 'kartu' }, 'Belum ada kelas di laptop ini. Catatan kelas hanya tersimpan di browser yang dipakai mengajar. Tekan "+ Tambah kelas" untuk memulai.'),
-    h('div', { className: 'aksi' }, h('button', { className: 'btn o', onclick: unduh }, 'Unduh cadangan'), h('button', { className: 'btn o', onclick: () => $('#berkas').click() }, 'Pulihkan cadangan'))
+    h('div', { className: 'aksi' }, h('button', { className: 'btn o', onclick: unduh }, 'Unduh cadangan'), h('button', { className: 'btn o', onclick: () => $('#berkas').click() }, 'Pulihkan cadangan'), h('button', { className: 'btn o', onclick: bukaSheet }, 'Spreadsheet'), h('a', { className: 'btn o', href: 'kartu.html', style: 'text-decoration:none' }, 'Kartu A-B-C-D'))
   ].filter(Boolean));
 }
 
@@ -108,12 +119,16 @@ function halaman(k) {
     h('section', { id: 'pembuka', 'aria-live': 'polite' }));
 }
 
+const polosTeks = s => { const d = document.createElement('div'); d.innerHTML = s.replace(/<br>/g, ' '); return d.textContent; };          // s sudah dibersihkan oleh Sheet
 /* Tiga soal: satu dari tujuan yang ditandai "perlu diulang", satu dari materi sekarang, satu dari materi lama. Kekurangannya diisi dari sisa soal. */
 function pilihSoal(k) {
   const m = kini(k), p = posisi(k, m), acak = a => a.map(x => [Math.random(), x]).sort((x, y) => x[0] - y[0]).map(x => x[1]);
   const akhir = k.riwayat.at(-1);
-  const baru = m && p ? m.soal.filter(s => s.sesudah < p.slide).map(s => ({ ...s, m: m.id })) : [];
-  const lama = daftar(k).filter(x => k.selesai.includes(x.id)).flatMap(x => x.soal.map(s => ({ ...s, m: x.id })));
+  /* Soal "ingat" dari spreadsheet ikut dipakai. Untuk materi yang masih berjalan, soal itu menunggu sampai tujuannya mulai dibahas. */
+  const lembar = (x, siap) => Sheet.untuk(x.id).ingat.map(s => ({ t: polosTeks(s.t), j: polosTeks(s.j), tp: +s.tp.slice(2) - 1, m: x.id })).filter(s => !siap || siap.has(s.tp));
+  const bawaan = m && p ? m.soal.filter(s => s.sesudah < p.slide).map(s => ({ ...s, m: m.id })) : [];
+  const baru = m ? [...bawaan, ...lembar(m, new Set(bawaan.map(s => s.tp)))] : [];
+  const lama = daftar(k).filter(x => k.selesai.includes(x.id)).flatMap(x => [...x.soal.map(s => ({ ...s, m: x.id })), ...lembar(x)]);
   const semua = [...baru, ...lama], ulang = akhir ? semua.filter(s => s.m === akhir.materi && akhir.ulang.includes(s.tp)) : [], hasil = [];
   for (const grup of [ulang, baru, lama, semua, semua, semua]) { if (hasil.length === 3) break; const s = acak(grup).find(x => !hasil.some(y => y.t === x.t)); if (s) hasil.push(s); }
   return hasil;
@@ -131,7 +146,11 @@ function formTutup(k) {
   const m = kini(k), p = posisi(k, m), f = $('#f-tutup'); if (!m) return; aktif = k; f.reset();
   $('#w-slide').hidden = !p;
   f.slide.replaceChildren(...(p ? p.daftar.map((t, i) => h('option', { value: i + 1 }, `${i + 1}. ${t}`)) : [])); if (p) f.slide.value = p.slide;
-  $('#tp').replaceChildren(...m.tp.map((t, i) => h('label', { className: 'cek' }, h('input', { type: 'checkbox', name: 'ulang', value: i }), t)));
+  const terbaru = {}, akhir = k.riwayat.at(-1)?.tgl || 0;                     // per tujuan, hanya hasil terakhir sejak pertemuan sebelumnya
+  hasilCek(k, m).filter(x => x.waktu > akhir).sort((a, b) => a.waktu - b.waktu).forEach(x => { terbaru[x.tp] = x; });
+  const rendah = Object.values(terbaru).filter(x => x.benar / x.total < .8);
+  $('#tp').replaceChildren(...m.tp.map((t, i) => h('label', { className: 'cek' }, h('input', { type: 'checkbox', name: 'ulang', value: i, checked: rendah.some(x => x.tp === i) }), t)));
+  if (rendah.length) $('#tp').append(h('p', { className: 'soft' }, 'Ditandai otomatis karena jawaban tepat di bawah 80%: ' + rendah.map(x => `${x.judul} (${Math.round(x.benar / x.total * 100)}%)`).join(', ') + '. Ubah bila perlu.'));
   $('#d-tutup').showModal();
 }
 $('#f-tutup').onsubmit = e => {
@@ -147,9 +166,10 @@ function panelGuru(k) {
   const nama = r => { const m = MATERI.find(x => x.id === r.materi); return r.ulang.map(i => m?.tp[i]).filter(Boolean).join(', '); };
   let yakin = false;
   const hapus = h('button', { className: 'btn bhy', onclick: () => { if (!yakin) { yakin = true; hapus.textContent = 'Tekan sekali lagi untuk menghapus'; return; }
-    MATERI.forEach(m => { try { localStorage.removeItem(POS(k.id, m.id)); } catch { /* penyimpanan diblokir */ } }); D.kelas = D.kelas.filter(x => x !== k); simpan(); $('#d-guru').close(); location.hash = ''; } }, 'Hapus kelas');
+    MATERI.forEach(m => { try { localStorage.removeItem(POS(k.id, m.id)); localStorage.removeItem(CEK(k.id, m.id)); localStorage.removeItem(`papan-jalur:${k.id}:${m.id}`); } catch { /* penyimpanan diblokir */ } }); D.kelas = D.kelas.filter(x => x !== k); simpan(); $('#d-guru').close(); location.hash = ''; } }, 'Hapus kelas');
   $('#isi-guru').replaceChildren(h('p', { className: 'soft' }, 'Panel ini ikut terlihat bila layar laptop sedang ditampilkan di proyektor.'),
     k.riwayat.length ? h('ol', { className: 'riw' }, [...k.riwayat].reverse().map(r => h('li', { value: k.riwayat.indexOf(r) + 1 }, h('b', {}, tgl(r.tgl)), `: ${r.judul}${r.selesai ? ', selesai' : r.bagian ? `, sampai "${r.bagian}"` : ''}.`, r.ulang.length ? ` Perlu diulang: ${nama(r)}.` : '', r.catatan ? ` ${r.catatan}` : ''))) : h('p', {}, 'Belum ada pertemuan yang dicatat.'),
+    ...daftar(k).map(m => [m, hasilCek(k, m)]).filter(x => x[1].length).map(([m, c]) => h('div', {}, h('b', {}, 'Jawaban tepat, ' + m.judul), h('ul', { style: 'margin:0;padding-left:1.2em' }, c.map(x => h('li', {}, `${x.judul}: ${x.benar} dari ${x.total} murid (${Math.round(x.benar / x.total * 100)}%), ${tgl(x.waktu)}`))))),
     h('div', { className: 'aksi' }, h('button', { className: 'btn', autofocus: true, onclick: () => $('#d-guru').close() }, 'Tutup'), h('button', { className: 'btn o', onclick: () => { $('#d-guru').close(); formKelas(k); } }, 'Ubah kelas'), hapus));
   $('#d-guru').showModal();
 }
@@ -171,6 +191,21 @@ $('#f-kelas').onsubmit = e => {
   simpan(); $('#d-kelas').close(); rute();
 };
 document.querySelectorAll('[data-tutup]').forEach(b => { b.onclick = () => b.closest('dialog').close(); });
+
+/* ---------- Spreadsheet ---------- */
+function isiSheet(pesan = '', buruk = false) {
+  const r = Sheet.ringkas(), st = $('#st-sheet'), baru = r ? r.kelas.filter(x => MAPEL(x) && !D.kelas.some(k => Sheet.kelasSama(k.nama) === x.nama && k.mapel === MAPEL(x)[0])) : [];
+  st.className = buruk ? 'psn' : ''; st.textContent = pesan || (r ? `Terakhir diambil ${new Date(r.waktu).toLocaleString('id-ID', { dateStyle: 'medium', timeStyle: 'short' })}.` : 'Belum ada data dari spreadsheet.');
+  $('#b-putus').hidden = !r && !Sheet.sambungan().url;
+  $('#isi-sheet').replaceChildren(...(r ? [h('p', {}, `${r.murid} murid di ${r.kelas.length} kelas, ${r.soal} soal siap dipakai.`),
+    r.salah.length && h('details', {}, h('summary', {}, `${r.salah.length} baris soal belum bisa dipakai`), h('ul', {}, r.salah.slice(0, 40).map(x => h('li', {}, `Baris ${x.baris}${x.id ? ' (' + x.id + ')' : ''}: ${x.sebab}`)))),
+    baru.length && h('button', { type: 'button', className: 'btn o', style: 'justify-self:start', onclick: () => { baru.forEach((x, i) => { const [mapel, tingkat] = MAPEL(x); D.kelas.push({ id: Date.now().toString(36) + i, nama: x.nama, mapel, tingkat, jadwal: [], selesai: [], riwayat: [] }); }); simpan(); rute(); isiSheet(`${baru.length} kelas ditambahkan. Jadwalnya bisa diisi lewat Guru, Ubah kelas.`); } }, `Buat ${baru.length} kelas dari spreadsheet`)].filter(Boolean) : []));
+}
+const MAPEL = x => { const t = x.nama.split(' ')[0], m = [...document.querySelector('#f-kelas').mt.options].map(o => o.value.split('|')); return m.find(([a, b]) => a.toLowerCase() === x.mapel.toLowerCase() && b === t); };
+function bukaSheet() { const s = Sheet.sambungan(), f = $('#f-sheet'); f.url.value = s.url; f.kunci.value = s.kunci; isiSheet(); $('#d-sheet').showModal(); }
+$('#f-sheet').onsubmit = async e => { e.preventDefault(); const f = e.target, b = $('#b-ambil'); b.disabled = true; $('#st-sheet').className = ''; $('#st-sheet').textContent = 'Mengambil data …';
+  try { await Sheet.ambil(f.url.value, f.kunci.value); isiSheet('Data baru sudah tersimpan di laptop ini.'); rute(); } catch (x) { isiSheet(x.message, true); } b.disabled = false; };
+(() => { let yakin = false; const b = $('#b-putus'); b.onclick = () => { if (!yakin) { yakin = true; b.textContent = 'Tekan sekali lagi'; setTimeout(() => { yakin = false; b.textContent = 'Hapus dari laptop ini'; }, 3500); return; } yakin = false; b.textContent = 'Hapus dari laptop ini'; Sheet.putus(); $('#f-sheet').reset(); isiSheet('Nama murid, soal, dan kunci sudah dihapus dari laptop ini. Spreadsheet tidak berubah.'); rute(); }; })();
 
 /* ---------- Cadangan ---------- */
 function unduh() {
