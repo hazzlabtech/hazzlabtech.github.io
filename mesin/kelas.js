@@ -65,7 +65,7 @@ const TIPE_KELAS = {
 
   /* INGAT: mengingat tanpa membuka catatan. Dengan s.hitung, slide ini menjadi tiket keluar. */
   ingat(s, el) {
-    const pool = [...s.soal, ...(s.hitung ? [] : SHEET_SOAL.ingat)], n = s.banyak || s.soal.length;
+    const pool = [...s.soal, ...(s.hitung ? [] : SHEET_SOAL.ingat.filter(x => !s.lembar || s.lembar.includes(x.tp)))], n = s.banyak || s.soal.length;
     el.innerHTML = kpl(s) + `<div class="aksi"><p class="lead" style="flex:1 1 18em">${s.ajakan || 'Tutup buku. Tulis yang kamu ingat, boleh salah. Tidak dinilai.'}</p>${TIMER_HTML}</div><ol class="kol ig"></ol><div class="aksi ia"><button class="btn" data-m></button>${pool.length > n ? '<button class="btn o" data-g>Ganti soal</button>' : ''}${s.hitung ? '<span class="tk-h" hidden><label>Benar 2 atau 3 soal: <input type="number" min="0" max="60" data-b></label> <label>dari <input type="number" min="0" max="60" data-n> murid</label> <button class="btn o" data-c>Simpan</button></span>' : ''}</div><div class="umpan" hidden aria-live="polite"></div>`;
     timer(el, s.durasi || 180); const m = $('[data-m]', el), U = $('.umpan', el); let k;
     const g = () => { const j = $$('.ig .jw', el); j.forEach((x, i) => x.hidden = i >= k); m.disabled = k >= j.length; m.textContent = k >= j.length ? 'Semua sudah dibuka' : `Buka jawaban nomor ${k + 1}`; if (s.hitung) $('.tk-h', el).hidden = k < j.length; };

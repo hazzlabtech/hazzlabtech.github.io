@@ -191,7 +191,7 @@ for (let i = BANK.length - 1; i >= 0; i--) if (SHEET_SOAL.mati.includes(BANK[i].
 const DIPAKAI = new Set(SLIDES.filter(s => s.tipe === 'penentu').flatMap(s => s.soal.map(q => q.id)));   // soal penentu yang sudah punya slide
 
 const RENDER = {
-  ...TIPE_KELAS,
+  ...TIPE_KELAS, ...(typeof TIPE_RELASI === 'undefined' ? {} : TIPE_RELASI),
   judul(s, el) {
     const teks = `<p class="eb">${CONFIG.mapel} · Kelas ${CONFIG.kelas} · Fase ${CONFIG.fase}</p><h1>${s.judul}</h1><p class="lead">${s.sub || ''}</p>
       <div class="aksi"><button class="btn" data-go="1">Mulai belajar →</button></div><p class="soft"><b>${CONFIG.guru}</b> · ${CONFIG.sekolah}<br>${CONFIG.pertemuan} pertemuan, masing-masing ${CONFIG.jp} JP x ${CONFIG.menitJP} menit. Tekan Mulai jam (atau tombol J) saat pelajaran dimulai.</p>`;
@@ -490,7 +490,7 @@ const RENDER = {
     if (!S.jalur) S.jalur = bacaJalur();
     el.innerHTML = kpl(s) + `<div class="aksi"><p class="lead" style="flex:1 1 20em">${s.soal}</p>${TIMER_HTML}<button class="btn o" data-b>Soal baru</button></div><div class="kol3">${JALUR.map((j, i) => `<section class="kartu jk"><header><div class="gl">${gelas(j.isi)}</div><div><b>${j.n}</b><br><span class="soft jm"></span></div><div class="aksi"><button class="btn o s" data-p="${i}">Petunjuk</button><button class="btn o s" data-k="${i}">Jawaban</button></div></header><p class="soft">${s.tugas[i]}</p><ol></ol></section>`).join('')}</div>`;
     const kl = $$('.jk', el); timer(el, s.durasi);
-    const isi = () => kl.forEach((x, i) => { const pool = acak(BANK.filter(b => b.level === i + 1 && b.tipe === 'gen' && !b.gambarPerlu)), q = []; for (let n = 0; n < s.banyak[i]; n++) { let c, aman = 0; do { c = buatSoal(pool[n % pool.length]).mentah; } while (q.some(z => z.soal === c.soal) && ++aman < 20); q.push(c); }
+    const isi = () => kl.forEach((x, i) => { const pool = acak(BANK.filter(b => b.level === i + 1 && b.tipe === 'gen' && !b.gambarPerlu && (!s.tag || b.tag === s.tag))), q = []; for (let n = 0; n < s.banyak[i]; n++) { let c, aman = 0; do { c = buatSoal(pool[n % pool.length]).mentah; } while (q.some(z => z.soal === c.soal) && ++aman < 20); q.push(c); }
       $('ol', x).innerHTML = q.map(z => `<li>${z.soal.replace(/ Nilai x adalah …$/, '')}<small class="pt" hidden>${z.petunjuk[0]}</small><small class="kj" hidden>${z.langkah.join('<br>')}</small></li>`).join(''); });
     $$('[data-p],[data-k]', el).forEach(b => b.onclick = () => { const t = $$(b.dataset.p ? '.pt' : '.kj', b.closest('.jk')), buka = t[0].hidden; t.forEach(x => x.hidden = !buka); });
     $('[data-b]', el).onclick = isi; isi();
@@ -522,9 +522,10 @@ const JAM = { dasar: 0, mulai: null, id: null, tanda: new Set() };          // d
 const mmss = d => { d = Math.max(0, Math.ceil(d)); return String(Math.floor(d / 60)).padStart(2, '0') + ':' + String(d % 60).padStart(2, '0'); };
 const terpakai = () => (JAM.dasar + (JAM.mulai !== null ? Date.now() - JAM.mulai : 0)) / 1000;
 function tampilJam() {
+  const pita = pitaKini();
   const e = terpakai(), sisa = TOTAL_DETIK - e, ada = JAM.mulai !== null || JAM.dasar > 0, [a, b] = RENCANA[S.aktif].map(v => v - AWAL_RENCANA), w = $('#jam-sisa'), c = $('#jam-jadwal');
   w.textContent = mmss(sisa); w.classList.toggle('habis', sisa <= 0);
-  $('#mk').style.left = Math.min(100, (e + AWAL_RENCANA) / JUMLAH_DETIK * 100) + '%'; $('#mk').hidden = !ada;
+  $('#mk').style.left = Math.max(0, Math.min(100, (e + AWAL_RENCANA - pita.t0) / (pita.t1 - pita.t0) * 100)) + '%'; $('#mk').hidden = !ada;
   let t = '', k = ''; c.hidden = !ada; $('#jam-slide').hidden = ada;
   if (ada && e < a) t = 'Lebih cepat ' + mmss(a - e) + '';
   else if (ada && e > b) { t = '⚠ Terlambat ' + mmss(e - b); k = ' tl'; }
@@ -555,9 +556,10 @@ $('#b-jam').onclick = jamToggle;
 /* ---------- Navigasi ---------- */
 const stage = $('#stage'), ONSHOW = [];
 /* Pita tahap: Buka, Niteni, Nirokke, Nambahi, Tutup. Lebarnya sebanding dengan waktu; ketuk untuk melompat. */
-const TAHAP = SLIDES.reduce((a, s, i) => { if (!s.waktu) return a; const k = a[a.length - 1]; if (k && k.n === s.n) { k.z = i; k.t1 = RENCANA[i][1]; } else a.push({ n: s.n, a: i, z: i, t0: RENCANA[i][0], t1: RENCANA[i][1] }); return a; }, []);
+const TAHAP = SLIDES.reduce((a, s, i) => { if (!s.waktu) return a; const k = a[a.length - 1]; if (k && k.n === s.n && k.p === s.p) { k.z = i; k.t1 = RENCANA[i][1]; } else a.push({ n: s.n, p: s.p, a: i, z: i, t0: RENCANA[i][0], t1: RENCANA[i][1] }); return a; }, []);
+const PITA = CONFIG.pertemuan > 2, pitaKini = () => { const p = SLIDES[S.aktif].p || CONFIG.pertemuan, t = TAHAP.filter(x => x.p === p); return PITA && t.length ? { p, t0: t[0].t0, t1: t[t.length - 1].t1 } : { p: 0, t0: 0, t1: JUMLAH_DETIK }; };   // banyak pertemuan: pita hanya memuat pertemuan yang dibuka
 function pasangTahap() { const pb = $('#pb'); TAHAP.forEach((t, i) => { const b = document.createElement('button'); b.type = 'button'; b.className = 'tahap'; b.style.flexGrow = t.t1 - t.t0; b.innerHTML = `<i></i><span>${t.n}</span>`; b.onclick = () => go(t.a); pb.insertBefore(b, $('#mk')); }); }
-function tampilTahap(i) { $$('.tahap').forEach((b, k) => { const t = TAHAP[k], isi = i > t.z ? 1 : i < t.a ? 0 : (RENCANA[i][1] - t.t0) / (t.t1 - t.t0); $('i', b).style.width = isi * 100 + '%'; b.setAttribute('aria-current', i >= t.a && i <= t.z); }); }
+function tampilTahap(i) { const pt = pitaKini().p; $$('.tahap').forEach((b, k) => { const t = TAHAP[k]; b.hidden = !!pt && t.p !== pt; const isi = i > t.z ? 1 : i < t.a ? 0 : (RENCANA[i][1] - t.t0) / (t.t1 - t.t0); $('i', b).style.width = isi * 100 + '%'; b.setAttribute('aria-current', i >= t.a && i <= t.z); }); }
 function renderSemua() {
   TIM.forEach(clearInterval); TIM.clear(); TIM_PN.forEach(clearInterval); TIM_PN.clear(); stage.innerHTML = ''; ONSHOW.length = 0;
   SLIDES.forEach((s, i) => { const el = document.createElement('section'); el.className = 'slide'; el.dataset.tipe = s.tipe; el.hidden = true; el.setAttribute('aria-label', `Slide ${i + 1}: ${polos(s.judul || '')}`);
@@ -577,7 +579,7 @@ const penuh = () => { try { const p = document.fullscreenElement ? document.exit
 /* ---------- Dialog menu & panel guru ---------- */
 const dm = $('#dm'), dg = $('#dg');
 function bukaMenu() { const tot = SLIDES.reduce((a, s) => a + (s.waktu || 0), 0); $('#mt').textContent = tot ? `Alur ${tot} menit dari ${RENCANA_MENIT} menit (${CONFIG.pertemuan} x ${CONFIG.jp} JP)` + (tot === RENCANA_MENIT ? '' : ' · ⚠ tidak sama') : '';
-  $('#mg').innerHTML = SLIDES.map((s, i) => `<button type="button" data-ke="${i}" ${i === S.aktif ? 'aria-current="true"' : ''}><small>${i + 1} · ${s.n}${s.p ? ' · Pertemuan ' + s.p : ''} · ${s.label || s.tipe}${s.waktu ? ' · ' + s.waktu + ' mnt' : ''}</small>${esc(polos(s.judul || ''))}</button>`).join(''); dm.showModal(); }
+  $('#mg').innerHTML = SLIDES.map((s, i) => `${PITA && (!i || SLIDES[i - 1].p !== s.p) ? `<h3>${s.p ? 'Pertemuan ' + s.p : 'Tambahan'}</h3>` : ''}<button type="button" data-ke="${i}" ${i === S.aktif ? 'aria-current="true"' : ''}><small>${i + 1} · ${s.n}${s.p ? ' · Pertemuan ' + s.p : ''} · ${s.label || s.tipe}${s.waktu ? ' · ' + s.waktu + ' mnt' : ''}</small>${esc(polos(s.judul || ''))}</button>`).join(''); dm.showModal(); }
 function tabGuru(n) { $$('[data-tab]', dg).forEach(b => b.setAttribute('aria-selected', b.dataset.tab === n)); $$('[data-p]', dg).forEach(p => p.hidden = p.dataset.p !== n); }
 function bukaGuru(n = 'alat') { const s = SLIDES[S.aktif]; $('#cat-meta').textContent = `Slide ${S.aktif + 1} · ${s.label || s.tipe}${s.waktu ? ' · sekitar ' + s.waktu + ' menit' : ''}`; $('#cat-isi').textContent = s.catatan || 'Belum ada catatan untuk slide ini.';
   const per = l => BANK.filter(b => b.level === l).length; $('#kisi').textContent = `Bank soal: Level 1 = ${per(1)} butir, Level 2 = ${per(2)}, Level 3 = ${per(3)}${per(4) ? `, Pengayaan = ${per(4)}` : ''}. Total ${BANK.length} butir (soal bertipe gen menghasilkan angka baru setiap kali). Dari spreadsheet: ${SHEET_SOAL.latihan.length + SHEET_SOAL.penentu.length + SHEET_SOAL.ingat.length + SHEET_SOAL.juara.length} soal.`; isiRencana(); tabGuru(n); if (!dg.open) dg.showModal(); }

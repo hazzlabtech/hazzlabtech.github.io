@@ -216,6 +216,14 @@ footer.nav:has(#ak-bar:not([hidden])) #cnt{margin:0 0 0 auto!important;padding-i
 .slide[data-tipe=lengkapi] .umpan{flex:1 1 18em}.lkp{margin:0;padding:0;list-style:none;display:grid;gap:.35em;counter-reset:l}.lkp li{counter-increment:l;display:grid;grid-template-columns:1.6em minmax(0,1.15fr) minmax(0,1fr);gap:.8em;align-items:center;background:var(--card);border:2px solid var(--line);border-radius:var(--r);padding:.3em .9em;min-height:2.6em}
 .lkp li::before{content:counter(l);font-weight:800;color:var(--acc)}.lkp b{font:800 1.4em/1.2 var(--fd)}.lkp .kosong{border-style:dashed;border-color:var(--acc);background:transparent}.lkp .kosong>*{visibility:hidden;position:relative}.lkp .kosong b::before{content:"giliranmu …";visibility:visible;position:absolute;left:0;font:500 .75em/1.6 var(--f);color:var(--soft)}
 .slide[data-tipe=lengkapi] .lead{font-size:1.3em;font-weight:600}
-.ig .kartu{display:flex;gap:.8em;align-items:center}.ig .kartu>div{flex:1;font-size:1.22em}.ig .jw{color:var(--ok);font-weight:700;margin-top:.15em}.tk-h input{width:4em;text-align:center}
+.ig .kartu{display:flex;gap:.8em;align-items:center;padding:.5em .9em}.kol.ig{gap:.45em}.ig p{line-height:1.35}.ig .kartu>div{flex:1;font-size:1.22em}.ig .jw{color:var(--ok);font-weight:700;margin-top:.15em}.tk-h input{width:4em;text-align:center}
 .jr .st{font-size:1.18em;line-height:1.5}.jr .umpan{line-height:1.5}
 @media(max-width:900px){.slide .pn{grid-template-columns:1fr}.lkp li{grid-template-columns:1.4em 1fr}.lkp .soft{grid-column:2}#ak-bar{order:3;flex-basis:100%}footer.nav{flex-wrap:wrap}}
+/* ===== Relasi: panah, pasangan, titik ===== */
+.pnh [data-a],.pnh [data-b],.ttk [data-t]{cursor:pointer;outline:none}.pnh [data-a]:hover rect,.pnh [data-b]:hover rect{stroke:var(--acc);stroke-width:2}.pnh :focus-visible rect{stroke:var(--gold);stroke-width:4}.ttk [data-t]:hover .nk:not(.on){r:9px;fill:var(--gold)}.ttk :focus-visible .nk{stroke:var(--gold);stroke-width:5}
+.hpb{font:700 1.15em/1.5 var(--fd);overflow-wrap:anywhere}.ps1{white-space:nowrap}.rl .svg{touch-action:pan-y}.ubh{font-size:.85em;text-align:left}.ubh input{width:12em}.ubh .aksi{margin-top:.4em}
+@media(min-width:901px){.gk.rl.w1{grid-template-columns:minmax(0,1.35fr) minmax(0,1fr)}.gk.rl.w2{grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,.72fr);gap:.8em}.gk.rl.w2 .btn{padding-inline:.8em}}
+.kbesar{display:grid;gap:.1em;place-items:center;text-align:center;border:3px solid var(--gold);border-radius:var(--r);background:var(--card);padding:.5em 1em;min-height:5em}.kbesar b{font:800 2.1em/1.15 var(--fd)}
+.wd .btn{width:100%;font-size:1.15em}.wd ul{margin:.5em 0 0;padding-left:1.2em;columns:2}.wd .kartu{min-height:7em}
+/* Pita tahap untuk materi dengan banyak pertemuan: hanya pertemuan yang sedang dibuka */
+.menu h3{grid-column:1/-1;margin-top:.4em}

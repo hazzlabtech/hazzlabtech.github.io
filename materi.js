@@ -24,6 +24,23 @@ const MATERI = [
     ]
   },
   {
+    id: 'relasi', mapel: 'Matematika', tingkat: 'VIII', judul: 'Relasi', url: 'relasi/index.html',
+    ringkas: 'Santri dan kamarnya, bilangan dan faktornya: menuliskan hubungan dua himpunan dengan panah, pasangan, dan titik.',
+    tp: ['Himpunan dan arti relasi', 'Tiga cara menyajikan relasi', 'Soal cerita'],
+    soal: [
+      { tp: 0, sesudah: 7, t: 'Apakah "makanan yang enak" sebuah himpunan? Jelaskan.', j: 'Bukan, karena enak tidak punya batas yang jelas.' },
+      { tp: 0, sesudah: 8, t: 'Daftarlah anggota {x | 2 ≤ x < 7, x bilangan asli}.', j: '{2, 3, 4, 5, 6}' },
+      { tp: 0, sesudah: 10, t: 'Himpunan huruf pada kata "pesantren". Berapa banyak anggotanya?', j: '7, yaitu p, e, s, a, n, t, r' },
+      { tp: 0, sesudah: 16, t: 'A = {2, 3}, B = {4, 9}. Relasi dari A ke B "akar kuadrat dari". Sebutkan panahnya.', j: '2 → 4 dan 3 → 9' },
+      { tp: 0, sesudah: 16, t: 'Apa beda kodomain dan range?', j: 'Kodomain: seluruh himpunan B. Range: anggota B yang mendapat pasangan.' },
+      { tp: 1, sesudah: 25, t: 'A = {1, 3}, B = {2, 4}. Relasi "kurang dari". Tulis himpunan pasangan berurutannya.', j: '{(1, 2), (1, 4), (3, 4)}' },
+      { tp: 1, sesudah: 25, t: 'Mengapa (3, 6) tidak sama dengan (6, 3)?', j: 'Yang pertama anggota A dan yang kedua anggota B, jadi urutannya tidak boleh ditukar.' },
+      { tp: 1, sesudah: 34, t: 'Titik (2, 1), (2, 4), (3, 4) menyajikan sebuah relasi. Sebutkan range-nya.', j: '{1, 4}' },
+      { tp: 1, sesudah: 34, t: 'Pada diagram Cartesius, apa arti tiga titik yang berjajar tegak?', j: 'Satu anggota A punya tiga pasangan.' },
+      { tp: 2, sesudah: 43, t: 'Ali piket Senin dan Rabu, Umar piket Rabu. Tulis relasi "piket pada hari" sebagai himpunan pasangan.', j: '{(Ali, Senin), (Ali, Rabu), (Umar, Rabu)}' }
+    ]
+  },
+  {
     id: 'translasi', mapel: 'Matematika', tingkat: 'IX', judul: 'Translasi (Pergeseran)', url: 'translasi/index.html',
     ringkas: 'Memindahkan titik, garis, dan bangun datar pada bidang Kartesius, mulai dari lemari yang digeser di lantai kelas.',
     tp: ['Bayangan titik', 'Bayangan garis dan bangun datar', 'Soal cerita'],

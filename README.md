@@ -9,7 +9,7 @@ Satu mesin untuk semua materi. Tiap materi hanya berisi pelajarannya sendiri.
 | Berkas | Isi | Kapan diubah |
 | --- | --- | --- |
 | `mesin/` | Mesin slide, alat gambar, dan tampilan | Saat memperbaiki atau menambah fitur untuk semua materi |
-| `plsv/`, `translasi/` | Satu folder untuk satu materi: `index.html`, `isi.js`, `adegan.js` | Saat mengubah isi pelajaran |
+| `plsv/`, `relasi/`, `translasi/` | Satu folder untuk satu materi: `index.html`, `isi.js`, `adegan.js` | Saat mengubah isi pelajaran |
 | `contoh/` | Kerangka materi baru, tidak muncul di halaman depan | Disalin, tidak perlu diubah |
 | `materi.js` | Daftar dan urutan materi, ditambah soal pembuka | Setiap menambah materi |
 | `spreadsheet/Kode.gs` | Penghubung spreadsheet (Google Apps Script), tanpa alamat dan kunci | Saat kolom spreadsheet berubah |
@@ -46,6 +46,8 @@ Alamat dan kunci tidak boleh ditulis di repositori ini.
 | `lengkapi` | Contoh yang langkahnya makin banyak dikerjakan murid |
 | `ingat` | Mengingat tanpa membuka catatan. Dengan `hitung: true` menjadi tiket keluar. |
 | `juara` | Soal bernalar dengan petunjuk bertahap |
+| `relasi` | Diagram panah, pasangan, dan diagram Cartesius yang saling mengikuti. Muat `../mesin/relasi.js` sebelum `isi.js` |
+| `kelompokkan` | Kartu dipilah ke dua wadah. Memakai berkas yang sama |
 
 Pintasan: R undian nama, W waktu, G panel guru, M daftar slide, J jam pelajaran, F layar penuh.
 
