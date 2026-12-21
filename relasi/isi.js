@@ -42,7 +42,7 @@ const SLIDES = [
     soal: 'Kerjakan tiga soal ini di buku, sendiri, 3 menit. Tidak dinilai.',
     butir: [{ t: 'Tulis semua faktor dari 12', j: '1, 2, 3, 4, 6, 12' }, { t: 'Tulis semua bilangan prima kurang dari 10', j: '2, 3, 5, 7' }, { t: 'Di mana titik (3, 2)? Ke kanan berapa, ke atas berapa?', j: '3 ke kanan, 2 ke atas' }],
     jalur: ['Mendaftar anggota, dengan petunjuk', 'Membaca notasi himpunan', 'Soal cerita, lalu membantu teman'],
-    catatan: 'Faktor, prima, dan letak titik dipakai terus di materi ini. Bila lebih dari separuh kelas salah di nomor 1 atau 2, ulas dulu sebelum lanjut. Masukkan jumlah murid tiap jalur; angkanya muncul lagi di slide Kerja menurut jalur.' },
+    catatan: 'Faktor, prima, dan letak titik dipakai terus di materi ini. Bila lebih dari separuh kelas salah di nomor 1 atau 2, ulas dulu sebelum lanjut. Masukkan jumlah murid tiap jalur; angkanya muncul lagi di slide Latihan bertingkat.' },
 
   { tipe: 'cerita', id: 'cerita1', waktu: 6, n: 'Niteni', p: 1, label: 'Dunia nyata', judul: 'Siapa yang harus maju?', adegan: adeganBaris, detik: 60,
     kisah: ['Delapan santri berbaris di halaman asrama.', 'Pengurus berkata, "Santri yang tinggi, maju!" Semua saling melihat. Tidak ada yang yakin.', 'Pengurus mengganti kalimatnya, "Santri berjilbab hijau, maju!" Tiga santri langsung maju.'],
@@ -78,7 +78,7 @@ const SLIDES = [
              opsi: [{ t: '6' }, { t: '8', s: 'Semua huruf dihitung. Huruf a yang berulang cukup ditulis sekali.' }, { t: '3', s: 'Yang dihitung hanya banyak huruf a. Yang ditanya banyak anggota yang berbeda.' }, { t: '5', s: 'Huruf a dibuang seluruhnya. Huruf yang berulang tetap ditulis satu kali.' }] }],
     catatan: PENENTU_CAT },
 
-  { tipe: 'jalur', id: 'jalur1', waktu: 13, n: 'Nirokke', p: 1, label: 'Kerja menurut jalur', judul: 'Isi gelasmu dari tempatmu sekarang', durasi: 600, banyak: [3, 3, 2], tag: 'himp', soal: 'Kerjakan soal di jalurmu. <b>Tulis anggotanya dulu</b>, baru hitung.', tugas: JALUR_TUGAS, catatan: '10 menit kerja, 3 menit mencocokkan. ' + JALUR_CAT },
+  { tipe: 'jalur', id: 'jalur1', waktu: 13, n: 'Nirokke', p: 1, label: 'Latihan bertingkat', judul: 'Isi gelasmu dari tempatmu sekarang', durasi: 600, banyak: [3, 3, 2], tag: 'himp', soal: 'Kerjakan soal di jalurmu. <b>Tulis anggotanya dulu</b>, baru hitung.', tugas: JALUR_TUGAS, catatan: '10 menit kerja, 3 menit mencocokkan. ' + JALUR_CAT },
 
   { tipe: 'ingat', id: 'tiket1', waktu: 5, n: 'Tiket', p: 1, label: 'Tiket keluar', judul: 'Tiga soal sebelum pulang', hitung: true, tp: 'TP1', durasi: 180, ajakan: AJAK_TIKET,
     soal: [{ t: 'Daftarlah anggota G = {bilangan prima kurang dari 15}.', j: 'G = {2, 3, 5, 7, 11, 13}' }, { t: 'H = {x | 5 < x ≤ 9, x bilangan asli}. Tentukan n(H).', j: 'H = {6, 7, 8, 9}, jadi n(H) = 4' }, { t: 'Apakah "santri yang rajin" sebuah himpunan? Beri alasan.', j: 'Bukan. Rajin tidak punya batas yang jelas.' }],
@@ -131,7 +131,7 @@ const SLIDES = [
              opsi: [{ t: 'Diagram itu tetap relasi' }, { t: 'Diagram itu bukan relasi', s: 'Mengira semua anggota A harus punya panah. Itu syarat fungsi, bukan relasi.' }, { t: 'Anggota itu bukan anggota A', s: 'Anggota tetap anggota, walaupun tidak punya pasangan.' }, { t: 'Himpunan B kurang anggotanya', s: 'Banyak anggota B tidak menentukan. Yang menentukan adalah aturan relasinya.' }] }],
     catatan: PENENTU_CAT },
 
-  { tipe: 'jalur', id: 'jalur2', waktu: 10, n: 'Nirokke', p: 2, label: 'Kerja menurut jalur', judul: 'Lanjutkan isi gelasmu', durasi: 480, banyak: [3, 2, 2], tag: 'rel', soal: 'Kerjakan soal di jalurmu. <b>Baca dari A ke B</b>, lalu gambar panahnya bila perlu.', tugas: JALUR_TUGAS, catatan: '8 menit kerja, 2 menit mencocokkan. ' + JALUR_CAT },
+  { tipe: 'jalur', id: 'jalur2', waktu: 10, n: 'Nirokke', p: 2, label: 'Latihan bertingkat', judul: 'Lanjutkan isi gelasmu', durasi: 480, banyak: [3, 2, 2], tag: 'rel', soal: 'Kerjakan soal di jalurmu. <b>Baca dari A ke B</b>, lalu gambar panahnya bila perlu.', tugas: JALUR_TUGAS, catatan: '8 menit kerja, 2 menit mencocokkan. ' + JALUR_CAT },
 
   { tipe: 'ingat', id: 'tiket2', waktu: 5, n: 'Tiket', p: 2, label: 'Tiket keluar', judul: 'Tiga soal sebelum pulang', hitung: true, tp: 'TP1', durasi: 180, ajakan: AJAK_TIKET,
     soal: [{ t: 'A = {3, 5}, B = {6, 9, 10}. Relasi dari A ke B "faktor dari". Tulis semua panahnya.', j: '3 → 6, 3 → 9, 5 → 10' }, { t: 'Dari soal nomor 1, tentukan range-nya.', j: '{6, 9, 10}' }, { t: 'Tulis satu relasi yang kamu lihat di pondok. Sebutkan himpunan A dan B-nya.', j: 'Jawaban bebas, misalnya A = santri, B = kitab, relasinya "sedang mengaji".' }], catatan: TIKET_CAT },
@@ -179,7 +179,7 @@ const SLIDES = [
     tetap: 'caranya. Ambil anggota A satu per satu, uji dengan semua anggota B, tulis (anggota A, anggota B).',
     catatan: 'Satu bagian saja yang berubah, supaya akibatnya terlihat. Perhatikan: 6 + 3 + 3 = 12 = 3 × 4. Tanyakan mengapa jumlahnya sama dengan semua pasangan yang mungkin.' },
 
-  { tipe: 'jalur', id: 'jalur3', waktu: 10, n: 'Nirokke', p: 3, label: 'Kerja menurut jalur', judul: 'Lanjutkan isi gelasmu', durasi: 480, banyak: [3, 2, 2], tag: 'pas', soal: 'Kerjakan soal di jalurmu. <b>Tulis pasangannya</b>, jangan hanya hasilnya.', tugas: JALUR_TUGAS, catatan: '8 menit kerja, 2 menit mencocokkan. ' + JALUR_CAT },
+  { tipe: 'jalur', id: 'jalur3', waktu: 10, n: 'Nirokke', p: 3, label: 'Latihan bertingkat', judul: 'Lanjutkan isi gelasmu', durasi: 480, banyak: [3, 2, 2], tag: 'pas', soal: 'Kerjakan soal di jalurmu. <b>Tulis pasangannya</b>, jangan hanya hasilnya.', tugas: JALUR_TUGAS, catatan: '8 menit kerja, 2 menit mencocokkan. ' + JALUR_CAT },
 
   { tipe: 'ingat', id: 'tiket3', waktu: 5, n: 'Tiket', p: 3, label: 'Tiket keluar', judul: 'Tiga soal sebelum pulang', hitung: true, tp: 'TP2', durasi: 180, ajakan: AJAK_TIKET,
     soal: [{ t: 'A = {2, 4}, B = {4, 8, 16}. Relasi "akar kuadrat dari". Tulis himpunan pasangan berurutannya.', j: '{(2, 4), (4, 16)}' }, { t: 'Gambar diagram panah untuk {(1, 5), (1, 6), (2, 6)}.', j: '1 → 5, 1 → 6, 2 → 6' }, { t: 'Seorang teman menulis (3, 6, 9) untuk panah 3 → 6 dan 3 → 9. Perbaiki.', j: '(3, 6), (3, 9)' }], catatan: TIKET_CAT },
@@ -223,7 +223,7 @@ const SLIDES = [
     kasus: { soal: 'Seorang murid menggambar relasi "faktor dari", dari A = {2, 3} ke B = {4, 6}.', s: 'faktor dari, {2, 3} ke {4, 6}', baris: ['Pasangannya (2, 4), (2, 6), dan (3, 6).', 'Anggota A di sumbu mendatar, anggota B di sumbu tegak.', 'Titik (2, 4): 4 ke kanan, 2 ke atas.', 'Titik (2, 6): 6 ke kanan, 2 ke atas.'], salah: 2, sebab: 'Angka pertama adalah anggota A, jadi dibaca di sumbu mendatar: <b>2 ke kanan, 4 ke atas</b>.', singkat: 'sumbunya tertukar', benar: 'titik (2, 4): 2 ke kanan, 4 ke atas' },
     catatan: 'Murid mencari baris pertama yang salah, lalu menulis satu kesalahannya sendiri dari pertemuan ini dengan empat baris yang sama di halaman belakang buku.' },
 
-  { tipe: 'jalur', id: 'jalur4', waktu: 10, n: 'Nirokke', p: 4, label: 'Kerja menurut jalur', judul: 'Lanjutkan isi gelasmu', durasi: 480, banyak: [3, 2, 2], tag: 'titik', soal: 'Kerjakan soal di jalurmu. <b>Gambar sumbunya</b> bila perlu.', tugas: JALUR_TUGAS, catatan: '8 menit kerja, 2 menit mencocokkan. ' + JALUR_CAT },
+  { tipe: 'jalur', id: 'jalur4', waktu: 10, n: 'Nirokke', p: 4, label: 'Latihan bertingkat', judul: 'Lanjutkan isi gelasmu', durasi: 480, banyak: [3, 2, 2], tag: 'titik', soal: 'Kerjakan soal di jalurmu. <b>Gambar sumbunya</b> bila perlu.', tugas: JALUR_TUGAS, catatan: '8 menit kerja, 2 menit mencocokkan. ' + JALUR_CAT },
 
   { tipe: 'benar-salah', id: 'bs4', waktu: 4, n: 'Nirokke', p: 4, label: 'Kuis cepat', judul: 'Benar atau salah?',
     pernyataan: [{ t: 'Titik-titik pada diagram Cartesius sebuah relasi harus dihubungkan dengan garis.', j: false, a: 'Biarkan berupa titik, karena hanya pasangan itu yang ada.' }, { t: 'Tiga titik berjajar tegak berarti satu anggota A punya tiga pasangan.', j: true, a: 'Angka pertamanya sama, angka keduanya berbeda.' }, { t: 'Banyak titik sama dengan banyak panah pada relasi yang sama.', j: true, a: 'Satu pasangan, satu panah, satu titik.' }, { t: 'Baris yang kosong berarti anggota B itu masuk range.', j: false, a: 'Baris kosong berarti tidak mendapat pasangan, jadi tidak masuk range.' }],
@@ -294,7 +294,7 @@ const SLIDES = [
   { tipe: 'latihan', id: 'latihan', waktu: 0, n: 'Tambahan', p: 0, label: 'Latihan tambahan', judul: 'Soal selalu baru', levelNama: ['Satu langkah', 'Menghitung pasangan', 'Bernalar'], catatan: 'Soal dibuat acak dengan angka berbeda dari seluruh materi.' }
 ];
 
-/* BANK SOAL. tag: himp, rel, pas, titik (dipakai slide Kerja menurut jalur tiap pertemuan). Bentuk butirnya dijelaskan di plsv/isi.js. */
+/* BANK SOAL. tag: himp, rel, pas, titik (dipakai slide Latihan bertingkat tiap pertemuan). Bentuk butirnya dijelaskan di plsv/isi.js. */
 const faktor = n => Array.from({ length: n }, (_, i) => i + 1).filter(k => n % k === 0), prima = n => n > 1 && faktor(n).length === 2;
 const ambilUrut = (a, n) => acak(a).slice(0, n).sort((p, q) => p - q), rentang = (a, b) => Array.from({ length: b - a + 1 }, (_, i) => a + i);
 const hitungP = (A, B, f) => A.flatMap(a => B.filter(b => f(a, b)).map(b => [a, b])), tulisP = P => `{${P.map(p => `(${p[0]}, ${p[1]})`).join(', ')}}`;

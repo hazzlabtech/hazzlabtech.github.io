@@ -28,7 +28,7 @@ const SLIDES = [
     soal: 'Kerjakan tiga soal ini di buku, sendiri, 3 menit. Tidak dinilai.',
     butir: [{ t: 'Isi titik-titik: … + 3 = 11', j: '8, karena 8 + 3 = 11' }, { t: 'Hitung 2 × 4 + 3', j: '11, kalikan dulu baru tambah' }, { t: 'Sederhanakan 5x − 2x', j: '3x, seperti 5 kardus diambil 2 kardus' }],
     jalur: ['Mulai dari soal dasar dengan petunjuk', 'Soal inti, dua ruas dan kurung', 'Soal cerita, lalu membantu teman'],
-    catatan: 'Asesmen awal untuk diferensiasi menurut kesiapan. Siswa mengoreksi sendiri, lalu menulis nama jalurnya di buku. Hitung dengan angkat tangan dan masukkan jumlahnya; angkanya muncul lagi di slide Kerja menurut jalur (tanpa nama siswa). Jalur bukan label tetap: siswa pindah jalur begitu siap. Jika lebih dari separuh kelas hanya benar 0 atau 1, ulas dulu operasi bilangan sebelum lanjut.' },
+    catatan: 'Asesmen awal untuk diferensiasi menurut kesiapan. Siswa mengoreksi sendiri, lalu menulis nama jalurnya di buku. Hitung dengan angkat tangan dan masukkan jumlahnya; angkanya muncul lagi di slide Latihan bertingkat (tanpa nama siswa). Jalur bukan label tetap: siswa pindah jalur begitu siap. Jika lebih dari separuh kelas hanya benar 0 atau 1, ulas dulu operasi bilangan sebelum lanjut.' },
 
   { tipe: 'cerita', id: 'cerita', waktu: 6, n: 'Niteni', p: 1, label: 'Dunia nyata', judul: 'Di kios jeruk', adegan: adeganPasar, detik: 60,
     kisah: ['Pak Hazz membeli jeruk untuk para santri. Ada dua kardus yang isinya sama, dan keduanya masih tertutup.', 'Penjual menaruh kedua kardus itu di piringan kiri. Timbangan langsung turun.', 'Penjual menambahkan tiga jeruk sebagai bonus.', 'Di piringan kanan ia menaruh jeruk satu per satu, sampai timbangan rata.'],
@@ -120,14 +120,14 @@ const SLIDES = [
     tetap: 'caranya. Kumpulkan x di satu ruas, kumpulkan angka di ruas lain, bagi, lalu periksa. Menukar kedua ruas tidak mengubah jawaban.',
     catatan: 'Bianshi, pembelajaran dengan variasi yang lazim di kelas matematika Tiongkok (satu soal banyak perubahan). Kuncinya satu bagian saja yang berubah, sehingga siswa melihat akibatnya. Alur tiap soal: baca, tebak, hitung di buku, cek. Jangan melompati tebakan. Baris ke-3 memberi jawaban negatif: tanyakan apakah x negatif masuk akal untuk kardus jeruk.' },
 
-  { tipe: 'jalur', id: 'jalur', waktu: 14, n: 'Nirokke', p: 2, label: 'Kerja menurut jalur', judul: 'Isi gelasmu dari tempatmu sekarang', durasi: 660, banyak: [3, 3, 2],
+  { tipe: 'jalur', id: 'jalur', waktu: 14, n: 'Nirokke', p: 2, label: 'Latihan bertingkat', judul: 'Isi gelasmu dari tempatmu sekarang', durasi: 660, banyak: [3, 3, 2],
     soal: 'Kerjakan soal di jalurmu. <b>Tulis baris asal-usulnya</b>, seperti baris merah tadi.',
     tugas: ['Boleh memakai petunjuk dan gambar neraca. Dua benar tanpa petunjuk? Pindah ke Menambah.', 'Tulis alasan tiap langkah. Dua benar berturut-turut? Pindah ke Berbagi.', 'Selesaikan, lalu dampingi satu teman di jalur Mengisi. Beri pertanyaan, bukan jawaban.'],
     catatan: 'Diferensiasi proses: tujuan sama, titik mulai dan bantuannya berbeda. 11 menit kerja, 3 menit mencocokkan. Dampingi dulu kelompok Mengisi. Tombol Petunjuk dan Jawaban bekerja per jalur. Soal baru mengganti semua soal dengan angka lain.' },
 
   { tipe: 'tinjau', id: 'tinjau', waktu: 5, n: 'Nirokke', p: 2, label: 'Buku salah', judul: 'Di baris mana jawabannya mulai salah?',
     kasus: { soal: 'Seorang siswa menyelesaikan 2(x + 3) = 16.', s: '2(x + 3) = 16', baris: ['2(x + 3) = 16', '2x + 3 = 16', '2x = 13', 'x = 6,5'], salah: 1, sebab: 'Angka 2 harus dikalikan dengan x <b>dan</b> dengan 3: 2(x + 3) = 2x + 6.', singkat: '3 lupa dikalikan 2', benar: '2x + 6 = 16, lalu 2x = 10, jadi x = 5' },
-    catatan: 'Cuoti ben (buku salah) adalah kebiasaan belajar siswa di Tiongkok: kesalahan dicatat beserta sebabnya, lalu dikerjakan ulang. Siswa mencari baris pertama yang salah, kemudian menulis satu kesalahannya sendiri dari kerja jalur dengan empat baris yang sama. Bila kuis pada bagian Tambahan dipakai, slide ini juga menampilkan soal yang salah dari kuis, benar-salah, dan latihan, lengkap dengan penyebab dan perbaikannya. Minta siswa memilih satu kesalahan, menjelaskan penyebabnya kepada teman, lalu mengerjakan ulang soal serupa di slide Latihan.' },
+    catatan: 'Cuoti ben (buku salah) adalah kebiasaan belajar siswa di Tiongkok: kesalahan dicatat beserta sebabnya, lalu dikerjakan ulang. Siswa mencari baris pertama yang salah, kemudian menulis satu kesalahannya sendiri dari latihan bertingkat dengan empat baris yang sama. Bila kuis pada bagian Tambahan dipakai, slide ini juga menampilkan soal yang salah dari kuis, benar-salah, dan latihan, lengkap dengan penyebab dan perbaikannya. Minta siswa memilih satu kesalahan, menjelaskan penyebabnya kepada teman, lalu mengerjakan ulang soal serupa di slide Latihan.' },
 
   { tipe: 'juara', id: 'juara', waktu: 9, n: 'Nambahi', p: 2, label: 'Soal juara', judul: 'Pilih satu soal, pikirkan sampai tuntas', durasi: 300,
     aturan: 'Lima menit tanpa petunjuk. Tulis yang sudah dicoba, termasuk yang gagal. Baru sesudah itu buka petunjuk pertama.',
