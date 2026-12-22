@@ -11,7 +11,10 @@ const CONFIG = {
   judul: 'Fungsi', mapel: 'Matematika', kelas: 'VIII', fase: 'D',
   guru: 'Pak Hazz', sekolah: 'MTs An-Nawawi 01 Berjan', jenjang: 'smp',
   id: 'fungsi', singkat: 'Fungsi', pertemuan: 4, jp: 2, menitJP: 35, positif: true,
-  tp: { TP1: 'Menjelaskan fungsi sebagai relasi khusus dan membedakan fungsi dengan bukan fungsi.', TP2: 'Menentukan domain, kodomain, range, dan banyak fungsi yang mungkin dari dua himpunan.', TP3: 'Menyajikan fungsi dengan diagram panah, himpunan pasangan, rumus, tabel, dan grafik.' }
+  tp: { TP1: 'Menjelaskan fungsi sebagai relasi khusus dan membedakan fungsi dengan bukan fungsi.', TP2: 'Menentukan domain, kodomain, range, dan banyak fungsi yang mungkin dari dua himpunan.', TP3: 'Menyajikan fungsi dengan diagram panah, himpunan pasangan, rumus, tabel, dan grafik.' },
+  kbc: { cinta: ['Cinta Ilmu', 'Cinta Tanah Air'], dpl: ['Penalaran kritis', 'Kewargaan'],
+    integrasi: 'Kunci sandi yang hanya punya satu arti seperti aturan yang jelas: setiap orang tahu tugas dan haknya. Menaati aturan bersama di asrama, madrasah, dan negara adalah bagian dari cinta tanah air.',
+    nilai: { t: 'Aturan asrama mana yang sudah jelas seperti fungsi, dan mana yang masih membingungkan? Bagaimana menyampaikan usul perbaikannya dengan sopan?', contoh: 'Jadwal mandi per kamar sudah jelas. Aturan memakai jemuran masih membingungkan, jadi aku akan mengusulkan pembagian tempat kepada pengurus dengan sopan.' } }
 };
 
 const SANTRI = ['Aisya', 'Dina', 'Fitri', 'Hana', 'Laila'], KAMAR = ['Kamar 1', 'Kamar 2', 'Kamar 3'], TINGGAL = [[0, 0], [1, 1], [2, 0], [3, 2], [4, 1]];

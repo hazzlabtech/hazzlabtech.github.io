@@ -12,7 +12,10 @@ const CONFIG = {
   judul: 'Persamaan Garis Lurus', mapel: 'Matematika', kelas: 'VIII', fase: 'D',
   guru: 'Pak Hazz', sekolah: 'MTs An-Nawawi 01 Berjan', jenjang: 'smp',
   id: 'persamaan-garis', singkat: 'Persamaan garis', pertemuan: 4, jp: 2, menitJP: 35, positif: false,
-  tp: { TP1: 'Menentukan persamaan garis yang melalui satu titik dengan gradien tertentu.', TP2: 'Menentukan persamaan garis yang melalui dua titik.', TP3: 'Menentukan persamaan garis yang sejajar atau tegak lurus garis lain dan menuliskannya dalam bentuk lain.', TP4: 'Menyusun persamaan garis dari situasi sehari-hari dan memakainya untuk menjawab pertanyaan.' }
+  tp: { TP1: 'Menentukan persamaan garis yang melalui satu titik dengan gradien tertentu.', TP2: 'Menentukan persamaan garis yang melalui dua titik.', TP3: 'Menentukan persamaan garis yang sejajar atau tegak lurus garis lain dan menuliskannya dalam bentuk lain.', TP4: 'Menyusun persamaan garis dari situasi sehari-hari dan memakainya untuk menjawab pertanyaan.' },
+  kbc: { cinta: ['Cinta Lingkungan', 'Cinta Diri dan Sesama Manusia'], dpl: ['Penalaran kritis', 'Kemandirian'],
+    integrasi: 'Menabung rutin di koperasi pondok melatih hidup hemat dan mandiri. Menghitung air yang terbuang dari ember bocor mengingatkan agar kebocoran segera diperbaiki dan air tidak diboroskan.',
+    nilai: { t: 'Kalau ada kran atau ember bocor di asrama, apa yang sebaiknya kamu lakukan?', contoh: 'Menampung air yang menetes agar tetap terpakai, lalu segera melapor kepada pengurus supaya diperbaiki.' } }
 };
 
 const PENENTU_CAT = 'Pertanyaan penentu. 1 menit berpikir sendiri, angkat kartu bersama, hitung, buka jawaban. 80% ke atas: lanjut. 50 sampai 79%: murid saling menjelaskan alasan 2 menit, lalu soal lain. Di bawah 50%: tekan tombol Ulang. Yang dibahas adalah alasannya, bukan siapa yang salah. Tanpa kartu: jari 1 sampai 4.';

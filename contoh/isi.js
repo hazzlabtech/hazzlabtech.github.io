@@ -9,7 +9,10 @@ const CONFIG = {
   judul: 'Contoh: Keliling Persegi Panjang', mapel: 'Matematika', kelas: 'VIII', fase: 'D',
   guru: 'Pak Hazz', sekolah: 'MTs An-Nawawi 01 Berjan', jenjang: 'smp',
   id: 'contoh', singkat: 'Contoh', pertemuan: 1, jp: 2, menitJP: 35, positif: true,   // id harus sama dengan id di materi.js. positif: hapus bila ada jawaban negatif
-  tp: { TP1: 'Menjelaskan arti keliling persegi panjang.', TP2: 'Menghitung keliling persegi panjang.' }
+  tp: { TP1: 'Menjelaskan arti keliling persegi panjang.', TP2: 'Menghitung keliling persegi panjang.' },
+  kbc: { cinta: ['Cinta Lingkungan', 'Cinta Ilmu'], dpl: ['Penalaran kritis', 'Kreativitas'],
+    integrasi: 'Memagari kebun madrasah menjaga tanaman dari kerusakan; merawat kebun adalah bentuk cinta lingkungan.',
+    nilai: { t: 'Tanaman apa yang ingin kamu tanam di kebun madrasah, dan bagaimana merawatnya?', contoh: 'Cabai, karena mudah dirawat: disiram pagi dan sore serta dibersihkan dari rumput liar.' } }
 };
 
 /* Gambar kecil khusus materi ini. Bila gambarnya banyak, pindahkan ke adegan.js. */

@@ -20,6 +20,7 @@ Satu mesin untuk semua materi. Tiap materi hanya berisi pelajarannya sendiri.
 
 1. Salin folder `contoh`, lalu beri nama baru dengan huruf kecil tanpa spasi, misalnya `relasi-fungsi`.
 2. Di `isi.js`, isi `CONFIG`, `SLIDES`, dan `BANK`. `CONFIG.id` disamakan dengan nama folder.
+   Isi juga `CONFIG.kbc` untuk Kurikulum Berbasis Cinta (Kepdirjen Pendis Nomor 6077 Tahun 2025): `cinta` (2 topik Panca Cinta), `dpl` (2 dimensi profil lulusan), `integrasi` (materi integrasi KBC, satu sampai dua kalimat), dan `nilai` (`t` pertanyaan renungan, `contoh` jawaban). Panca Cinta dan profil lulusan tampil di slide Tujuan, renungan di slide Refleksi, dan rinciannya di catatan guru slide Tujuan.
 3. Di `index.html`, ganti `title` dan `description`, lalu hapus baris `robots`.
 4. Di `materi.js`, tambahkan satu blok baru dengan `id` yang sama dan `url: 'relasi-fungsi/index.html'`.
 5. Klik ganda `index.html` di folder baru untuk mencoba. Setelah itu unggah folder baru dan `materi.js`.

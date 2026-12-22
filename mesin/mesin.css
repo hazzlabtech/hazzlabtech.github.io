@@ -255,3 +255,8 @@ footer.nav:has(#ak-bar:not([hidden])) #cnt{margin:0 0 0 auto!important;padding-i
 
 .slide[data-tipe=miring] .rt-f>span{white-space:nowrap}
 .tb-g.tg th{width:auto}.tb-g.tg th{white-space:nowrap}
+.kbc{display:flex;flex-wrap:wrap;gap:.3em 1.2em;align-items:center;margin-top:.5em;font-size:.82em;color:var(--soft)}.kbc b{color:var(--ink)}.kbc .kc{display:inline-block;background:var(--accw);color:var(--acc);font-weight:700;border-radius:999px;padding:.05em .6em;margin:.1em 0}.kbc-n summary{color:var(--ink)}
+.rf-b{display:grid;grid-template-columns:repeat(auto-fit,minmax(18em,1fr));gap:.6em;align-items:start}
+@media(max-width:900px){.rf-b{grid-template-columns:1fr}.rb .chip{flex:1 1 auto;min-width:5.6em;white-space:normal;line-height:1.15}}
+@media(min-width:901px){.slide[data-tipe=refleksi] .nilai{padding-block:.4em}.rf-b details p{font-size:.92em}}
+@media(max-width:900px){.slide[data-tipe=refleksi] div[style*="7.5em"]{grid-template-columns:minmax(0,1fr) 4.5em!important;gap:.5em!important}}

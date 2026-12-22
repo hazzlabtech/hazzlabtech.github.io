@@ -13,7 +13,10 @@ const CONFIG = {
   judul: 'Translasi (Pergeseran)', mapel: 'Matematika', kelas: 'IX', fase: 'D',
   guru: 'Pak Hazz', sekolah: 'MTs An-Nawawi 01 Berjan', jenjang: 'smp',          // 'sd' | 'smp' | 'sma' mengubah warna dan sudut
   id: 'translasi', singkat: 'Translasi', pertemuan: 2, jp: 2, menitJP: 35,   // 2 pertemuan x 2 JP x 35 menit = 140 menit (jam pelajaran madrasah 07.20 sampai 07.55)
-  tp: { TP1: 'Menentukan koordinat bayangan titik hasil translasi T(a, b) pada bidang Kartesius.', TP2: 'Menentukan bayangan garis dan bangun datar hasil translasi serta menjelaskan sifatnya.', TP3: 'Menyelesaikan masalah kontekstual yang berkaitan dengan translasi.' }
+  tp: { TP1: 'Menentukan koordinat bayangan titik hasil translasi T(a, b) pada bidang Kartesius.', TP2: 'Menentukan bayangan garis dan bangun datar hasil translasi serta menjelaskan sifatnya.', TP3: 'Menyelesaikan masalah kontekstual yang berkaitan dengan translasi.' },
+  kbc: { cinta: ['Cinta Diri dan Sesama Manusia', 'Cinta Lingkungan'], dpl: ['Kolaborasi', 'Penalaran kritis'],
+    integrasi: 'Memindahkan lemari bersama melatih gotong royong, dan menata kelas agar rapi dan nyaman adalah bentuk cinta pada lingkungan madrasah.',
+    nilai: { t: 'Apa yang bisa kamu lakukan bersama teman agar kelas tetap rapi dan nyaman dipakai?', contoh: 'Membagi tugas merapikan meja dan lemari, lalu mengembalikan barang ke tempatnya setelah dipakai.' } }
 };
 
 /* ---- LKPD (dicetak dari Panel guru). Nama sekolah, kelas, dan mapel diambil dari CONFIG. ----

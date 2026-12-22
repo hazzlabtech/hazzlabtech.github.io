@@ -10,7 +10,10 @@ const CONFIG = {
   judul: 'Grafik Persamaan Garis Lurus', mapel: 'Matematika', kelas: 'VIII', fase: 'D',
   guru: 'Pak Hazz', sekolah: 'MTs An-Nawawi 01 Berjan', jenjang: 'smp',
   id: 'grafik-garis', singkat: 'Grafik garis lurus', pertemuan: 3, jp: 2, menitJP: 35, positif: false,
-  tp: { TP1: 'Mengenali persamaan garis lurus dan menentukan titik-titik yang memenuhinya.', TP2: 'Menggambar grafik persamaan garis lurus dengan titik potong pada sumbu x dan sumbu y.', TP3: 'Menjelaskan pengaruh m dan c pada grafik y = mx + c dan memakainya pada masalah sehari-hari.' }
+  tp: { TP1: 'Mengenali persamaan garis lurus dan menentukan titik-titik yang memenuhinya.', TP2: 'Menggambar grafik persamaan garis lurus dengan titik potong pada sumbu x dan sumbu y.', TP3: 'Menjelaskan pengaruh m dan c pada grafik y = mx + c dan memakainya pada masalah sehari-hari.' },
+  kbc: { cinta: ['Cinta Diri dan Sesama Manusia', 'Cinta Ilmu'], dpl: ['Penalaran kritis', 'Kewargaan'],
+    integrasi: 'Motor pondok dibeli dari dana bersama. Merawatnya dengan baik adalah amanah dan membuat nilainya tidak cepat habis.',
+    nilai: { t: 'Barang milik pondok apa yang sering kamu pakai? Bagaimana cara merawatnya supaya awet?', contoh: 'Sapu dan alat kebersihan kamar: dipakai dengan hati-hati, dibersihkan, dan dikembalikan ke tempatnya.' } }
 };
 
 const PENENTU_CAT = 'Pertanyaan penentu. 1 menit berpikir sendiri, angkat kartu bersama, hitung, buka jawaban. 80% ke atas: lanjut. 50 sampai 79%: murid saling menjelaskan alasan 2 menit, lalu soal lain. Di bawah 50%: tekan tombol Ulang. Yang dibahas adalah alasannya, bukan siapa yang salah. Tanpa kartu: jari 1 sampai 4.';

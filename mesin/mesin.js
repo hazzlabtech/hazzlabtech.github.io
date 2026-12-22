@@ -200,7 +200,9 @@ const RENDER = {
     $('[data-go]', el).onclick = () => go(1);
   },
   materi(s, el) {
-    el.innerHTML = kpl(s) + `<ol class="kol">${s.poin.map((p, i) => `<li class="kartu"><b style="color:var(--acc)">${s.penanda === 'TP' ? 'TP' + (i + 1) : '•'}</b> ${p}</li>`).join('')}</ol>`;
+    const k = s.id === 'tujuan' && CONFIG.kbc;
+    el.innerHTML = kpl(s) + `<ol class="kol">${s.poin.map((p, i) => `<li class="kartu"><b style="color:var(--acc)">${s.penanda === 'TP' ? 'TP' + (i + 1) : '•'}</b> ${p}</li>`).join('')}</ol>`
+      + (k ? `<div class="kbc"><span><b>Panca Cinta:</b> ${k.cinta.map(c => `<span class="kc">${c}</span>`).join(' ')}</span><span><b>Profil lulusan:</b> ${k.dpl.join(', ')}</span></div>` : '');
   },
   simulasi(s, el) {
     const v = {}, rows = [], MAXB = 8; let sudah = false, buka = !s.tebak, alat = null;
@@ -410,12 +412,16 @@ const RENDER = {
   },
   refleksi(s, el) {
     el.innerHTML = kpl(s) + `<div style="display:grid;grid-template-columns:minmax(0,1fr) 7.5em;gap:1em;align-items:stretch"><div class="kol">${s.tujuan.map((t, i) => `<div class="kartu nilai" data-i="${i}"><p><b>${i + 1}.</b> ${t.t}</p><div class="rb" role="radiogroup" aria-label="Penilaian tujuan ${i + 1}" >${['Belum paham', 'Hampir paham', 'Sudah paham'].map((n, j) => `<button class="chip" role="radio" aria-checked="false" data-v="${j + 1}">${n}</button>`).join('')}</div></div>`).join('')}</div><div class="isi-g" style="height:100%;max-height:15em">${gelas(.05)}</div></div>
-      <div class="kol hs" aria-live="polite"></div><details class="kartu"><summary><b>Tiket keluar:</b> ${s.tiket}</summary><p style="margin-top:.5em">${s.contoh}</p></details>`;
+      <div class="kol hs" aria-live="polite"></div><div class="rf-b">${CONFIG.kbc && CONFIG.kbc.nilai ? `<details class="kartu kbc-n" name="rf"><summary><b>Renungan:</b> ${CONFIG.kbc.nilai.t}</summary><p style="margin-top:.5em">${CONFIG.kbc.nilai.contoh}</p></details>` : ''}<details class="kartu" name="rf"><summary><b>Tiket keluar:</b> ${s.tiket}</summary><p style="margin-top:.5em">${s.contoh}</p></details></div>`;
     const hasil = () => { const w = $('.hs', el); w.innerHTML = '';
-      s.tujuan.forEach((t, i) => { const r = S.rating[i]; if (!r || r === 3) return; const d = document.createElement('div'); d.className = 'umpan'; d.innerHTML = `Tujuan ${i + 1} masih ${r === 1 ? 'belum paham' : 'hampir paham'}. `;
-        const b = tombol('Ulangi slide terkait', 'btn s'); b.onclick = () => go(SLIDES.findIndex(x => x.id === t.ulang)); d.append(b); w.append(d); });
+      const kurang = s.tujuan.map((t, i) => [t, i, S.rating[i]]).filter(([, , r]) => r && r < 3);
+      if (kurang.length) { const d = document.createElement('div'); d.className = 'umpan'; d.style.cssText = 'display:flex;flex-wrap:wrap;gap:.4em;align-items:center'; d.append('Perlu diulang:');
+        kurang.forEach(([t, i, r]) => { const b = tombol(`Tujuan ${i + 1} (${r === 1 ? 'belum' : 'hampir'} paham)`, 'btn s'); b.onclick = () => go(SLIDES.findIndex(x => x.id === t.ulang)); d.append(b); }); w.append(d); }
       if (s.tujuan.every((t, i) => S.rating[i] === 3)) umpan(w.appendChild(document.createElement('div')), true, 'Mantap.', 'Coba jelaskan ketiga tujuan itu ke temanmu untuk memastikan.'); };
-    $$('[data-i]', el).forEach(r => $$('[data-v]', r).forEach(b => b.onclick = () => { S.rating[+r.dataset.i] = +b.dataset.v; $$('[data-v]', r).forEach(x => x.setAttribute('aria-checked', x === b)); isiGelas($('.isi-g', el), s.tujuan.reduce((t, _, i) => t + [0, .25, .6, 1][S.rating[i] || 0], 0) / s.tujuan.length * .92 + .04); hasil(); }));
+    const muat = () => { if (el.hidden || innerWidth <= 900) { el.style.fontSize = ''; return; } el.style.fontSize = ''; let f = 1; while ((stage.scrollHeight > stage.clientHeight + 1 || el.scrollHeight > el.clientHeight + 1) && f > .7) { f -= .03; el.style.fontSize = f + 'em'; } };   // layar lebar: kecilkan huruf sampai muat
+    $$('[data-i]', el).forEach(r => $$('[data-v]', r).forEach(b => b.onclick = () => { S.rating[+r.dataset.i] = +b.dataset.v; $$('[data-v]', r).forEach(x => x.setAttribute('aria-checked', x === b)); isiGelas($('.isi-g', el), s.tujuan.reduce((t, _, i) => t + [0, .25, .6, 1][S.rating[i] || 0], 0) / s.tujuan.length * .92 + .04); hasil(); muat(); }));
+    $$('details', el).forEach(d => d.addEventListener('toggle', muat));
+    return { onShow: () => requestAnimationFrame(muat) };
   },
   tinjau(s, el) {
     const c = s.kasus; let sudah = false;
@@ -562,6 +568,11 @@ const TAHAP = SLIDES.reduce((a, s, i) => { if (!s.waktu) return a; const k = a[a
 const PITA = CONFIG.pertemuan > 2, pitaKini = () => { const p = SLIDES[S.aktif].p || CONFIG.pertemuan, t = TAHAP.filter(x => x.p === p); return PITA && t.length ? { p, t0: t[0].t0, t1: t[t.length - 1].t1 } : { p: 0, t0: 0, t1: JUMLAH_DETIK }; };   // banyak pertemuan: pita hanya memuat pertemuan yang dibuka
 function pasangTahap() { const pb = $('#pb'); TAHAP.forEach((t, i) => { const b = document.createElement('button'); b.type = 'button'; b.className = 'tahap'; b.style.flexGrow = t.t1 - t.t0; b.innerHTML = `<i></i><span>${t.n}</span>`; b.onclick = () => go(t.a); pb.insertBefore(b, $('#mk')); }); }
 function tampilTahap(i) { const pt = pitaKini().p; $$('.tahap').forEach((b, k) => { const t = TAHAP[k]; b.hidden = !!pt && t.p !== pt; const isi = i > t.z ? 1 : i < t.a ? 0 : (RENCANA[i][1] - t.t0) / (t.t1 - t.t0); $('i', b).style.width = isi * 100 + '%'; b.setAttribute('aria-current', i >= t.a && i <= t.z); }); }
+/* KBC (Kurikulum Berbasis Cinta, Kepdirjen Pendis 6077/2025): CONFIG.kbc = {cinta: [2 topik Panca Cinta], dpl: [2 dimensi profil lulusan], integrasi: 'materi integrasi KBC', nilai: {t, contoh}}.
+   Ditampilkan di slide Tujuan dan Refleksi; rinciannya masuk ke catatan guru slide Tujuan. */
+if (CONFIG.kbc) { const k = CONFIG.kbc, t = SLIDES.find(s => s.id === 'tujuan'), r = SLIDES.find(s => s.tipe === 'refleksi');
+  if (t) t.catatan = `${t.catatan || ''} KBC. Topik Panca Cinta: ${k.cinta.join(' dan ')}. Materi integrasi KBC: ${k.integrasi} Dimensi profil lulusan: ${k.dpl.join(' dan ')}.`.trim();
+  if (r && k.nilai) r.catatan = `${r.catatan || ''} Renungan (KBC) dibahas lisan 1 menit setelah tiket keluar; tidak dinilai.`.trim(); }
 function renderSemua() {
   TIM.forEach(clearInterval); TIM.clear(); TIM_PN.forEach(clearInterval); TIM_PN.clear(); stage.innerHTML = ''; ONSHOW.length = 0;
   SLIDES.forEach((s, i) => { const el = document.createElement('section'); el.className = 'slide'; el.dataset.tipe = s.tipe; el.hidden = true; el.setAttribute('aria-label', `Slide ${i + 1}: ${polos(s.judul || '')}`);

@@ -11,7 +11,10 @@ const CONFIG = {
   judul: 'Kemiringan Garis (Gradien)', mapel: 'Matematika', kelas: 'VIII', fase: 'D',
   guru: 'Pak Hazz', sekolah: 'MTs An-Nawawi 01 Berjan', jenjang: 'smp',
   id: 'kemiringan', singkat: 'Kemiringan', pertemuan: 3, jp: 2, menitJP: 35, positif: false,
-  tp: { TP1: 'Menjelaskan kemiringan sebagai perbandingan perubahan tegak terhadap perubahan mendatar dan memakainya pada masalah sehari-hari.', TP2: 'Menentukan kemiringan garis dari grafik dan dari dua titik, termasuk garis mendatar dan garis tegak.', TP3: 'Menentukan gradien dari persamaan garis dan memakai syarat garis sejajar dan tegak lurus.' }
+  tp: { TP1: 'Menjelaskan kemiringan sebagai perbandingan perubahan tegak terhadap perubahan mendatar dan memakainya pada masalah sehari-hari.', TP2: 'Menentukan kemiringan garis dari grafik dan dari dua titik, termasuk garis mendatar dan garis tegak.', TP3: 'Menentukan gradien dari persamaan garis dan memakai syarat garis sejajar dan tegak lurus.' },
+  kbc: { cinta: ['Cinta Diri dan Sesama Manusia', 'Cinta Ilmu'], dpl: ['Penalaran kritis', 'Kewargaan'],
+    integrasi: 'Jalur landai yang tidak terlalu curam membuat tamu berkursi roda bisa masuk aula dengan aman. Matematika dipakai untuk peduli pada sesama.',
+    nilai: { t: 'Di madrasah atau asrama, tempat mana yang masih sulit dilewati teman yang sakit atau tamu berkursi roda? Apa usulmu?', contoh: 'Tangga menuju aula. Usulku membuat jalur landai dengan kemiringan tidak lebih dari 0,15 dan memasang pegangan.' } }
 };
 
 const PENENTU_CAT = 'Pertanyaan penentu. 1 menit berpikir sendiri, angkat kartu bersama, hitung, buka jawaban. 80% ke atas: lanjut. 50 sampai 79%: murid saling menjelaskan alasan 2 menit, lalu soal lain. Di bawah 50%: tekan tombol Ulang. Yang dibahas adalah alasannya, bukan siapa yang salah. Tanpa kartu: jari 1 sampai 4.';

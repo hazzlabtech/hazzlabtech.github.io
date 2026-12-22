@@ -11,7 +11,10 @@ const CONFIG = {
   judul: 'Relasi', mapel: 'Matematika', kelas: 'VIII', fase: 'D',
   guru: 'Pak Hazz', sekolah: 'MTs An-Nawawi 01 Berjan', jenjang: 'smp',
   id: 'relasi', singkat: 'Relasi', pertemuan: 5, jp: 2, menitJP: 35, positif: true,   // positif: semua jawaban hitungan > 0
-  tp: { TP1: 'Menjelaskan relasi antara dua himpunan dan memberi contohnya.', TP2: 'Menyajikan relasi dengan diagram panah, himpunan pasangan berurutan, dan diagram Cartesius.', TP3: 'Menyelesaikan masalah sehari-hari dengan relasi.' }
+  tp: { TP1: 'Menjelaskan relasi antara dua himpunan dan memberi contohnya.', TP2: 'Menyajikan relasi dengan diagram panah, himpunan pasangan berurutan, dan diagram Cartesius.', TP3: 'Menyelesaikan masalah sehari-hari dengan relasi.' },
+  kbc: { cinta: ['Cinta Diri dan Sesama Manusia', 'Cinta Ilmu'], dpl: ['Komunikasi', 'Penalaran kritis'],
+    integrasi: 'Pembagian kamar dan jadwal piket yang adil melatih kepedulian dan saling mengenal antarsantri dari berbagai daerah. Kalimat yang jelas, bukan "santri yang tinggi", adalah adab berkomunikasi supaya tidak ada yang bingung atau tersinggung.',
+    nilai: { t: 'Bagaimana caramu membuat pembagian piket kamar yang adil untuk semua?', contoh: 'Setiap santri mendapat giliran yang sama banyak, jadwalnya ditulis jelas, dan disepakati bersama.' } }
 };
 
 /* Relasi yang dipakai berulang. P: aturan (a, b) => benar atau salah. */

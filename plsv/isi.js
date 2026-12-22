@@ -12,7 +12,10 @@ const CONFIG = {
   judul: 'Persamaan Linear Satu Variabel (PLSV)', mapel: 'Matematika', kelas: 'VIII', fase: 'D',
   guru: 'Pak Hazz', sekolah: 'MTs An-Nawawi 01 Berjan', jenjang: 'smp',          // 'sd' | 'smp' | 'sma' mengubah warna dan sudut
   id: 'plsv', singkat: 'PLSV', pertemuan: 2, jp: 2, menitJP: 35, positif: true,   // 2 pertemuan x 2 JP x 35 menit = 140 menit (jam pelajaran madrasah 07.20 sampai 07.55). positif: semua jawaban hitungan > 0
-  tp: { TP1: 'Memaknai variabel dan penyelesaian persamaan memakai model neraca.', TP2: 'Menyelesaikan PLSV dengan prinsip kesetaraan, lengkap dengan alasan tiap langkah.', TP3: 'Menyusun dan menyelesaikan model PLSV dari masalah sehari-hari, lalu memeriksa jawaban.' }
+  tp: { TP1: 'Memaknai variabel dan penyelesaian persamaan memakai model neraca.', TP2: 'Menyelesaikan PLSV dengan prinsip kesetaraan, lengkap dengan alasan tiap langkah.', TP3: 'Menyusun dan menyelesaikan model PLSV dari masalah sehari-hari, lalu memeriksa jawaban.' },
+  kbc: { cinta: ['Cinta Allah Swt. dan Rasul-Nya', 'Cinta Diri dan Sesama Manusia'], dpl: ['Keimanan dan ketakwaan terhadap Tuhan YME', 'Penalaran kritis'],
+    integrasi: 'Neraca yang seimbang mengingatkan perintah menegakkan timbangan dengan adil dan tidak mengurangi takaran (QS. Ar-Rahman: 9). Jujur dalam menimbang dan berjual beli adalah bentuk cinta kepada Allah dan kepada sesama.',
+    nilai: { t: 'Mengapa pedagang harus menimbang dengan adil? Sikap adil apa yang bisa kamu lakukan di asrama?', contoh: 'Mengurangi timbangan berarti mengambil hak orang lain. Di asrama, aku bisa membagi makanan kiriman atau giliran piket dengan adil.' } }
 };
 
 const SLIDES = [

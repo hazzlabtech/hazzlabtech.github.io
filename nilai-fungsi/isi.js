@@ -10,7 +10,10 @@ const CONFIG = {
   judul: 'Nilai Fungsi dan Grafik', mapel: 'Matematika', kelas: 'VIII', fase: 'D',
   guru: 'Pak Hazz', sekolah: 'MTs An-Nawawi 01 Berjan', jenjang: 'smp',
   id: 'nilai-fungsi', singkat: 'Nilai fungsi', pertemuan: 3, jp: 2, menitJP: 35, positif: false,
-  tp: { TP1: 'Menghitung nilai fungsi dan daerah hasilnya dengan substitusi, termasuk untuk bilangan negatif.', TP2: 'Menggambar grafik fungsi pada bidang Cartesius dan menentukan apakah grafiknya berupa titik-titik atau garis.', TP3: 'Menentukan rumus fungsi linear dari dua nilai fungsinya dan memakainya pada masalah sehari-hari.' }
+  tp: { TP1: 'Menghitung nilai fungsi dan daerah hasilnya dengan substitusi, termasuk untuk bilangan negatif.', TP2: 'Menggambar grafik fungsi pada bidang Cartesius dan menentukan apakah grafiknya berupa titik-titik atau garis.', TP3: 'Menentukan rumus fungsi linear dari dua nilai fungsinya dan memakainya pada masalah sehari-hari.' },
+  kbc: { cinta: ['Cinta Lingkungan', 'Cinta Ilmu'], dpl: ['Penalaran kritis', 'Kewargaan'],
+    integrasi: 'Menghitung isi tandon membuat santri sadar berapa banyak air yang dipakai. Air adalah nikmat Allah yang tidak boleh dibuang percuma.',
+    nilai: { t: 'Kebiasaan apa yang bisa kamu ubah agar air tandon asrama tidak cepat habis?', contoh: 'Menutup kran rapat setelah wudu, memakai gayung secukupnya, dan melapor bila ada kran yang bocor.' } }
 };
 
 const PENENTU_CAT = 'Pertanyaan penentu. 1 menit berpikir sendiri, angkat kartu bersama, hitung, buka jawaban. 80% ke atas: lanjut. 50 sampai 79%: murid saling menjelaskan alasan 2 menit, lalu soal lain. Di bawah 50%: tekan tombol Ulang. Yang dibahas adalah alasannya, bukan siapa yang salah. Tanpa kartu: jari 1 sampai 4.';

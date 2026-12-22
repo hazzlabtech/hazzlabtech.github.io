@@ -10,7 +10,10 @@ const CONFIG = {
   judul: 'Korespondensi Satu-satu', mapel: 'Matematika', kelas: 'VIII', fase: 'D',
   guru: 'Pak Hazz', sekolah: 'MTs An-Nawawi 01 Berjan', jenjang: 'smp',
   id: 'korespondensi', singkat: 'Korespondensi', pertemuan: 2, jp: 2, menitJP: 35, positif: true,
-  tp: { TP1: 'Menjelaskan korespondensi satu-satu dan membedakannya dengan fungsi yang bukan korespondensi satu-satu.', TP2: 'Menentukan banyak korespondensi satu-satu antara dua himpunan dengan faktorial.' }
+  tp: { TP1: 'Menjelaskan korespondensi satu-satu dan membedakannya dengan fungsi yang bukan korespondensi satu-satu.', TP2: 'Menentukan banyak korespondensi satu-satu antara dua himpunan dengan faktorial.' },
+  kbc: { cinta: ['Cinta Diri dan Sesama Manusia', 'Cinta Ilmu'], dpl: ['Kolaborasi', 'Penalaran kritis'],
+    integrasi: 'Setiap lemari punya satu pemilik: menjaga barang sendiri dan tidak memakai milik teman tanpa izin. Saat ada teman baru, kamar mencari jalan keluar bersama supaya semua mendapat tempat.',
+    nilai: { t: 'Bagaimana kamarmu menyambut teman baru bila lemarinya kurang?', contoh: 'Kami bermusyawarah: berbagi rak sementara sambil meminta tambahan lemari kepada pengurus, supaya teman baru merasa diterima.' } }
 };
 
 const PENENTU_CAT = 'Pertanyaan penentu. 1 menit berpikir sendiri, angkat kartu bersama, hitung, buka jawaban. 80% ke atas: lanjut. 50 sampai 79%: murid saling menjelaskan alasan 2 menit, lalu soal lain. Di bawah 50%: tekan tombol Ulang. Yang dibahas adalah alasannya, bukan siapa yang salah. Tanpa kartu: jari 1 sampai 4.';
