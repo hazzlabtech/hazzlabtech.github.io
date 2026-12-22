@@ -111,6 +111,21 @@ const MATERI = [
     ]
   },
   {
+    id: 'persamaan-garis', mapel: 'Matematika', tingkat: 'VIII', judul: 'Persamaan Garis Lurus', url: 'persamaan-garis/index.html',
+    ringkas: 'Buku tabungan yang sobek: persamaan garis dari satu titik dan gradien, dari dua titik, garis sejajar dan tegak lurus, bentuk lain, dan soal cerita.',
+    tp: ['Satu titik dan gradien', 'Dua titik', 'Sejajar, tegak lurus, bentuk lain', 'Soal cerita'],
+    soal: [
+      { tp: 0, sesudah: 5, t: 'Tentukan persamaan garis melalui (2, 5) dengan gradien 3.', j: 'y = 3x − 1' },
+      { tp: 0, sesudah: 6, t: 'Tulis y − 4 = 2(x + 1) dalam bentuk y = mx + c.', j: 'y = 2x + 6' },
+      { tp: 1, sesudah: 13, t: 'Tentukan persamaan garis melalui (1, −5) dan (−2, 4).', j: 'y = −3x − 2' },
+      { tp: 1, sesudah: 14, t: 'Tentukan persamaan garis melalui (3, 1) dan (3, 6).', j: 'x = 3' },
+      { tp: 2, sesudah: 23, t: 'Tentukan persamaan garis melalui (1, 4) yang sejajar y = 2x − 3.', j: 'y = 2x + 2' },
+      { tp: 2, sesudah: 24, t: 'Tulis y = −½x + 5 dalam bentuk ax + by = c.', j: 'x + 2y = 10' },
+      { tp: 3, sesudah: 33, t: 'Lilin setinggi 9 cm memendek 2 cm tiap jam. Tulis persamaannya.', j: 'y = −2x + 9' },
+      { tp: 3, sesudah: 34, t: 'Pada y = 5x + 50 (tabungan, ribu rupiah), apa arti 50?', j: 'Saldo awal Rp50 ribu' }
+    ]
+  },
+  {
     id: 'translasi', mapel: 'Matematika', tingkat: 'IX', judul: 'Translasi (Pergeseran)', url: 'translasi/index.html',
     ringkas: 'Memindahkan titik, garis, dan bangun datar pada bidang Kartesius, mulai dari lemari yang digeser di lantai kelas.',
     tp: ['Bayangan titik', 'Bayangan garis dan bangun datar', 'Soal cerita'],
