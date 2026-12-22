@@ -72,6 +72,19 @@ const MATERI = [
     ]
   },
   {
+    id: 'korespondensi', mapel: 'Matematika', tingkat: 'VIII', judul: 'Korespondensi Satu-satu', url: 'korespondensi/index.html',
+    ringkas: 'Setiap santri satu lemari, setiap lemari satu pemilik: fungsi yang rapi dari dua arah, dan cara menghitung banyaknya.',
+    tp: ['Pengertian korespondensi', 'Banyak korespondensi'],
+    soal: [
+      { tp: 0, sesudah: 6, t: 'Apa dua syarat korespondensi satu-satu dari A ke B?', j: 'Setiap anggota A tepat satu pasangan, dan setiap anggota B tepat satu pasangan.' },
+      { tp: 0, sesudah: 7, t: 'Mengapa relasi santri ke kamar bukan korespondensi satu-satu?', j: 'Satu kamar dihuni beberapa santri.' },
+      { tp: 0, sesudah: 8, t: '{(1, p), (2, q), (3, p)} dari {1, 2, 3} ke {p, q, r}. Korespondensi satu-satu atau bukan?', j: 'Bukan, p dipakai dua kali.' },
+      { tp: 1, sesudah: 14, t: 'Hitung 5!.', j: '120' },
+      { tp: 1, sesudah: 15, t: 'n(A) = n(B) = 4. Berapa banyak korespondensi satu-satu dari A ke B?', j: '24' },
+      { tp: 1, sesudah: 16, t: 'Mengapa banyak korespondensi satu-satu dari {a, b, c} ke {1, 2} adalah 0?', j: 'Banyak anggotanya tidak sama.' }
+    ]
+  },
+  {
     id: 'translasi', mapel: 'Matematika', tingkat: 'IX', judul: 'Translasi (Pergeseran)', url: 'translasi/index.html',
     ringkas: 'Memindahkan titik, garis, dan bangun datar pada bidang Kartesius, mulai dari lemari yang digeser di lantai kelas.',
     tp: ['Bayangan titik', 'Bayangan garis dan bangun datar', 'Soal cerita'],
