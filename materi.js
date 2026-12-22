@@ -182,5 +182,18 @@ const MATERI = [
       { tp: 1, sesudah: 14, t: 'Bayangan (1, 4) terhadap garis y = −x?', j: '(−4, −1)' },
       { tp: 2, sesudah: 14, t: 'Titik (5, 2) menjadi (5, −2). Cerminnya?', j: 'sumbu x' }
     ]
+  },
+  {
+    id: 'rotasi', mapel: 'Matematika', tingkat: 'IX', judul: 'Rotasi (Perputaran)', url: 'rotasi/index.html',
+    ringkas: 'Jarum jam dinding masjid, lalu rotasi 90°, 180°, dan 270° dengan pusat O, sifat rotasi, dan menentukan sudut putar pada bidang Kartesius.',
+    tp: ['Rotasi 90° dan 180° pusat O', 'Rotasi 270° dan sifat rotasi', 'Masalah rotasi'],
+    soal: [
+      { tp: 0, sesudah: 5, t: 'Bayangan (2, 5) oleh rotasi 90° berlawanan arah jarum jam, pusat O?', j: '(−5, 2)' },
+      { tp: 0, sesudah: 5, t: 'Bayangan (4, −3) oleh rotasi 90° searah jarum jam, pusat O?', j: '(−3, −4)' },
+      { tp: 0, sesudah: 6, t: 'Bayangan (−1, 6) oleh rotasi 180°, pusat O?', j: '(1, −6)' },
+      { tp: 1, sesudah: 13, t: 'Bayangan (3, 4) oleh rotasi 270° berlawanan arah jarum jam, pusat O?', j: '(4, −3)' },
+      { tp: 1, sesudah: 14, t: 'Segitiga diputar 180°. Apakah urutan titiknya berbalik arah?', j: 'Tidak. Rotasi menjaga arah urutan titik.' },
+      { tp: 2, sesudah: 14, t: 'Titik (1, 5) menjadi (−5, 1). Sudut putarnya?', j: '90° berlawanan arah jarum jam' }
+    ]
   }
 ];
