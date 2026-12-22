@@ -40,7 +40,7 @@ const TIPE_KELAS = {
       $$('.opsi', O).forEach((x, i) => { x.classList.toggle('benar', i === iB); $('.hitung', x).hidden = true; const b = $('.btg', x); b.hidden = false; b.style.setProperty('--p', T ? j[i] / T : 0); b.textContent = T ? `${j[i]} murid` : ''; });
       let top = -1; j.forEach((v, i) => { if (i !== iB && v > 0 && (top < 0 || v > j[top])) top = i; });
       const sp = top >= 0 && q.opsi[u[top]].s ? ` <br><b>${HURUF[top]}</b> paling banyak dipilih setelahnya. ${q.opsi[u[top]].s}` : '';
-      const p = T ? persen(benar, T) : null, inti = `<br><b>Jawaban ${HURUF[iB]}.</b> ${q.alasan}`;
+      const p = T ? persen(benar, T) : null, inti = `<br><b>Jawaban ${HURUF[iB]}.</b> ${/<br>/.test(q.alasan) && !/rt-f/.test(q.alasan) ? langkahHTML(q.alasan.split(/<br>\s*/)) : q.alasan}`;
       if (p === null) umpan(U, 'info', 'Belum ada hitungan.', 'Bandingkan alasanmu dengan teman sebelah.' + inti);
       else if (p >= 80) umpan(U, true, `${p}% tepat.`, 'Kita lanjut. Yang belum tepat, tanya teman di sebelahmu.' + inti + sp);
       else if (p >= 50) umpan(U, 'info', `${p}% tepat.`, 'Dua menit: jelaskan alasanmu ke teman yang jawabannya berbeda, lalu coba soal lain.' + inti + sp);

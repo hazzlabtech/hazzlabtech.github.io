@@ -246,8 +246,10 @@ const RENDER = {
     const daftar = `<div class="aksi"><button class="btn" data-m></button><button class="btn o" data-u>↺ Ulang</button></div><ol class="kol">${s.langkah.map((l, i) => `<li class="kartu lk" style="display:flex;gap:.8em"><b class="hrf">${i + 1}</b><div><b>${l[0].replace(/^\d\. /, '')}</b><br><span class="soft">${l[1]}</span></div></li>`).join('')}</ol>`;
     el.innerHTML = kpl(s) + `<div class="gk"><div class="kartu layar gb"></div><div class="sisi"><p class="lead">${s.soal}</p>${daftar}</div></div>`;
     bukaBertahap(el, '.lk', $('[data-m]', el), $('[data-u]', el), 'Buka langkah berikutnya');
-    const g = () => { const lk = $$('.lk', el).filter(x => !x.hidden), k = lk.length, w = $('.gb', el); if (!k && s.coba) s.coba(w); else w.innerHTML = s.gambar(k); if (k) lk[k - 1].scrollIntoView({ block: 'nearest' }); };
+    const muat = () => { const sisi = $('.sisi', el); if (!sisi || innerWidth <= 900) return; sisi.style.fontSize = ''; let f = 1; while (sisi.scrollHeight > sisi.clientHeight + 1 && f > .7) { f -= .03; sisi.style.fontSize = f + 'em'; } };
+    const g = () => { const lk = $$('.lk', el).filter(x => !x.hidden), k = lk.length, w = $('.gb', el); if (!k && s.coba) s.coba(w); else w.innerHTML = s.gambar(k); muat(); if (k) lk[k - 1].scrollIntoView({ block: 'nearest' }); };
     ['[data-m]', '[data-u]'].forEach(q => $(q, el).addEventListener('click', g)); g();
+    if (window.ResizeObserver) { let lebar = 0; new ResizeObserver(e => { const w = Math.round(e[0].contentRect.width); if (w !== lebar) { lebar = w; requestAnimationFrame(muat); } }).observe(el); }
   },
   urutkan(s, el) {
     const n = s.langkah.length; let pool, pl, sudah = false;

@@ -1,0 +1,11 @@
+/* @file: grafik-garis/adegan.js. Gambar yang hanya dipakai materi ini. */
+"use strict";
+/* ---------- Nilai sepeda motor pondok: 0 baru (12 juta), 1 tiga tahun pertama, 2 kapan habis? ---------- */
+function adeganNilai(w) {
+  const X = i => 300 + i * 85, H = v => v * 24, Y0 = 440;
+  w.innerHTML = `<svg viewBox="0 0 900 520" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Nilai sepeda motor yang turun setiap tahun."><rect width="900" height="520" fill="#f4ecdc"/>
+    <g transform="translate(40 300)"><circle cx="40" cy="110" r="34" fill="#2b3a46"/><circle cx="40" cy="110" r="14" fill="#c9ced3"/><circle cx="190" cy="110" r="34" fill="#2b3a46"/><circle cx="190" cy="110" r="14" fill="#c9ced3"/><path d="M40 110L95 40H150L190 110" fill="none" stroke="#b4400c" stroke-width="14" stroke-linejoin="round"/><path d="M80 52h90l-10 30H70z" fill="#b4400c"/><path d="M150 40l-12-40h-24" fill="none" stroke="#2b3a46" stroke-width="8" stroke-linecap="round"/><rect x="60" y="-70" width="140" height="56" rx="10" fill="#fffaf0" stroke="#5c3a17" stroke-width="3"/><text x="130" y="-34" text-anchor="middle" font-size="26" font-weight="800" fill="#2b2118">Rp12 juta</text></g>
+    <path d="M270 ${Y0}H880M270 ${Y0}V90" stroke="#2b3a46" stroke-width="4"/><text x="280" y="80" font-size="20" font-weight="800" fill="#2b3a46">nilai (juta rupiah)</text><text x="870" y="505" text-anchor="end" font-size="20" font-weight="800" fill="#2b3a46">umur (tahun)</text>
+    ${[0, 1, 2, 3, 4, 5, 6].map(i => `<g class="b${i}" style="opacity:0;transition:opacity .5s"><rect x="${X(i) - 26}" y="${Y0 - H(12 - 2 * i)}" width="52" height="${H(12 - 2 * i)}" rx="4" fill="${i < 3 ? '#2a7f62' : 'none'}" stroke="#2a7f62" stroke-width="3" stroke-dasharray="${i < 3 ? 0 : 8}"/><text x="${X(i)}" y="${Y0 - H(12 - 2 * i) - 10}" text-anchor="middle" font-size="22" font-weight="800" fill="#2b2118">${i < 3 ? 12 - 2 * i : '?'}</text></g><text x="${X(i)}" y="468" text-anchor="middle" font-size="20" font-weight="700" fill="#2b3a46">${i}</text>`).join('')}</svg>`;
+  return { tampil(k) { [0, 1, 2, 3, 4, 5, 6].forEach(i => w.querySelector('.b' + i).style.opacity = (k === 0 && i === 0) || (k === 1 && i < 3) || k >= 2 ? 1 : 0); } };
+}

@@ -85,6 +85,19 @@ const MATERI = [
     ]
   },
   {
+    id: 'grafik-garis', mapel: 'Matematika', tingkat: 'VIII', judul: 'Grafik Persamaan Garis Lurus', url: 'grafik-garis/index.html',
+    ringkas: 'Nilai motor pondok turun Rp2 juta setiap tahun: titik-titik penyelesaian, titik potong sumbu, dan peran m dan c.',
+    tp: ['Persamaan dan titiknya', 'Titik potong sumbu', 'Peran m dan c'],
+    soal: [
+      { tp: 0, sesudah: 6, t: 'Apakah titik (2, 3) terletak pada garis 4x − y = 5?', j: 'Ya, 8 − 3 = 5' },
+      { tp: 0, sesudah: 7, t: 'Mengapa xy = 6 bukan persamaan garis lurus?', j: 'x dan y dikalikan.' },
+      { tp: 1, sesudah: 14, t: 'Tentukan titik potong garis 2x + 3y = 6 dengan sumbu x.', j: '(3, 0)' },
+      { tp: 1, sesudah: 15, t: 'Tentukan titik potong garis 2x + 3y = 6 dengan sumbu y.', j: '(0, 2)' },
+      { tp: 2, sesudah: 25, t: 'Di titik mana garis y = 3x − 4 memotong sumbu y?', j: '(0, −4)' },
+      { tp: 2, sesudah: 26, t: 'Garis mana yang lebih curam: y = 2x atau y = 5x?', j: 'y = 5x' }
+    ]
+  },
+  {
     id: 'translasi', mapel: 'Matematika', tingkat: 'IX', judul: 'Translasi (Pergeseran)', url: 'translasi/index.html',
     ringkas: 'Memindahkan titik, garis, dan bangun datar pada bidang Kartesius, mulai dari lemari yang digeser di lantai kelas.',
     tp: ['Bayangan titik', 'Bayangan garis dan bangun datar', 'Soal cerita'],
