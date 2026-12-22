@@ -169,5 +169,18 @@ const MATERI = [
       { tp: 1, sesudah: 10, t: 'Segitiga K(0, 0), L(4, 0), M(0, 3) ditranslasi oleh T(−1, 2). Tentukan bayangannya.', j: 'K′(−1, 2), L′(3, 2), M′(−1, 5)' },
       { tp: 1, sesudah: 14, t: 'Untuk menggambar bayangan sebuah garis, paling sedikit berapa titik yang perlu digeser?', j: 'Dua titik' }
     ]
+  },
+  {
+    id: 'refleksi', mapel: 'Matematika', tingkat: 'IX', judul: 'Refleksi (Pencerminan)', url: 'refleksi/index.html',
+    ringkas: 'Bayangan menara di kolam pondok, lalu cermin sumbu x, sumbu y, titik asal, garis y = x, dan garis y = −x pada bidang Kartesius.',
+    tp: ['Sumbu dan titik asal', 'Garis y = x dan y = −x, sifat refleksi', 'Masalah refleksi'],
+    soal: [
+      { tp: 0, sesudah: 5, t: 'Bayangan (4, −3) terhadap sumbu x?', j: '(4, 3)' },
+      { tp: 0, sesudah: 5, t: 'Bayangan (−2, 5) terhadap sumbu y?', j: '(2, 5)' },
+      { tp: 0, sesudah: 6, t: 'Bayangan (3, 1) terhadap titik asal?', j: '(−3, −1)' },
+      { tp: 1, sesudah: 13, t: 'Bayangan (6, −2) terhadap garis y = x?', j: '(−2, 6)' },
+      { tp: 1, sesudah: 14, t: 'Bayangan (1, 4) terhadap garis y = −x?', j: '(−4, −1)' },
+      { tp: 2, sesudah: 14, t: 'Titik (5, 2) menjadi (5, −2). Cerminnya?', j: 'sumbu x' }
+    ]
   }
 ];

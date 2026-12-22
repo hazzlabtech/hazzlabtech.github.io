@@ -191,7 +191,7 @@ for (let i = BANK.length - 1; i >= 0; i--) if (SHEET_SOAL.mati.includes(BANK[i].
 const DIPAKAI = new Set(SLIDES.filter(s => s.tipe === 'penentu').flatMap(s => s.soal.map(q => q.id)));   // soal penentu yang sudah punya slide
 
 const RENDER = {
-  ...TIPE_KELAS, ...(typeof TIPE_RELASI === 'undefined' ? {} : TIPE_RELASI), ...(typeof TIPE_STAT === 'undefined' ? {} : TIPE_STAT),
+  ...TIPE_KELAS, ...(typeof TIPE_RELASI === 'undefined' ? {} : TIPE_RELASI), ...(typeof TIPE_STAT === 'undefined' ? {} : TIPE_STAT), ...(typeof TIPE_TRANS === 'undefined' ? {} : TIPE_TRANS),
   judul(s, el) {
     const teks = `<p class="eb">${CONFIG.mapel} · Kelas ${CONFIG.kelas} · Fase ${CONFIG.fase}</p><h1>${s.judul}</h1><p class="lead">${s.sub || ''}</p>
       <div class="aksi"><button class="btn" data-go="1">Mulai belajar →</button></div><p class="soft"><b>${CONFIG.guru}</b> · ${CONFIG.sekolah}<br>${CONFIG.pertemuan} pertemuan, masing-masing ${CONFIG.jp} JP x ${CONFIG.menitJP} menit. Tekan Mulai jam (atau tombol J) saat pelajaran dimulai.</p>`;
