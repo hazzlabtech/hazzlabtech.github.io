@@ -48,11 +48,17 @@ h1{font-size:clamp(2.7rem,6.2vw,5.6rem);line-height:.98;font-weight:800;letter-s
 .arah button:hover,.baru:hover{background:#17766f}.baru{padding:0 1em}
 /* Isi */
 section.lebar{padding:clamp(56px,8vw,112px) var(--tepi)}h2{font-size:clamp(2rem,4vw,3.2rem);line-height:1.05}
-.mapel{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:8px clamp(24px,4vw,64px);padding:clamp(22px,3vw,36px) 0;border-top:1px solid var(--garis)}
-#daftar{margin-top:clamp(28px,4vw,52px);border-bottom:1px solid var(--garis)}
-.mapel h3{font-size:1.4rem;line-height:1.3}.mapel ul{display:grid;gap:28px}.mapel .kosong{color:var(--redup)}
-.mapel a{display:inline-block;font:700 clamp(1.7rem,3vw,2.5rem)/1.1 Bricolage,sans-serif;letter-spacing:-.02em;color:var(--aksen);text-decoration-thickness:2px;text-underline-offset:.16em}
-.mapel a:hover{text-decoration-thickness:5px}.mapel li p{margin-top:.6rem;max-width:56ch;color:var(--redup)}
+#daftar{border-bottom:1px solid var(--garis)}
+.tab-mapel{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:clamp(24px,3vw,40px);border-bottom:2px solid var(--garis)}
+.tab-mapel button{background:none;border:0;border-bottom:4px solid transparent;margin-bottom:-2px;padding:.85em .4em .7em;color:var(--redup);font:600 clamp(.82rem,3.4vw,1.3rem)/1.25 Lexend,sans-serif;cursor:pointer;text-align:center;white-space:nowrap}
+.tab-mapel button small{display:block;font-size:.72em;font-weight:400;margin-top:.15em}
+.tab-mapel button:hover{color:var(--kapur)}.tab-mapel button[aria-selected=true]{color:var(--aksen);border-bottom-color:var(--aksen)}
+.tab-mapel button:focus-visible{outline:3px solid var(--aksen);outline-offset:-3px}
+.panel-m ul{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,290px),1fr));gap:26px clamp(24px,3vw,44px);padding:clamp(24px,3vw,36px) 0}
+.panel-m li{border-top:1px solid var(--garis);padding-top:14px}
+.panel-m a{display:inline-block;font:700 clamp(1.3rem,2vw,1.55rem)/1.15 Bricolage,sans-serif;letter-spacing:-.01em;color:var(--aksen);text-decoration-thickness:2px;text-underline-offset:.16em}
+.panel-m a:hover{text-decoration-thickness:4px}.panel-m li p{margin-top:.45rem;color:var(--redup);font-size:.98rem;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.panel-m .kosong{color:var(--redup);padding:clamp(24px,3vw,36px) 0}
 .cara{background:var(--kuning);color:#16302d}
 .cara ol{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:36px clamp(28px,4vw,64px);margin-top:clamp(28px,4vw,52px)}
 .cara h3{font-size:clamp(2rem,3.4vw,2.8rem);line-height:1}.cara li p{margin-top:.7rem;max-width:36ch}.cara .arti{font-weight:600}
@@ -60,7 +66,7 @@ section.lebar{padding:clamp(56px,8vw,112px) var(--tepi)}h2{font-size:clamp(2rem,
 .kbc{margin-top:clamp(36px,5vw,64px);display:grid;gap:16px}.kbc p{max-width:60ch;font-size:1.1rem}.kbc ul{display:flex;flex-wrap:wrap;gap:10px}.kbc li{background:#16302d;color:#ffc145;padding:.45em 1em;border-radius:999px;font-weight:600}
 footer{display:flex;flex-wrap:wrap;gap:20px 48px;align-items:end;padding:clamp(36px,5vw,60px) var(--tepi)}footer div{margin-right:auto}footer b{font:700 1.5rem Bricolage,sans-serif}footer p{color:var(--kapur2)}
 @media(max-width:900px){.hero{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:620px){.bidang text{font-size:19px}.bidang .ttk{font-size:26px}.bayangan .ttk{font-size:21px}.mapel{grid-template-columns:minmax(0,1fr)}.nav{gap:0 1.3em}.nav .nama{flex-basis:100%}}
+@media(max-width:620px){.panel-m li p{-webkit-line-clamp:2}.panel-m ul{gap:18px}.bidang text{font-size:19px}.bidang .ttk{font-size:26px}.bayangan .ttk{font-size:21px}.nav{gap:0 1.3em}.nav .nama{flex-basis:100%}}
 </style>
 </head>
 <body>
@@ -99,12 +105,24 @@ footer{display:flex;flex-wrap:wrap;gap:20px 48px;align-items:end;padding:clamp(3
 <script src="materi.js"></script>
 <script>
 "use strict";
-/* ---------- Daftar materi ---------- */
-const MAPEL = [['Matematika', 'VIII'], ['Matematika', 'IX'], ['Informatika', 'IX']];
+/* ---------- Daftar materi: tiga tab (Matematika 8, Matematika 9, Informatika 9), materinya di bawah ---------- */
+const MAPEL = [['Matematika', 'VIII', 'Matematika 8'], ['Matematika', 'IX', 'Matematika 9'], ['Informatika', 'IX', 'Informatika 9']];
 const el = (t, p = {}, ...a) => { const e = Object.assign(document.createElement(t), p); e.append(...a); return e; };
-const isi = MAPEL.map(([mapel, tingkat]) => ({ mapel, tingkat, m: MATERI.filter(x => x.url && x.mapel === mapel && x.tingkat === tingkat) })).sort((a, b) => !!b.m.length - !!a.m.length);
-document.querySelector('#daftar').replaceChildren(...isi.map(g => el('div', { className: 'mapel' }, el('h3', { textContent: `${g.mapel} kelas ${g.tingkat}` }),
-  g.m.length ? el('ul', {}, ...g.m.map(x => el('li', {}, el('a', { href: x.url, textContent: x.judul }), el('p', { textContent: x.ringkas || '' })))) : el('p', { className: 'kosong', textContent: 'Belum ada materi.' }))));
+const isi = MAPEL.map(([mapel, tingkat, nama], i) => ({ mapel, tingkat, nama, i, m: MATERI.filter(x => x.url && x.mapel === mapel && x.tingkat === tingkat) }));
+const K_TAB = 'pak-hazz:tab-materi';
+let awal = 0; try { const t = +localStorage.getItem(K_TAB); if (isi[t]) awal = t; } catch (e) { /* penyimpanan tidak tersedia */ }
+const tombol = isi.map(g => el('button', { type: 'button', id: 'tab-m' + g.i, role: 'tab', ariaSelected: 'false', tabIndex: -1 }, g.nama, el('small', { textContent: g.m.length ? g.m.length + ' materi' : 'segera' })));
+tombol.forEach(b => b.setAttribute('aria-controls', 'panel-m'));
+const panel = el('div', { id: 'panel-m', className: 'panel-m', role: 'tabpanel' });
+const pilih = (i, fokus) => {
+  tombol.forEach((b, j) => { b.setAttribute('aria-selected', String(j === i)); b.tabIndex = j === i ? 0 : -1; });
+  panel.setAttribute('aria-labelledby', 'tab-m' + i); const g = isi[i];
+  panel.replaceChildren(g.m.length ? el('ul', {}, ...g.m.map(x => el('li', {}, el('a', { href: x.url, textContent: x.judul }), el('p', { textContent: x.ringkas || '' })))) : el('p', { className: 'kosong', textContent: `Belum ada materi ${g.nama}.` }));
+  if (fokus) tombol[i].focus(); try { localStorage.setItem(K_TAB, i); } catch (e) { /* abaikan */ }
+};
+const daftarTab = el('div', { className: 'tab-mapel', role: 'tablist', ariaLabel: 'Pilih mata pelajaran dan kelas' }, ...tombol);
+tombol.forEach((b, i) => { b.onclick = () => pilih(i); b.onkeydown = e => { const n = tombol.length, k = { ArrowRight: (i + 1) % n, ArrowLeft: (i + n - 1) % n, Home: 0, End: n - 1 }[e.key]; if (k != null) { e.preventDefault(); pilih(k, true); } }; });
+document.querySelector('#daftar').replaceChildren(daftarTab, panel); pilih(awal);
 
 /* ---------- Segitiga yang bisa digeser ---------- */
 const U = 40, XM = 8, YM = 5.6, svg = document.querySelector('#bidang'), pesan = document.querySelector('#pesan');
