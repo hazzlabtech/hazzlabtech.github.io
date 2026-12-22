@@ -197,7 +197,7 @@ function isiSheet(pesan = '', buruk = false) {
   const r = Sheet.ringkas(), st = $('#st-sheet'), baru = r ? r.kelas.filter(x => MAPEL(x) && !D.kelas.some(k => Sheet.kelasSama(k.nama) === x.nama && k.mapel === MAPEL(x)[0])) : [];
   st.className = buruk ? 'psn' : ''; st.textContent = pesan || (r ? `Terakhir diambil ${new Date(r.waktu).toLocaleString('id-ID', { dateStyle: 'medium', timeStyle: 'short' })}.` : 'Belum ada data dari spreadsheet.');
   $('#b-putus').hidden = !r && !Sheet.sambungan().url;
-  $('#isi-sheet').replaceChildren(...(r ? [h('p', {}, `${r.murid} murid di ${r.kelas.length} kelas, ${r.soal} soal siap dipakai.`),
+  $('#isi-sheet').replaceChildren(...(r ? [h('p', {}, `${r.murid} murid di ${r.kelas.length} kelas, ${r.soal} soal siap dipakai${r.asesmen === null ? '. Daftar asesmen belum terbaca: Apps Script perlu diperbarui.' : `, ${r.asesmen} asesmen aktif.`}`),
     r.salah.length && h('details', {}, h('summary', {}, `${r.salah.length} baris soal belum bisa dipakai`), h('ul', {}, r.salah.slice(0, 40).map(x => h('li', {}, `Baris ${x.baris}${x.id ? ' (' + x.id + ')' : ''}: ${x.sebab}`)))),
     baru.length && h('button', { type: 'button', className: 'btn o', style: 'justify-self:start', onclick: () => { baru.forEach((x, i) => { const [mapel, tingkat] = MAPEL(x); D.kelas.push({ id: Date.now().toString(36) + i, nama: x.nama, mapel, tingkat, jadwal: [], selesai: [], riwayat: [] }); }); simpan(); rute(); isiSheet(`${baru.length} kelas ditambahkan. Jadwalnya bisa diisi lewat Guru, Ubah kelas.`); } }, `Buat ${baru.length} kelas dari spreadsheet`)].filter(Boolean) : []));
 }

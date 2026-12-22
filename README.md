@@ -39,6 +39,21 @@ Data disimpan di laptop, jadi mengajar tidak membutuhkan internet. Tekan "Ambil 
 
 Alamat dan kunci tidak boleh ditulis di repositori ini.
 
+## Asesmen (penilaian harian) dengan PIN
+
+Menu Asesmen di halaman depan membuka `asesmen/`. Soal asesmen hanya ada di spreadsheet, tidak di repositori ini.
+
+| Lembar | Kolom |
+| --- | --- |
+| `Asesmen` | ID, Judul, Sub, Mapel, Kelas, PIN, Aktif |
+| `SoalAsesmen` | Asesmen (berisi ID), Paket (A atau B), No, Level, Skor, Menit, Stimulus, Tanya a, Tanya b, Tanya c, Kunci a, Kunci b, Kunci c |
+
+- Spreadsheet mengirim soal hanya bila kunci sambungan dan PIN cocok. PIN tidak pernah dikirim ke laptop. Daftar asesmen (tanpa PIN dan soal) ikut terambil saat "Ambil data".
+- Kolom Menit adalah bobot waktu tiap soal. Tayangan menskalakannya ke 60 atau 65 menit yang dipilih guru.
+- Stimulus, Tanya, dan Kunci boleh memakai tag `<b> <i> <u> <sup> <sub> <br> <table> <tr> <th> <td>`, serta `<big>` untuk baris data yang ditulis besar. Tulis tabel dalam satu baris sel.
+- Setelah dibuka saat online, soal disimpan di laptop dalam keadaan terkunci dengan PIN, sehingga bisa dibuka lagi tanpa internet dengan PIN yang sama. PIN yang ditolak spreadsheet menghapus salinan itu.
+- Mengganti PIN atau menulis `tidak` di kolom Aktif cukup dilakukan di spreadsheet.
+
 ## Tipe slide untuk kelas tanpa HP
 
 | Tipe | Kegunaan |

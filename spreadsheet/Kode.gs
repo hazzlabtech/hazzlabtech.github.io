@@ -1,11 +1,15 @@
 /* Pak Hazz Mengajar: penghubung spreadsheet dengan situs.
    Pasang di spreadsheet: Ekstensi > Apps Script, hapus isi Kode.gs, tempel semua ini, simpan.
    Terapkan > Penerapan baru > Aplikasi web. Jalankan sebagai: Saya. Yang memiliki akses: Siapa saja.
-   Nama murid hanya dikirim bila kunci sambungan cocok. Nilai tidak pernah dikirim. */
+   Nama murid hanya dikirim bila kunci sambungan cocok. Nilai tidak pernah dikirim.
+   Soal asesmen hanya dikirim bila kunci sambungan DAN PIN asesmen itu cocok. PIN sendiri tidak pernah dikirim.
+   Setelah mengganti kode ini: Terapkan > Kelola penerapan > ikon pensil > Versi: Versi baru > Terapkan. Alamat /exec tetap sama. */
 var KOLOM = {
   Murid: ['Kelas', 'No', 'Nama', 'Panggilan', 'Mapel'],
   Soal: ['ID', 'Materi', 'Jenis', 'Level', 'TP', 'Kognitif', 'Indikator', 'Soal', 'Opsi A', 'Opsi B', 'Opsi C', 'Opsi D', 'Kunci', 'Pembahasan',
-    'Salah paham A', 'Salah paham B', 'Salah paham C', 'Salah paham D', 'Aktif']
+    'Salah paham A', 'Salah paham B', 'Salah paham C', 'Salah paham D', 'Aktif'],
+  Asesmen: ['ID', 'Judul', 'Sub', 'Mapel', 'Kelas', 'PIN', 'Aktif'],
+  SoalAsesmen: ['Asesmen', 'Paket', 'No', 'Level', 'Skor', 'Menit', 'Stimulus', 'Tanya a', 'Tanya b', 'Tanya c', 'Kunci a', 'Kunci b', 'Kunci c']
 };
 
 function onOpen() {
@@ -33,8 +37,23 @@ function doPost(e) {
   try {
     var p = JSON.parse(e.postData.contents);
     if (String(p.kunci || '') !== kunci_()) return balas_({ ok: false, galat: 'kunci' });
-    return balas_({ ok: true, murid: baca_('Murid'), soal: baca_('Soal') });
+    if (p.aksi === 'buka') return balas_(bukaAsesmen_(String(p.id || ''), String(p.pin || '')));
+    return balas_({ ok: true, murid: baca_('Murid'), soal: baca_('Soal'), asesmen: daftarAsesmen_() });
   } catch (x) { return balas_({ ok: false, galat: String(x.message || x) }); }
+}
+/* Daftar asesmen tanpa PIN dan tanpa soal. Lembar yang belum dibuat dianggap kosong. */
+function daftarAsesmen_() {
+  if (!SpreadsheetApp.getActive().getSheetByName('Asesmen')) return [];
+  return baca_('Asesmen').filter(function (r) { return r.ID; }).map(function (r) { var o = {}; Object.keys(r).forEach(function (k) { if (k !== 'PIN') o[k] = r[k]; }); return o; });
+}
+function bukaAsesmen_(id, pin) {
+  var r = baca_('Asesmen').filter(function (x) { return String(x.ID || '').trim() === id.trim(); })[0];
+  if (!r) return { ok: false, galat: 'asesmen' };
+  if (/^(tidak|t|no|n|0|false)$/i.test(String(r.Aktif || '').trim())) return { ok: false, galat: 'nonaktif' };
+  var benar = String(r.PIN || '').trim();
+  if (!benar || pin.trim() !== benar) { Utilities.sleep(1500); return { ok: false, galat: 'pin' }; }   // jeda memperlambat tebakan PIN
+  delete r.PIN;
+  return { ok: true, asesmen: r, soal: baca_('SoalAsesmen').filter(function (x) { return String(x.Asesmen || '').trim() === id.trim(); }) };
 }
 /* Hanya kolom yang terdaftar di KOLOM yang dikirim, jadi kolom tambahan (misalnya nilai) tetap tinggal di spreadsheet. */
 function baca_(nama) {

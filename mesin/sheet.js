@@ -1,9 +1,10 @@
-/* @file: mesin/sheet.js. Sambungan ke spreadsheet: daftar murid dan bank soal.
+/* @file: mesin/sheet.js. Sambungan ke spreadsheet: daftar murid, bank soal, dan daftar asesmen.
+   Soal asesmen tidak ikut diambil di sini; soal itu baru dikirim spreadsheet bila PIN asesmen cocok (lihat buka()).
    Alamat dan kunci sambungan diketik sekali di Ruang guru dan hanya disimpan di browser laptop itu. JANGAN ditulis di repositori.
    Data terakhir disimpan di laptop, jadi kelas tetap berjalan tanpa internet. */
 "use strict";
 const Sheet = (() => {
-  const K_SAMBUNG = 'papan-sheet:v1', K_DATA = 'papan-sheet-data:v1', JENIS = ['latihan', 'penentu', 'ingat', 'juara'];
+  const K_SAMBUNG = 'papan-sheet:v1', K_DATA = 'papan-sheet-data:v1', K_ASESMEN = 'papan-asesmen:v1', JENIS = ['latihan', 'penentu', 'ingat', 'juara'];
   const baca = k => { try { return JSON.parse(localStorage.getItem(k)); } catch (e) { return null; } };
   const rapi = t => String(t == null ? '' : t).trim();
   const kelasSama = t => rapi(t).toUpperCase().replace(/[\s._-]+/g, ' ');
@@ -42,23 +43,20 @@ const Sheet = (() => {
     url = rapi(url); kunci = rapi(kunci);
     if (!/^https:\/\/script\.google\.com\/(a\/)?macros\/.+\/exec$/.test(url)) throw new Error('Alamatnya harus diawali https://script.google.com/macros/ dan diakhiri /exec.');
     if (!kunci) throw new Error('Kunci sambungan belum diisi.');
-    const batal = new AbortController(), jam = setTimeout(() => batal.abort(), 30000); let teks;
-    try { teks = await (await fetch(url, { method: 'POST', body: JSON.stringify({ kunci }), signal: batal.signal })).text(); }   // tanpa header tambahan, supaya tidak ditolak browser
-    catch (e) { throw new Error('Spreadsheet tidak terjangkau. Periksa internet, lalu periksa akses aplikasi web ("Siapa saja"). Data lama di laptop tetap dipakai.'); }
-    finally { clearTimeout(jam); }
-    let d; try { d = JSON.parse(teks); } catch (e) { throw new Error('Alamat itu tidak membalas dengan data. Di Apps Script, akses aplikasi web harus "Siapa saja".'); }
+    const d = await kirim(url, { kunci });
     if (!d.ok) throw new Error(d.galat === 'kunci' ? 'Kunci sambungan tidak cocok. Lihat lagi di menu "Pak Hazz Mengajar" pada spreadsheet.' : 'Spreadsheet menjawab: ' + rapi(d.galat || 'ada kesalahan'));
     const murid = (d.murid || []).filter(m => rapi(m.Kelas) && rapi(m.Nama)).map(m => ({ kelas: kelasSama(m.Kelas), nama: rapi(m.Nama), panggilan: rapi(m.Panggilan), mapel: rapi(m.Mapel) }));
     const soal = (d.soal || []).filter(s => rapi(s.Soal) || rapi(s.ID));
+    const asesmen = Array.isArray(d.asesmen) ? d.asesmen.filter(a => rapi(a.ID)).map(a => ({ id: rapi(a.ID), judul: rapi(a.Judul), sub: rapi(a.Sub), mapel: rapi(a.Mapel), kelas: rapi(a.Kelas), aktif: !dimatikan(a) })) : null;   // null: Apps Script versi lama
     if (!murid.length && !soal.length) throw new Error('Lembar Murid dan Soal masih kosong. Data lama di laptop tidak diganti.');
-    try { localStorage.setItem(K_SAMBUNG, JSON.stringify({ url, kunci })); localStorage.setItem(K_DATA, JSON.stringify({ waktu: Date.now(), murid, soal })); }
+    try { localStorage.setItem(K_SAMBUNG, JSON.stringify({ url, kunci })); localStorage.setItem(K_DATA, JSON.stringify({ waktu: Date.now(), murid, soal, asesmen })); }
     catch (e) { throw new Error('Data terbaca, tetapi browser ini menolak menyimpannya.'); }
     return ringkas();
   }
   function ringkas() {
     const d = data(); if (!d) return null;
     const salah = d.soal.filter(s => !dimatikan(s)).map(s => ({ baris: s.baris, id: rapi(s.ID), sebab: periksa(s) })).filter(x => x.sebab);
-    return { waktu: d.waktu, murid: d.murid.length, kelas: daftarKelas(), soal: d.soal.filter(s => !dimatikan(s)).length - salah.length, salah };
+    return { waktu: d.waktu, murid: d.murid.length, kelas: daftarKelas(), soal: d.soal.filter(s => !dimatikan(s)).length - salah.length, salah, asesmen: d.asesmen ? d.asesmen.filter(a => a.aktif).length : null };
   }
   function daftarKelas() { const m = new Map(); (data() || { murid: [] }).murid.forEach(x => { const k = m.get(x.kelas) || { nama: x.kelas, mapel: x.mapel, n: 0 }; k.n++; m.set(x.kelas, k); }); return [...m.values()]; }
   /* Soal satu materi, sudah dipisah menurut jenis. mati = ID yang dimatikan guru lewat kolom Aktif. */
@@ -67,7 +65,25 @@ const Sheet = (() => {
     d.soal.filter(s => rapi(s.Materi).toLowerCase() === materi).forEach(s => { if (dimatikan(s)) h.mati.push(rapi(s.ID)); else if (!periksa(s)) h[rapi(s.Jenis).toLowerCase()].push(ubah(s)); });
     return h;
   }
-  return { ambil, ringkas, daftarKelas, untuk, kelasSama, sambungan: () => baca(K_SAMBUNG) || { url: '', kunci: '' },
+  /* Soal satu asesmen. Galat diberi kode supaya halaman asesmen bisa memilih langkah berikutnya: sambung, jaringan, pin, nonaktif, asesmen, lama. */
+  async function buka(id, pin) {
+    const s = baca(K_SAMBUNG);
+    if (!s || !s.url || !s.kunci) throw Object.assign(new Error('Laptop ini belum tersambung ke spreadsheet. Sambungkan dulu di Ruang guru.'), { kode: 'sambung' });
+    const d = await kirim(s.url, { kunci: s.kunci, aksi: 'buka', id, pin });
+    if (d.ok && d.asesmen && Array.isArray(d.soal)) return { asesmen: d.asesmen, soal: d.soal };
+    const pesan = { kunci: 'Kunci sambungan tidak cocok. Perbarui di Ruang guru.', pin: 'PIN salah.', nonaktif: 'Asesmen ini sedang dinonaktifkan di spreadsheet (kolom Aktif).', asesmen: 'Asesmen ini tidak ada lagi di spreadsheet.' }[d.galat];
+    if (d.ok) throw Object.assign(new Error('Apps Script di spreadsheet masih versi lama. Tempel kode terbaru, lalu buat versi penerapan baru.'), { kode: 'lama' });
+    throw Object.assign(new Error(pesan || 'Spreadsheet menjawab: ' + rapi(d.galat || 'ada kesalahan')), { kode: d.galat || 'lain' });
+  }
+  async function kirim(url, isi) {
+    const batal = new AbortController(), jam = setTimeout(() => batal.abort(), 30000); let teks;
+    try { teks = await (await fetch(url, { method: 'POST', body: JSON.stringify(isi), signal: batal.signal })).text(); }   // tanpa header tambahan, supaya tidak ditolak browser
+    catch (e) { throw Object.assign(new Error('Spreadsheet tidak terjangkau. Periksa internet, lalu periksa akses aplikasi web ("Siapa saja"). Data lama di laptop tetap dipakai.'), { kode: 'jaringan' }); }
+    finally { clearTimeout(jam); }
+    try { return JSON.parse(teks); } catch (e) { throw new Error('Alamat itu tidak membalas dengan data. Di Apps Script, akses aplikasi web harus "Siapa saja".'); }
+  }
+  return { ambil, ringkas, daftarKelas, untuk, kelasSama, buka, K_ASESMEN, sambungan: () => baca(K_SAMBUNG) || { url: '', kunci: '' },
+    asesmen: () => { const d = data(); return d ? d.asesmen || null : null; },
     murid: kelas => { const k = kelasSama(kelas), d = data(); return d ? d.murid.filter(m => m.kelas === k) : []; },
-    putus() { try { localStorage.removeItem(K_SAMBUNG); localStorage.removeItem(K_DATA); } catch (e) { /* penyimpanan diblokir */ } } };
+    putus() { try { localStorage.removeItem(K_SAMBUNG); localStorage.removeItem(K_DATA); localStorage.removeItem(K_ASESMEN); } catch (e) { /* penyimpanan diblokir */ } } };
 })();
