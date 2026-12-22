@@ -98,6 +98,19 @@ const MATERI = [
     ]
   },
   {
+    id: 'kemiringan', mapel: 'Matematika', tingkat: 'VIII', judul: 'Kemiringan Garis (Gradien)', url: 'kemiringan/index.html',
+    ringkas: 'Seberapa curam jalur kursi roda ke aula? Kemiringan sebagai naik : mendatar, dari dua titik, dari persamaan, serta garis sejajar dan tegak lurus.',
+    tp: ['Naik : mendatar', 'Kemiringan dua titik', 'Sejajar dan tegak lurus'],
+    soal: [
+      { tp: 0, sesudah: 5, t: 'Tangga naik 120 cm dan mendatar 40 cm. Berapa kemiringannya?', j: '3' },
+      { tp: 0, sesudah: 6, t: 'Mana yang lebih curam: naik 1 m mendatar 5 m, atau naik 2 m mendatar 8 m?', j: 'Naik 2 m mendatar 8 m (0,25 lawan 0,2)' },
+      { tp: 1, sesudah: 13, t: 'Tentukan kemiringan garis melalui (1, 3) dan (4, 9).', j: '2' },
+      { tp: 1, sesudah: 14, t: 'Berapa kemiringan garis melalui (2, 1) dan (2, 5)?', j: 'Tak terdefinisi (garis tegak)' },
+      { tp: 2, sesudah: 23, t: 'Tentukan gradien garis 4x + 2y = 10.', j: '−2' },
+      { tp: 2, sesudah: 24, t: 'Garis bergradien 3. Berapa gradien garis yang tegak lurus dengannya?', j: '−⅓' }
+    ]
+  },
+  {
     id: 'translasi', mapel: 'Matematika', tingkat: 'IX', judul: 'Translasi (Pergeseran)', url: 'translasi/index.html',
     ringkas: 'Memindahkan titik, garis, dan bangun datar pada bidang Kartesius, mulai dari lemari yang digeser di lantai kelas.',
     tp: ['Bayangan titik', 'Bayangan garis dan bangun datar', 'Soal cerita'],

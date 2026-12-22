@@ -6,15 +6,16 @@
 const tanda = n => String(n).replace('-', '−');
 /* Penyelesaian runtut ke bawah dengan tanda = sejajar.
    langkahHTML(['f(−2) = 4(−2) − 3 = −8 − 3 = −11', 'Jadi ...']) atau runtut('A = B = C | D = E').
+   Baris yang diawali '≈ ' menyambung dengan tanda ≈.
    Baris berupa kalimat (ada koma, "jadi", atau kata panjang) ditulis utuh satu baris. */
-const kalimat = s => /,|\bjadi\b|\bdan\b|[A-Za-z]{5,}/.test(s.replace(/<[^>]+>/g, ''));
+const kalimat = s => /,(?!\d)|\bjadi\b|\bdan\b|[A-Za-z]{5,}/.test(s.replace(/<[^>]+>/g, ''));
 function langkahHTML(L) {
   const r = [];
-  L.forEach(s => { s = String(s).trim(); const lanjut = s.startsWith('= ');
+  L.forEach(s => { s = String(s).trim(); const lanjut = s.startsWith('= ') || s.startsWith('≈ '), tg = s[0] === '≈' ? '≈' : '=';
     if (!lanjut && (!s.includes(' = ') || kalimat(s))) { r.push(`<span class="rt-p">${s}</span>`); return; }
     const p = (lanjut ? s.slice(2) : s).split(' = '), kiri = lanjut ? '' : p.shift();
     if (kalimat(p.join(' '))) { r.push(`<span class="rt-p">${s}</span>`); return; }
-    p.forEach((x, i) => r.push(`<span class="rt-k">${i ? '' : kiri}</span><span class="rt-s">=</span><span>${x}</span>`)); });
+    p.forEach((x, i) => r.push(`<span class="rt-k">${i ? '' : kiri}</span><span class="rt-s">${i ? '=' : tg}</span><span>${x}</span>`)); });
   return `<span class="rt-f">${r.join('')}</span>`;
 }
 const runtut = teks => langkahHTML(teks.split(' | '));

@@ -252,3 +252,6 @@ footer.nav:has(#ak-bar:not([hidden])) #cnt{margin:0 0 0 auto!important;padding-i
 .formula .rt-f{font:inherit}
 @media(max-width:900px){.slide[data-tipe=materi] .kol,.slide[data-tipe=benar-salah] .kol{max-height:none;grid-auto-rows:auto}}
 @media(max-width:900px){.tb-g{font-size:1.05em!important}.tb-g td,.tb-g th{padding:.1em .25em}}
+
+.slide[data-tipe=miring] .rt-f>span{white-space:nowrap}
+.tb-g.tg th{width:auto}.tb-g.tg th{white-space:nowrap}
