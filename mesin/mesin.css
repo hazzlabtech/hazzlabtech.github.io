@@ -260,3 +260,10 @@ footer.nav:has(#ak-bar:not([hidden])) #cnt{margin:0 0 0 auto!important;padding-i
 @media(max-width:900px){.rf-b{grid-template-columns:1fr}.rb .chip{flex:1 1 auto;min-width:5.6em;white-space:normal;line-height:1.15}}
 @media(min-width:901px){.slide[data-tipe=refleksi] .nilai{padding-block:.4em}.rf-b details p{font-size:.92em}}
 @media(max-width:900px){.slide[data-tipe=refleksi] div[style*="7.5em"]{grid-template-columns:minmax(0,1fr) 4.5em!important;gap:.5em!important}}
+/* Statistika: kartu data median, tabel frekuensi, ringkasan ukuran */
+.st-k{display:flex;flex-wrap:wrap;gap:.35em;margin-bottom:.4em}.st-k span{position:relative;min-width:2.4em;padding:.25em .45em;border:2px solid var(--line);border-radius:10px;background:var(--card);text-align:center;font:800 1.05em var(--fd)}
+.st-k span.ps{opacity:.38;text-decoration:line-through}.st-k span small{position:absolute;top:-.75em;right:-.4em;font:700 .62em var(--f);background:var(--accw);color:var(--acc);border-radius:99px;padding:0 .35em;text-decoration:none}
+.st-k span.tg{border-color:var(--bad);color:var(--bad);background:var(--card);opacity:1}
+.st-f td.hl{background:var(--gold);color:var(--ink);border-radius:6px}.st-r{max-width:22em}.st-r th{text-align:left}.st-d{font:700 1em/1.4 var(--fd)}
+.st-f th{width:auto;white-space:nowrap}
+.st-f tbody{display:table-row-group!important;max-height:none!important}.st-f tr{display:table-row!important}.st-w{overflow-x:auto;max-width:100%}.st-w .st-f td{min-width:1.9em}

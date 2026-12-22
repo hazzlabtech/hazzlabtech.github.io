@@ -126,6 +126,21 @@ const MATERI = [
     ]
   },
   {
+    id: 'pemusatan-data', mapel: 'Matematika', tingkat: 'VIII', judul: 'Pemusatan Data', url: 'pemusatan-data/index.html',
+    ringkas: 'Sandal koperasi, barisan upacara, dan bank sampah pondok: modus, median, rata-rata sebagai titik seimbang, dan memilih ukuran yang tepat.',
+    tp: ['Modus', 'Median', 'Rata-rata', 'Memilih ukuran dan soal cerita'],
+    soal: [
+      { tp: 0, sesudah: 5, t: 'Tentukan modus data 4, 6, 6, 7, 6, 4.', j: '6' },
+      { tp: 0, sesudah: 6, t: 'Mengapa koperasi memakai modus untuk memesan sandal?', j: 'Ukuran rata-rata bisa pecahan dan tidak dijual; modus menunjukkan ukuran yang paling banyak.' },
+      { tp: 1, sesudah: 14, t: 'Tentukan median data 9, 3, 7, 5, 11.', j: '7' },
+      { tp: 1, sesudah: 15, t: 'Tentukan median data 2, 8, 4, 10.', j: '6' },
+      { tp: 2, sesudah: 24, t: 'Tentukan rata-rata data 4, 7, 3, 8, 8.', j: '6' },
+      { tp: 2, sesudah: 25, t: 'Nilai 6 (2 siswa) dan 9 (3 siswa). Berapa rata-ratanya?', j: '7,8' },
+      { tp: 3, sesudah: 33, t: 'Rata-rata 5 data adalah 8. Berapa jumlah kelima data?', j: '40' },
+      { tp: 3, sesudah: 34, t: 'Ada satu data yang sangat besar. Ukuran mana yang lebih mewakili?', j: 'Median' }
+    ]
+  },
+  {
     id: 'translasi', mapel: 'Matematika', tingkat: 'IX', judul: 'Translasi (Pergeseran)', url: 'translasi/index.html',
     ringkas: 'Memindahkan titik, garis, dan bangun datar pada bidang Kartesius, mulai dari lemari yang digeser di lantai kelas.',
     tp: ['Bayangan titik', 'Bayangan garis dan bangun datar', 'Soal cerita'],
