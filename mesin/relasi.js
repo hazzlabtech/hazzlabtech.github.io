@@ -67,6 +67,20 @@ function papanRelasi(w, q) {
   segar();
 }
 
+/* Bidang Cartesius kecil untuk gambar slide contoh. R = [xmin, xmax, ymin, ymax]; o.titik = [[x, y, label?]], o.garis = [a, b, dari, sampai], o.cincin = [[x, y]] titik kosong */
+function gambarBidang(R, o = {}) {
+  const [x0, x1, y0, y1] = R, W = 460, H = 400, L = 30, T = 12, pw = W - L - 14, ph = H - T - 28, sx = pw / (x1 - x0), sy = ph / (y1 - y0), X = x => L + (x - x0) * sx, Y = y => T + (y1 - y) * sy;
+  let s = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Bidang Cartesius" style="width:100%;height:100%">`;
+  for (let x = x0; x <= x1; x++) s += `<path d="M${X(x)} ${T}V${T + ph}" stroke="var(--line)"/>` + (x ? `<text x="${X(x)}" y="${(y0 <= 0 && y1 >= 0 ? Y(0) : T + ph) + 16}" text-anchor="middle" style="font:700 14px var(--f)" fill="var(--soft)">${tanda(x)}</text>` : '');
+  for (let y = y0; y <= y1; y++) s += `<path d="M${L} ${Y(y)}H${L + pw}" stroke="var(--line)"/>` + (y ? `<text x="${(x0 <= 0 && x1 >= 0 ? X(0) : L) - 5}" y="${Y(y) + 5}" text-anchor="end" style="font:700 14px var(--f)" fill="var(--soft)">${tanda(y)}</text>` : '');
+  if (y0 <= 0 && y1 >= 0) s += `<path d="M${L} ${Y(0)}H${L + pw}" stroke="var(--ink)" stroke-width="2.5"/>`;
+  if (x0 <= 0 && x1 >= 0) s += `<path d="M${X(0)} ${T + ph}V${T}" stroke="var(--ink)" stroke-width="2.5"/>`;
+  if (o.garis) { const [a, b, p, q] = o.garis; s += `<path d="M${X(p)} ${Y(a * p + b)}L${X(q)} ${Y(a * q + b)}" stroke="var(--acc)" stroke-width="5" stroke-linecap="round"/>`; }
+  (o.cincin || []).forEach(([x, y]) => s += `<circle cx="${X(x)}" cy="${Y(y)}" r="10" fill="var(--card)" stroke="var(--gold)" stroke-width="5"/>`);
+  (o.titik || []).forEach(([x, y, l]) => s += `<circle cx="${X(x)}" cy="${Y(y)}" r="8" fill="var(--acc)"/>` + (l ? `<text x="${X(x) + 12}" y="${Y(y) - 10}" style="font:800 15px var(--fd)" fill="var(--ink)">${l}</text>` : ''));
+  return s + '</svg>';
+}
+
 const TIPE_RELASI = {
   /* RELASI: s.soal[] = {n, t, A, B, rel, P, diket, a}. s.wajah = ['panah', 'titik'], s.pasangan = tampilkan himpunan pasangan.
      diket = wajah yang sudah jadi (kunci), murid membuat wajah lainnya. */
@@ -105,18 +119,61 @@ const TIPE_RELASI = {
       <div class="kartu"><table class="tb-m"><thead><tr><th scope="col">x</th><th scope="col">f(x)</th></tr></thead><tbody></tbody></table></div><div class="aksi"><div class="chips" role="group" aria-label="Tingkat">${s.tingkat.map((t, i) => `<button type="button" class="chip" data-t="${i}" aria-pressed="${!i}">${t[0]}</button>`).join('')}</div></div><div class="aksi"><button type="button" class="btn o" data-b>Tampilkan aturan</button><button type="button" class="btn o" data-n>Aturan baru</button></div></div></div>`;
     const svg = $('svg', el), sx = $('.mx', el); let x = 1, lv = 0, m, data, buka, sibuk = false;
     const letak = (c, px, py, o) => { const e = $(c, svg); e.style.transform = `translate(${px}px,${py}px)`; e.style.opacity = o; };
-    const teks = () => `f(x) = ${m.a === 1 ? '' : m.a}x${m.b > 0 ? ' + ' + m.b : m.b < 0 ? ' − ' + -m.b : ''}`;
+    const teks = () => `f(x) = ${m.a === 1 ? '' : m.a === -1 ? '−' : tanda(m.a)}x${m.b > 0 ? ' + ' + m.b : m.b < 0 ? ' − ' + -m.b : ''}`;
     const segar = () => { $('.aturan', svg).textContent = buka ? teks() : 'f(x) = ?'; sx.textContent = tanda(x); $('[data-b]', el).textContent = buka ? 'Sembunyikan aturan' : 'Tampilkan aturan';
       $('.tb-m tbody', el).innerHTML = data.length ? data.map(([u, v]) => `<tr><td>${tanda(u)}</td><td><b>${tanda(v)}</b></td></tr>`).join('') : '<tr><td colspan="2" class="soft">Belum ada x yang dimasukkan</td></tr>'; };
-    const baru = () => { m = s.tingkat[lv][1](); data = []; buka = false; $('.stt', svg).textContent = 'Aturan baru siap'; letak('.bi', 160, -40, 0); letak('.bo', 470, 250, 0); segar(); };
+    const baru = () => { m = s.tingkat[lv][1](); data = []; buka = !!s.buka; $('.stt', svg).textContent = 'Aturan baru siap'; letak('.bi', 160, -40, 0); letak('.bo', 470, 250, 0); segar(); };
     const tunggu = ms => new Promise(r => setTimeout(r, DIAM.matches ? 0 : ms));
     $('[data-go]', el).onclick = async () => { if (sibuk) return; sibuk = true; const v = x, y = m.a * v + m.b; $('.bi text', svg).textContent = tanda(v); $('.bo text', svg).textContent = tanda(y);
       letak('.bo', 470, 250, 0); $('.bi', svg).classList.add('cepat'); letak('.bi', 160, -40, 1); await tunggu(30); $('.bi', svg).classList.remove('cepat'); letak('.bi', 160, 110, 1); await tunggu(650); letak('.bi', 160, 110, 0);
       $('.stt', svg).textContent = 'Menghitung …'; svg.classList.add('jalan'); await tunggu(700); svg.classList.remove('jalan'); letak('.bo', 488, 290, 1);
       $('.stt', svg).textContent = `x = ${tanda(v)} menghasilkan ${tanda(y)}`; if (!data.some(p => p[0] === v)) { data.push([v, y]); data.sort((p, q) => p[0] - q[0]); if (data.length > 7) data.shift(); } segar(); sibuk = false; };
-    $$('[data-d]', el).forEach(b => b.onclick = () => { x = Math.max(-5, Math.min(20, x + +b.dataset.d)); segar(); });
+    $$('[data-d]', el).forEach(b => b.onclick = () => { x = Math.max(-9, Math.min(20, x + +b.dataset.d)); segar(); });
     $$('[data-t]', el).forEach(b => b.onclick = () => { lv = +b.dataset.t; $$('[data-t]', el).forEach(c => c.setAttribute('aria-pressed', c === b)); baru(); });
     $('[data-b]', el).onclick = () => { buka = !buka; segar(); }; $('[data-n]', el).onclick = baru; baru();
+  },
+  /* GRAFIK: bidang Cartesius untuk fungsi linear. s.soal[] = {n, t, R: [xmin, xmax, ymin, ymax], a: pembahasan} ditambah salah satu:
+     - mode gambar: f: [a, b] dan dom: [x, ...] (titik) atau real: [dari, sampai] (garis). Murid mengetuk titik, Periksa, lalu Tampilkan grafik.
+     - mode cari: cari: [[x, y], ...]. Murid mengatur a dan b sampai garis f(x) = ax + b melewati semua titik. */
+  grafik(s, el) {
+    el.innerHTML = kpl(s) + `<div class="chips" role="group" aria-label="Pilih soal">${s.soal.map((q, i) => `<button type="button" class="chip" data-q="${i}" aria-pressed="${!i}">${i + 1}. ${q.n}</button>`).join('')}</div><div class="gk rl w1 gf"><div class="kartu layar"><div class="svg"></div></div><div class="sisi"><p class="lead rt"></p><div class="kartu tb"></div><div class="atur aksi" hidden><span class="hitung"><b>a</b><button type="button" class="btn o s" data-k="a" data-d="-1" aria-label="Kurangi a">−</button><output class="va">1</output><button type="button" class="btn o s" data-k="a" data-d="1" aria-label="Tambah a">+</button></span><span class="hitung"><b>b</b><button type="button" class="btn o s" data-k="b" data-d="-1" aria-label="Kurangi b">−</button><output class="vb">0</output><button type="button" class="btn o s" data-k="b" data-d="1" aria-label="Tambah b">+</button></span></div><div class="umpan" hidden aria-live="polite"></div><div class="aksi"><button type="button" class="btn" data-c>Periksa</button><button type="button" class="btn o" data-j>Tampilkan grafik</button><button type="button" class="btn o" data-u>↺ Kosongkan</button></div></div></div>`;
+    const U = $('.umpan', el), wad = $('.svg', el); let q, st, catat = {};
+    const rumus = (a, b) => `f(x) = ${a === 0 ? '' : a === 1 ? 'x' : a === -1 ? '−x' : tanda(a) + 'x'}${b === 0 ? (a === 0 ? '0' : '') : a === 0 ? tanda(b) : b > 0 ? ' + ' + b : ' − ' + -b}`;
+    const f = x => q.f[0] * x + q.f[1], kunci = () => q.dom ? q.dom.map(x => [x, f(x)]) : [];
+    const gambar = () => { const [x0, x1, y0, y1] = q.R, W = 520, H = 460, L = 34, T = 14, pw = W - L - 14, ph = H - T - 30, sx = pw / (x1 - x0), sy = ph / (y1 - y0), X = x => L + (x - x0) * sx, Y = y => T + (y1 - y) * sy, ls = (x1 - x0) > 12 ? 2 : 1;
+      let o = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Bidang Cartesius"><defs><clipPath id="kp${s.id}"><rect x="${L}" y="${T}" width="${pw}" height="${ph}"/></clipPath></defs>`;
+      for (let x = x0; x <= x1; x++) o += `<path d="M${X(x)} ${T}V${T + ph}" stroke="var(--line)" stroke-width="${x === 0 ? 0 : 1}"/>` + (x % ls === 0 && x !== 0 ? `<text x="${X(x)}" y="${(y0 <= 0 && y1 >= 0 ? Y(0) : T + ph) + 17}" text-anchor="middle" class="ax">${tanda(x)}</text>` : '');
+      for (let y = y0; y <= y1; y++) o += `<path d="M${L} ${Y(y)}H${L + pw}" stroke="var(--line)" stroke-width="${y === 0 ? 0 : 1}"/>` + ((y1 - y0 > 12 ? y % 2 === 0 : true) && y !== 0 ? `<text x="${(x0 <= 0 && x1 >= 0 ? X(0) : L) - 6}" y="${Y(y) + 5}" text-anchor="end" class="ax">${tanda(y)}</text>` : '');
+      if (y0 <= 0 && y1 >= 0) o += `<path d="M${L} ${Y(0)}H${L + pw + 8}" stroke="var(--ink)" stroke-width="2.5"/><text x="${L + pw + 4}" y="${Y(0) - 8}" class="ax b">x</text>`;
+      if (x0 <= 0 && x1 >= 0) o += `<path d="M${X(0)} ${T + ph}V${T - 6}" stroke="var(--ink)" stroke-width="2.5"/><text x="${X(0) + 8}" y="${T + 10}" class="ax b">y</text>`;
+      const garis = (a, b, lo, hi, c) => `<path d="M${X(lo)} ${Y(a * lo + b)}L${X(hi)} ${Y(a * hi + b)}" stroke="${c}" stroke-width="5" stroke-linecap="round" clip-path="url(#kp${s.id})"/>`;
+      if (q.cari) { o += garis(st.a, st.b, x0, x1, 'var(--acc)'); q.cari.forEach(([x, y]) => { const ok = st.a * x + st.b === y; o += `<circle cx="${X(x)}" cy="${Y(y)}" r="11" fill="${ok ? 'var(--ok)' : 'var(--card)'}" stroke="${ok ? 'var(--ok)' : 'var(--gold)'}" stroke-width="5"/><text x="${X(x) + 14}" y="${Y(y) - 12}" class="ax b">(${tanda(x)}, ${tanda(y)})</text>`; }); }
+      else { if (st.buka) { if (q.real) o += garis(q.f[0], q.f[1], q.real[0], q.real[1], 'var(--acc)') + q.real.map(x => `<circle cx="${X(x)}" cy="${Y(f(x))}" r="8" fill="var(--acc)"/>`).join(''); kunci().forEach(([x, y]) => o += `<circle cx="${X(x)}" cy="${Y(y)}" r="9" fill="var(--acc)"/>`); }
+        st.P.forEach(([x, y]) => { const bad = st.cek && !(q.dom ? kunci().some(p => p[0] === x && p[1] === y) : f(x) === y && x >= q.real[0] && x <= q.real[1]); o += `<circle cx="${X(x)}" cy="${Y(y)}" r="10" fill="${bad ? 'var(--bad)' : 'var(--gold)'}" stroke="var(--card)" stroke-width="3"/>`; });
+        for (let x = x0; x <= x1; x++) for (let y = y0; y <= y1; y++) o += `<circle class="tk" data-x="${x}" data-y="${y}" cx="${X(x)}" cy="${Y(y)}" r="${Math.min(sx, sy) / 2}" fill="transparent"/>`; }
+      wad.innerHTML = o + '</svg>'; };
+    const tabel = () => { const t = $('.tb', el);
+      if (q.cari) { t.innerHTML = `<b class="eb" style="display:block">Garismu</b><p class="formula">${rumus(st.a, st.b)}</p><p class="soft">${q.cari.map(([x, y]) => `f(${tanda(x)}) = ${tanda(st.a * x + st.b)} ${st.a * x + st.b === y ? '✓' : '(harus ' + tanda(y) + ')'}`).join(' · ')}</p>`; return; }
+      const xs = q.dom || q.contoh || [];
+      t.innerHTML = `<b class="fm">${rumus(q.f[0], q.f[1])}${q.real ? `, ${tanda(q.real[0])} ≤ x ≤ ${tanda(q.real[1])}, x bilangan real` : ''}</b><table class="tb-m tb-g"><tbody><tr><th scope="row">x</th>${xs.map(x => `<td>${tanda(x)}</td>`).join('')}</tr><tr><th scope="row">f(x)</th>${xs.map((x, i) => `<td><button type="button" class="sel" data-i="${i}">${st.isi.has(i) ? tanda(f(x)) : '?'}</button></td>`).join('')}</tr></tbody></table><small class="soft">Ketuk tanda tanya untuk membuka nilainya.</small>`;
+      $$('.sel', t).forEach(b => b.onclick = () => { st.isi.add(+b.dataset.i); tabel(); }); };
+    const segar = () => { gambar(); tabel(); $('.va', el).textContent = tanda(st.a); $('.vb', el).textContent = tanda(st.b);
+      if (q.cari && q.cari.every(([x, y]) => st.a * x + st.b === y)) { if (!catat[q.n]) { catat[q.n] = true; poin(s.id, s.judul, true); } umpan(U, true, 'Garis melewati semua titik.', `${rumus(st.a, st.b)}. ${q.a || ''}`); } };
+    const pilih = i => { q = s.soal[i]; st = { P: [], buka: false, cek: false, isi: new Set(), a: 1, b: 0 }; U.hidden = true; $('.rt', el).innerHTML = q.t; $('.atur', el).hidden = !q.cari; $('[data-c]', el).hidden = !!q.cari; $('[data-j]', el).textContent = q.cari ? 'Lihat jawaban' : 'Tampilkan grafik';
+      $$('[data-q]', el).forEach(b => b.setAttribute('aria-pressed', +b.dataset.q === i)); segar(); };
+    wad.addEventListener('click', e => { const t = e.target.closest('.tk'); if (!t || q.cari) return; const x = +t.dataset.x, y = +t.dataset.y, k = st.P.findIndex(p => p[0] === x && p[1] === y); if (k >= 0) st.P.splice(k, 1); else st.P.push([x, y]); st.cek = false; U.hidden = true; segar(); });
+    $$('[data-k]', el).forEach(b => b.onclick = () => { const k = b.dataset.k, lim = k === 'a' ? 5 : 9; st[k] = Math.max(-lim, Math.min(lim, st[k] + +b.dataset.d)); U.hidden = true; segar(); });
+    $('[data-c]', el).onclick = () => { st.cek = true; segar();
+      if (!st.P.length) { umpan(U, 'info', 'Belum ada titik.', 'Hitung f(x) di tabel, lalu ketuk titiknya di bidang Cartesius.'); return; }
+      const benar = p => q.dom ? kunci().some(k => k[0] === p[0] && k[1] === p[1]) : f(p[0]) === p[1] && p[0] >= q.real[0] && p[0] <= q.real[1], salah = st.P.filter(p => !benar(p)).length;
+      if (salah) { umpan(U, false, `${salah} titik belum tepat.`, 'Titik merah tidak cocok dengan rumusnya. Periksa lagi nilai f(x) dan letaknya.'); return; }
+      if (q.dom && st.P.length < q.dom.length) { umpan(U, 'info', 'Semua titikmu benar, tetapi belum lengkap.', `Ada ${q.dom.length} anggota domain, jadi ada ${q.dom.length} titik.`); return; }
+      if (q.real && st.P.length < 2) { umpan(U, 'info', 'Titikmu benar.', 'Tambahkan paling sedikit satu titik lagi.'); return; }
+      if (!catat[q.n]) { catat[q.n] = true; poin(s.id, s.judul, true); }
+      umpan(U, true, 'Semua titik tepat.', q.real ? 'Domainnya bilangan real, jadi titik-titik itu dihubungkan menjadi garis. Tekan Tampilkan grafik.' : 'Domainnya hanya bilangan tertentu, jadi grafiknya berupa titik-titik yang tidak dihubungkan.'); };
+    $('[data-j]', el).onclick = () => { if (q.cari) { const [[p, r], [u, v]] = q.cari; st.a = (v - r) / (u - p); st.b = r - st.a * p; segar(); return; } st.buka = true; st.isi = new Set((q.dom || q.contoh || []).map((_, i) => i)); segar(); umpan(U, 'info', 'Grafiknya.', q.a || ''); };
+    $('[data-u]', el).onclick = () => { st.P = []; st.cek = false; st.buka = false; st.isi = new Set(); st.a = 1; st.b = 0; U.hidden = true; segar(); };
+    $$('[data-q]', el).forEach(b => b.onclick = () => pilih(+b.dataset.q)); pilih(0);
   },
   /* KELOMPOKKAN: satu kartu tampil besar, kelas memilih wadahnya. s.wadah = [nama, nama], s.kartu = [{t, w: 0 atau 1, a: alasan}] */
   kelompokkan(s, el) {

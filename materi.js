@@ -57,6 +57,21 @@ const MATERI = [
     ]
   },
   {
+    id: 'nilai-fungsi', mapel: 'Matematika', tingkat: 'VIII', judul: 'Nilai Fungsi dan Grafik', url: 'nilai-fungsi/index.html',
+    ringkas: 'Isi tandon setelah 25 menit tanpa menunggu: menghitung nilai fungsi, menggambar grafiknya, dan menemukan rumusnya.',
+    tp: ['Nilai fungsi', 'Grafik fungsi', 'Rumus dari dua nilai'],
+    soal: [
+      { tp: 0, sesudah: 6, t: 'f(x) = 3x + 5. Tentukan f(10).', j: '35' },
+      { tp: 0, sesudah: 7, t: 'f(x) = 4x − 3. Tentukan f(−2).', j: '−11' },
+      { tp: 0, sesudah: 8, t: 'f(x) = 2x − 5 dan f(a) = 7. Tentukan a.', j: 'a = 6' },
+      { tp: 1, sesudah: 15, t: 'Di titik mana grafik f(x) = 2x − 1 memotong sumbu y?', j: '(0, −1)' },
+      { tp: 1, sesudah: 16, t: 'Mengapa grafik fungsi dengan domain {0, 1, 2, 3} tidak dihubungkan?', j: 'Tidak ada anggota domain di antara bilangan-bilangan itu.' },
+      { tp: 1, sesudah: 17, t: 'Apakah titik (3, 5) terletak pada grafik f(x) = 2x − 1?', j: 'Ya, f(3) = 5.' },
+      { tp: 2, sesudah: 25, t: 'f(1) = 3 dan f(3) = 7 untuk fungsi linear f. Tentukan a.', j: 'a = 2' },
+      { tp: 2, sesudah: 26, t: 'f(x) = 3x + b dan f(2) = 5. Tentukan b.', j: 'b = −1' }
+    ]
+  },
+  {
     id: 'translasi', mapel: 'Matematika', tingkat: 'IX', judul: 'Translasi (Pergeseran)', url: 'translasi/index.html',
     ringkas: 'Memindahkan titik, garis, dan bangun datar pada bidang Kartesius, mulai dari lemari yang digeser di lantai kelas.',
     tp: ['Bayangan titik', 'Bayangan garis dan bangun datar', 'Soal cerita'],
