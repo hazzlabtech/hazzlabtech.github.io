@@ -208,5 +208,18 @@ const MATERI = [
       { tp: 1, sesudah: 14, t: 'Segitiga dengan luas 3 cm² didilatasi dengan k = 2. Luas bayangannya?', j: '12 cm²' },
       { tp: 2, sesudah: 14, t: '(4, 1) menjadi (12, 3). Faktor skalanya?', j: '3' }
     ]
+  },
+  {
+    id: 'kongruen', mapel: 'Matematika', tingkat: 'IX', judul: 'Kekongruenan', url: 'kongruen/index.html',
+    ringkas: 'Kaca jendela asrama yang retak, lalu bangun kongruen, sisi dan sudut bersesuaian, serta syarat dua segitiga kongruen.',
+    tp: ['Bangun kongruen', 'Syarat segitiga kongruen', 'Masalah kekongruenan'],
+    soal: [
+      { tp: 0, sesudah: 5, t: 'ΔABC ≅ ΔPQR, BC = 9 cm. Panjang QR?', j: '9 cm' },
+      { tp: 0, sesudah: 6, t: 'ΔKLM ≅ ΔXYZ, ∠K = 50°, ∠L = 60°. Besar ∠Z?', j: '70°' },
+      { tp: 0, sesudah: 6, t: 'Apakah bayangan dilatasi k = 2 kongruen dengan bangun asalnya?', j: 'Tidak, ukurannya berubah' },
+      { tp: 1, sesudah: 13, t: 'Tiga pasang sisi sama panjang. Syarat apa?', j: 's.s.s' },
+      { tp: 1, sesudah: 13, t: 'Apakah tiga pasang sudut yang sama besar menjamin kongruen?', j: 'Tidak, hanya sebangun' },
+      { tp: 2, sesudah: 14, t: 'Layang-layang ABCD, AB = AD, BC = DC, ∠ABC = 100°. Besar ∠ADC?', j: '100°' }
+    ]
   }
 ];
