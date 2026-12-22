@@ -195,5 +195,18 @@ const MATERI = [
       { tp: 1, sesudah: 14, t: 'Segitiga diputar 180°. Apakah urutan titiknya berbalik arah?', j: 'Tidak. Rotasi menjaga arah urutan titik.' },
       { tp: 2, sesudah: 14, t: 'Titik (1, 5) menjadi (−5, 1). Sudut putarnya?', j: '90° berlawanan arah jarum jam' }
     ]
+  },
+  {
+    id: 'dilatasi', mapel: 'Matematika', tingkat: 'IX', judul: 'Dilatasi (Perkalian)', url: 'dilatasi/index.html',
+    ringkas: 'Bayangan gunungan wayang di kelir, lalu dilatasi dengan pusat O dan faktor skala positif, pecahan, dan negatif, serta perubahan panjang dan luas.',
+    tp: ['Faktor skala positif', 'Faktor skala negatif, panjang, dan luas', 'Masalah dilatasi'],
+    soal: [
+      { tp: 0, sesudah: 5, t: 'Bayangan (3, −2) oleh dilatasi pusat O, k = 2?', j: '(6, −4)' },
+      { tp: 0, sesudah: 5, t: 'Bayangan (8, 6) oleh dilatasi pusat O, k = ½?', j: '(4, 3)' },
+      { tp: 0, sesudah: 6, t: 'Dilatasi dengan k = 3 memperbesar atau memperkecil?', j: 'Memperbesar, jarak ke pusat menjadi 3 kali.' },
+      { tp: 1, sesudah: 13, t: 'Bayangan (2, −5) oleh dilatasi pusat O, k = −2?', j: '(−4, 10)' },
+      { tp: 1, sesudah: 14, t: 'Segitiga dengan luas 3 cm² didilatasi dengan k = 2. Luas bayangannya?', j: '12 cm²' },
+      { tp: 2, sesudah: 14, t: '(4, 1) menjadi (12, 3). Faktor skalanya?', j: '3' }
+    ]
   }
 ];
