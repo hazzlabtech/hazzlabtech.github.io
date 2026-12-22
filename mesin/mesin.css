@@ -267,3 +267,7 @@ footer.nav:has(#ak-bar:not([hidden])) #cnt{margin:0 0 0 auto!important;padding-i
 .st-f td.hl{background:var(--gold);color:var(--ink);border-radius:6px}.st-r{max-width:22em}.st-r th{text-align:left}.st-d{font:700 1em/1.4 var(--fd)}
 .st-f th{width:auto;white-space:nowrap}
 .st-f tbody{display:table-row-group!important;max-height:none!important}.st-f tr{display:table-row!important}.st-w{overflow-x:auto;max-width:100%}.st-w .st-f td{min-width:1.9em}
+.st-k i.qd{align-self:stretch;display:inline-flex;align-items:center;font:800 .75em var(--fd);color:var(--bad);border-left:3px dashed var(--bad);padding-left:.2em;font-style:normal}
+.st-k span.g1,.st-k span.g3{background:var(--accw)}.st-k span.g2,.st-k span.g4{background:#f6ecd2}.st-k span.tg small{background:var(--bad);color:#fff}
+
+.st-q{text-align:left;display:grid;gap:.15em}.st-q p{margin:0}

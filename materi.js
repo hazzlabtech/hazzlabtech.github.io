@@ -141,6 +141,19 @@ const MATERI = [
     ]
   },
   {
+    id: 'penyebaran-data', mapel: 'Matematika', tingkat: 'VIII', judul: 'Penyebaran Data', url: 'penyebaran-data/index.html',
+    ringkas: 'Dua penjual gorengan dengan rata-rata sama, empat regu lari, dan produksi beras Indonesia: jangkauan, kuartil, jangkauan kuartil, dan simpangan kuartil.',
+    tp: ['Jangkauan', 'Kuartil', 'Jangkauan kuartil dan simpangan kuartil'],
+    soal: [
+      { tp: 0, sesudah: 5, t: 'Tentukan jangkauan data 14, 9, 21, 17, 12.', j: '12' },
+      { tp: 0, sesudah: 6, t: 'Rata-rata dua kelompok sama. Jangkauan A 4, jangkauan B 40. Mana yang lebih seragam?', j: 'Kelompok A' },
+      { tp: 1, sesudah: 14, t: 'Tentukan Q1, Q2, Q3 data 1, 2, 3, 4, 5, 6, 7, 8.', j: '2,5; 4,5; 6,5' },
+      { tp: 1, sesudah: 15, t: 'Tentukan Q1, Q2, Q3 data 2, 4, 5, 6, 7, 8, 9.', j: '4; 6; 8' },
+      { tp: 2, sesudah: 23, t: 'Q1 = 30 dan Q3 = 44. Tentukan jangkauan kuartil dan simpangan kuartil.', j: '14 dan 7' },
+      { tp: 2, sesudah: 24, t: 'Mengapa jangkauan kuartil tidak terpengaruh satu data ekstrem?', j: 'Jangkauan kuartil hanya memakai Q1 dan Q3, bukan data terbesar dan terkecil.' }
+    ]
+  },
+  {
     id: 'translasi', mapel: 'Matematika', tingkat: 'IX', judul: 'Translasi (Pergeseran)', url: 'translasi/index.html',
     ringkas: 'Memindahkan titik, garis, dan bangun datar pada bidang Kartesius, mulai dari lemari yang digeser di lantai kelas.',
     tp: ['Bayangan titik', 'Bayangan garis dan bangun datar', 'Soal cerita'],
