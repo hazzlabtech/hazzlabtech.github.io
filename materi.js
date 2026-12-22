@@ -221,5 +221,18 @@ const MATERI = [
       { tp: 1, sesudah: 13, t: 'Apakah tiga pasang sudut yang sama besar menjamin kongruen?', j: 'Tidak, hanya sebangun' },
       { tp: 2, sesudah: 14, t: 'Layang-layang ABCD, AB = AD, BC = DC, ∠ABC = 100°. Besar ∠ADC?', j: '100°' }
     ]
+  },
+  {
+    id: 'sebangun', mapel: 'Matematika', tingkat: 'IX', judul: 'Kesebangunan', url: 'sebangun/index.html',
+    ringkas: 'Foto mading yang tampak gepeng, persegi panjang yang diagonalnya berimpit, garis sejajar dalam segitiga, dan tinggi menara masjid dari bayangannya.',
+    tp: ['Bangun datar sebangun', 'Segitiga sebangun', 'Masalah kesebangunan'],
+    soal: [
+      { tp: 0, sesudah: 5, t: 'Persegi panjang 6 × 4 sebangun dengan 9 × ...?', j: '9 × 6' },
+      { tp: 0, sesudah: 6, t: 'ABCD ∼ PQRS, AB = 4, PQ = 10, BC = 6. Panjang QR?', j: '15' },
+      { tp: 1, sesudah: 13, t: 'DE ∥ BC, AD = 2, AB = 8, BC = 12. Panjang DE?', j: '3' },
+      { tp: 1, sesudah: 14, t: 'DE ∥ BC, AD = 3, DB = 6, DE = 4. Panjang BC?', j: '12' },
+      { tp: 2, sesudah: 22, t: 'Tongkat 1 m berbayangan 1,5 m. Bayangan menara 30 m. Tinggi menara?', j: '20 m' },
+      { tp: 2, sesudah: 23, t: 'ΔPAB ∼ ΔDCB, AB = 18 m, CB = 6 m, CD = 9 m. Lebar sungai AP?', j: '27 m' }
+    ]
   }
 ];
