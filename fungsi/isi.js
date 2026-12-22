@@ -197,7 +197,7 @@ const SLIDES = [
 
   { tipe: 'langkah', id: 'contoh4', waktu: 8, n: 'Nirokke', p: 4, label: 'Contoh', judul: 'Dari tarif ke rumus fungsi',
     soal: 'Tarif ojek ke terminal: <b>Rp5.000</b> sekali naik, ditambah <b>Rp2.000</b> tiap kilometer. Tentukan rumus fungsinya, lalu tarif untuk 8 km.',
-    langkah: [['Hitung beberapa jarak', '1 km: Rp7.000. 2 km: Rp9.000. 3 km: Rp11.000.'], ['Cari polanya', 'Setiap tambah 1 km, tarif naik Rp2.000. Rp5.000 selalu ada.'], ['Tulis rumusnya', 'f(x) = 2.000x + 5.000, dengan x jarak dalam kilometer.'], ['Pakai rumusnya', 'f(8) = 2.000 × 8 + 5.000 = Rp21.000.'], ['Periksa', 'f(3) = 6.000 + 5.000 = Rp11.000, sama dengan langkah pertama.']],
+    langkah: [['Hitung beberapa jarak', '1 km: Rp7.000. 2 km: Rp9.000. 3 km: Rp11.000.'], ['Cari polanya', 'Setiap tambah 1 km, tarif naik Rp2.000. Rp5.000 selalu ada.'], ['Tulis rumusnya', 'f(x) = 2.000x + 5.000, dengan x jarak dalam kilometer.'], ['Pakai rumusnya', runtut('f(8) = 2.000 × 8 + 5.000 = 16.000 + 5.000 = 21.000') + '<br>Tarifnya Rp21.000.'], ['Periksa', runtut('f(3) = 2.000 × 3 + 5.000 = 6.000 + 5.000 = 11.000') + '<br>Sama dengan langkah pertama.']],
     gambar: k => `<div style="display:grid;gap:.8em;align-content:center;height:100%;text-align:center">${tabelF([1, 2, 3, 8], ['7.000', '9.000', '11.000', '21.000'], k >= 4 ? 4 : k >= 1 ? 3 : 0)}<p style="font:800 1.7em/1.3 var(--fd);color:var(--acc);min-height:1.3em">${k >= 2 ? '+2.000 setiap 1 km' : ''}</p><p class="formula" style="min-height:1.4em">${k >= 3 ? 'f(x) = 2.000x + 5.000' : ''}</p></div>`,
     catatan: 'Tarif hanya ilustrasi; buku siswa memakai tarif taksi (halaman 175). Minta murid menghitung 1 km dan 2 km sendiri sebelum langkah 1 dibuka.' },
 
@@ -208,7 +208,7 @@ const SLIDES = [
     catatan: 'Murid menulis dulu di buku, baru baris dibuka. Tahap 2 sama dengan langkah "Rumus dari tabel" di slide Konsep.' },
 
   { tipe: 'penentu', id: 'penentu4', waktu: 5, n: 'Nirokke', p: 4, label: 'Penentu', judul: 'Rumus dan nilainya', tp: ['TP3'], ulang: 'mesin',
-    soal: [{ id: 'P-07', tp: 'TP3', soal: 'f(x) = 3x − 2. Nilai f(4) adalah …', kunci: 0, alasan: 'f(4) = 3 × 4 − 2 = 12 − 2 = 10.',
+    soal: [{ id: 'P-07', tp: 'TP3', soal: 'f(x) = 3x − 2. Nilai f(4) adalah …', kunci: 0, alasan: runtut('f(4) = 3 × 4 − 2 = 12 − 2 = 10'),
              opsi: [{ t: '10' }, { t: '14', s: 'Tanda − dibaca +.' }, { t: '6', s: 'Dihitung 3 × (4 − 2). Kalikan dulu, baru kurangi.' }, { t: '32', s: '3x dibaca 34. Artinya 3 kali x.' }] },
            { id: 'P-08', tp: 'TP3', soal: 'Tabel: x = 1, 2, 3, 4 dan f(x) = 4, 7, 10, 13. Rumus fungsinya adalah …', kunci: 0, alasan: 'Naik 3 setiap x naik 1, dan selalu 1 lebihnya dari 3x.',
              opsi: [{ t: 'f(x) = 3x + 1' }, { t: 'f(x) = x + 3', s: 'Hanya cocok untuk x = 1. Periksa pasangan lain.' }, { t: 'f(x) = 3x', s: 'Naiknya 3 sudah benar, tetapi masih ada tambahan 1.' }, { t: 'f(x) = 4x', s: 'Hanya cocok untuk x = 1.' }] }],

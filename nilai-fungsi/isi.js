@@ -49,29 +49,29 @@ const SLIDES = [
     catatan: 'Aturan sudah tampil sejak awal. Guru memilih x, murid menulis tebakan, lalu masukkan. Mulai dari x positif, lalu x = 0, lalu x negatif. Pancing: mengapa f(0) selalu sama dengan angka b? Tekan Aturan baru untuk aturan lain.' },
 
   { tipe: 'konsep', id: 'konsep1', waktu: 7, n: 'Niteni', p: 1, label: 'Konsep', judul: 'Apa itu nilai fungsi?',
-    tab: [{ n: 'Nilai fungsi', h: '<p class="lead"><b>f(a)</b> adalah hasil fungsi f ketika x diganti a.</p><p class="formula">f(x) = 3x + 5 &nbsp;→&nbsp; f(10) = 3 × 10 + 5 = 35</p><p>Mengganti x dengan bilangan disebut <b>substitusi</b>. x disebut variabel bebas, f(x) variabel terikat karena nilainya bergantung pada x.</p>' },
-          { n: 'Bilangan negatif', h: '<p class="lead">Tulis bilangan negatif di dalam kurung.</p><p class="formula">f(x) = 4x − 3 &nbsp;→&nbsp; f(−2) = 4(−2) − 3 = −8 − 3 = −11</p><p>Positif × negatif = negatif. Mengurangi bilangan negatif sama dengan menambah: 5 − (−3) = 8.</p>' },
+    tab: [{ n: 'Nilai fungsi', h: '<p class="lead"><b>f(a)</b> adalah hasil fungsi f ketika x diganti a.</p><p class="formula">' + runtut('f(x) = 3x + 5 | f(10) = 3 × 10 + 5 = 30 + 5 = 35') + '</p><p>Mengganti x dengan bilangan disebut <b>substitusi</b>. x disebut variabel bebas, f(x) variabel terikat karena nilainya bergantung pada x.</p>' },
+          { n: 'Bilangan negatif', h: '<p class="lead">Tulis bilangan negatif di dalam kurung.</p><p class="formula">' + runtut('f(x) = 4x − 3 | f(−2) = 4(−2) − 3 = −8 − 3 = −11') + '</p><p>Positif × negatif = negatif. Mengurangi bilangan negatif sama dengan menambah: 5 − (−3) = 8.</p>' },
           { n: 'Daerah hasil', h: '<p class="lead">Hitung nilai fungsi untuk <b>setiap</b> anggota domain. Kumpulan hasilnya adalah daerah hasil (range).</p><p>f(x) = 2x + 1 dengan domain {−1, 0, 1} → daerah hasil {−1, 1, 3}.</p>' },
-          { n: 'Mencari x', h: '<p class="lead">Bila nilai fungsinya yang diketahui, tulis persamaannya lalu selesaikan.</p><p class="formula">3x + 1 = −2 &nbsp;→&nbsp; 3x = −3 &nbsp;→&nbsp; x = −1</p><p class="soft">Caranya sama dengan materi persamaan linear satu variabel.</p>' },
+          { n: 'Mencari x', h: '<p class="lead">Bila nilai fungsinya yang diketahui, tulis persamaannya lalu selesaikan.</p><p class="formula">' + runtut('3x + 1 = −2 | 3x = −2 − 1 | 3x = −3 | x = −1') + '</p><p class="soft">Caranya sama dengan materi persamaan linear satu variabel.</p>' },
           { n: 'Salah kaprah', h: '<ul><li><b>4x untuk x = −2 ditulis 4 − 2.</b> 4x artinya 4 kali x: 4(−2) = −8.</li><li><b>f(−2) dianggap sama dengan −f(2).</b> Untuk 4x − 3: f(−2) = −11, sedangkan −f(2) = −5.</li><li><b>f(a) = b tertukar dengan f(b) = a.</b> Angka di dalam kurung adalah x.</li></ul>' }],
     catatan: 'Tab Mencari x menyiapkan Contoh 4.9 di buku siswa halaman 181.' },
 
   { tipe: 'langkah', id: 'contoh1', waktu: 8, n: 'Nirokke', p: 1, label: 'Contoh', judul: 'Menghitung daerah hasil',
     soal: 'Fungsi f : A → B dengan <b>f(x) = 4x − 3</b> dan A = {−2, −1, 0, 1, 2, 3}. Tentukan daerah hasilnya.',
-    langkah: [['Pahami tugasnya', 'Ganti x dengan setiap anggota A, satu per satu.'], ['Bilangan negatif', 'f(−2) = 4(−2) − 3 = −8 − 3 = −11. f(−1) = 4(−1) − 3 = −7.'], ['Nol dan positif', 'f(0) = −3, f(1) = 1, f(2) = 5, f(3) = 9.'], ['Daerah hasil', '{−11, −7, −3, 1, 5, 9}. Setiap kali x naik 1, f(x) naik 4.']],
+    langkah: [['Pahami tugasnya', 'Ganti x dengan setiap anggota A, satu per satu.'], ['Bilangan negatif', runtut('f(−2) = 4(−2) − 3 = −8 − 3 = −11 | f(−1) = 4(−1) − 3 = −4 − 3 = −7')], ['Nol dan positif', runtut('f(0) = −3 | f(1) = 1 | f(2) = 5 | f(3) = 9')], ['Daerah hasil', '{−11, −7, −3, 1, 5, 9}. Setiap kali x naik 1, f(x) naik 4.']],
     gambar: k => `<div style="display:grid;align-content:center;height:100%">${tabelN([-2, -1, 0, 1, 2, 3], [-11, -7, -3, 1, 5, 9], k >= 3 ? 6 : k >= 2 ? 2 : 0)}</div>`,
     catatan: 'Contoh 4.8 di buku siswa halaman 181. Sebelum langkah 3 dibuka, minta murid menghitung f(0) sampai f(3) sendiri.' },
 
   { tipe: 'lengkapi', id: 'lengkapi1', waktu: 8, n: 'Nirokke', p: 1, label: 'Lengkapi langkah', judul: 'Nilai fungsinya diketahui, x yang dicari',
-    tahap: [{ n: 'Tinggal satu', kosong: 1, soal: 'f(x) = 3x + 1 dan f(x) = −2. Tentukan nilai x.', baris: [['3x + 1 = −2', 'f(x) diganti −2'], ['3x = −2 − 1 = −3', 'kedua ruas dikurangi 1'], ['x = −1', 'kedua ruas dibagi 3'], ['cek: 3(−1) + 1 = −2', 'cocok']], tanya: 'mengapa dikurangi 1 dulu, baru dibagi 3?' },
+    tahap: [{ n: 'Tinggal satu', kosong: 1, soal: 'f(x) = 3x + 1 dan f(x) = −2. Tentukan nilai x.', baris: [['3x + 1 = −2', 'f(x) diganti −2'], ['3x = −2 − 1', 'kedua ruas dikurangi 1'], ['3x = −3', 'dihitung'], ['x = −1', 'kedua ruas dibagi 3']], tanya: 'mengapa dikurangi 1 dulu, baru dibagi 3?' },
             { n: 'Tinggal dua', kosong: 2, soal: 'f(x) = 2x − 5 dan f(a) = 7. Tentukan nilai a.', baris: [['2a − 5 = 7', 'x diganti a, f(a) diganti 7'], ['2a = 12', 'kedua ruas ditambah 5'], ['a = 6', 'kedua ruas dibagi 2'], ['cek: 2(6) − 5 = 7', 'cocok']], tanya: 'apa bedanya dengan menghitung f(7)?' },
             { n: 'Sendiri', kosong: 4, soal: 'g(x) = −4x + 3 dan g(p) = 15. Tentukan nilai p.', baris: [['−4p + 3 = 15', 'tulis persamaannya'], ['−4p = 12', 'kedua ruas dikurangi 3'], ['p = −3', 'kedua ruas dibagi −4'], ['cek: −4(−3) + 3 = 15', 'cocok']], tanya: 'mengapa hasilnya negatif?' }],
     catatan: 'Contoh 4.9 di buku siswa halaman 181. Murid menulis dulu di buku, baru baris dibuka.' },
 
   { tipe: 'penentu', id: 'penentu1', waktu: 5, n: 'Nirokke', p: 1, label: 'Penentu', judul: 'Nilai fungsi dengan bilangan negatif', tp: ['TP1'], ulang: 'mesin',
-    soal: [{ id: 'P-01', tp: 'TP1', soal: 'f(x) = 4x − 3. Nilai f(−2) adalah …', kunci: 0, alasan: 'f(−2) = 4(−2) − 3 = −8 − 3 = −11.',
+    soal: [{ id: 'P-01', tp: 'TP1', soal: 'f(x) = 4x − 3. Nilai f(−2) adalah …', kunci: 0, alasan: runtut('f(−2) = 4(−2) − 3 = −8 − 3 = −11'),
              opsi: [{ t: '−11' }, { t: '−5', s: '−8 − 3 dihitung −5. Dua bilangan negatif dijumlah: −8 − 3 = −11.' }, { t: '5', s: 'Tanda negatif pada −2 terlewat: itu f(2).' }, { t: '−20', s: 'Dikurangi dulu: 4 × (−2 − 3). Kalikan dulu, baru kurangi.' }] },
-           { id: 'P-02', tp: 'TP1', soal: 'f(x) = 3x + 1 dan f(a) = −8. Nilai a adalah …', kunci: 0, alasan: '3a + 1 = −8, jadi 3a = −9 dan a = −3.',
+           { id: 'P-02', tp: 'TP1', soal: 'f(x) = 3x + 1 dan f(a) = −8. Nilai a adalah …', kunci: 0, alasan: runtut('3a + 1 = −8 | 3a = −8 − 1 | 3a = −9 | a = −3'),
              opsi: [{ t: '−3' }, { t: '−23', s: 'Itu f(−8). Yang diketahui hasilnya, jadi a dicari dari persamaan.' }, { t: '−9', s: '3a = −9 sudah benar, tetapi belum dibagi 3.' }, { t: '3', s: 'Tanda tertukar. Periksa: 3(3) + 1 = 10, bukan −8.' }] }],
     catatan: PENENTU_CAT },
 
@@ -120,7 +120,7 @@ const SLIDES = [
   { tipe: 'penentu', id: 'penentu2', waktu: 5, n: 'Nirokke', p: 2, label: 'Penentu', judul: 'Membaca grafik', tp: ['TP2'], ulang: 'eks2',
     soal: [{ id: 'P-03', tp: 'TP2', soal: 'Fungsi f(x) = x + 1 dengan domain {0, 1, 2, 3}. Grafiknya berupa …', kunci: 0, alasan: 'Domainnya hanya empat bilangan, jadi ada empat titik yang tidak dihubungkan.',
              opsi: [{ t: 'empat titik yang tidak dihubungkan' }, { t: 'ruas garis dari (0, 1) sampai (3, 4)', s: 'Garis hanya untuk domain bilangan real. Domain ini hanya empat bilangan.' }, { t: 'garis lurus tanpa ujung', s: 'Grafik hanya sepanjang domainnya, dan domain ini hanya empat bilangan.' }, { t: 'empat titik pada sumbu x', s: 'f(x) bukan 0. Titiknya (0, 1), (1, 2), (2, 3), (3, 4).' }] },
-           { id: 'P-04', tp: 'TP2', soal: 'Titik mana yang terletak pada grafik f(x) = 2x − 3?', kunci: 0, alasan: 'f(2) = 4 − 3 = 1, jadi titik (2, 1) terletak pada grafik.',
+           { id: 'P-04', tp: 'TP2', soal: 'Titik mana yang terletak pada grafik f(x) = 2x − 3?', kunci: 0, alasan: runtut('f(2) = 2 × 2 − 3 = 4 − 3 = 1') + '<br>Jadi titik (2, 1) terletak pada grafik.',
              opsi: [{ t: '(2, 1)' }, { t: '(1, 2)', s: 'x dan y tertukar. f(2) = 1 ditulis (2, 1).' }, { t: '(0, 3)', s: 'f(0) = −3, bukan 3. Tanda b ikut terbawa.' }, { t: '(3, 9)', s: 'Dihitung 2 × 3 + 3. Rumusnya dikurangi 3: f(3) = 3.' }] }],
     catatan: PENENTU_CAT },
 
@@ -142,14 +142,14 @@ const SLIDES = [
 
   { tipe: 'konsep', id: 'konsep3', waktu: 7, n: 'Niteni', p: 3, label: 'Konsep', judul: 'Menentukan rumus fungsi linear',
     tab: [{ n: 'Dua nilai cukup', h: '<p class="lead">Fungsi linear f(x) = ax + b punya dua bilangan yang belum diketahui: a dan b. Karena itu cukup dua nilai fungsi untuk menemukannya.</p>' },
-          { n: 'Cara selisih', h: '<p class="formula">a = selisih f(x) : selisih x</p><p>Lalu cari b dari salah satu nilai: b = f(p) − a × p.</p><p>Contoh: f(1) = 3 dan f(3) = 7. a = (7 − 3) : (3 − 1) = 2, b = 3 − 2 × 1 = 1. Jadi f(x) = 2x + 1.</p>' },
+          { n: 'Cara selisih', h: '<p class="formula">a = selisih f(x) : selisih x</p><p>Lalu cari b dari salah satu nilai: b = f(p) − a × p.</p><p>Contoh: f(1) = 3 dan f(3) = 7.</p><p class="formula">' + runtut('a = (7 − 3) : (3 − 1) = 4 : 2 = 2 | b = 3 − 2 × 1 = 3 − 2 = 1') + '</p><p>Jadi f(x) = 2x + 1.</p>' },
           { n: 'Cara buku', h: '<p>Tulis dua persamaan, lalu kurangkan supaya b hilang:</p><p class="formula">−a + b = −4<br>2a + b = 5</p><p>Dikurangkan: −3a = −9, jadi a = 3. Substitusi ke 2a + b = 5: b = −1.</p><p class="soft">Contoh 4.10 di buku siswa halaman 182.</p>' },
           { n: 'Salah kaprah', h: '<ul><li><b>Selisih f(x) tidak dibagi.</b> Naik 6 dalam 2 langkah berarti a = 3, bukan 6.</li><li><b>Urutan pengurangan berbeda.</b> Bila f(x) dikurangi dari kanan ke kiri, x juga.</li><li><b>Tidak dicek.</b> Masukkan kedua nilai ke rumus yang ditemukan.</li></ul>' }],
     catatan: 'Cara selisih lebih cepat dipahami; cara buku (eliminasi) dipakai lagi di materi sistem persamaan. Murid boleh memilih salah satu.' },
 
   { tipe: 'langkah', id: 'contoh3', waktu: 8, n: 'Nirokke', p: 3, label: 'Contoh', judul: 'Rumus dari dua nilai fungsi',
     soal: 'Fungsi linear f bernilai <b>−4</b> ketika x = −1 dan bernilai <b>5</b> ketika x = 2. Tentukan rumusnya.',
-    langkah: [['Selisih x', '2 − (−1) = 3'], ['Selisih f(x)', '5 − (−4) = 9'], ['Nilai a', 'a = 9 : 3 = 3. Setiap x naik 1, f(x) naik 3.'], ['Nilai b', 'f(2) = 3 × 2 + b = 5, jadi b = 5 − 6 = −1.'], ['Rumus dan cek', 'f(x) = 3x − 1. Cek: f(−1) = −3 − 1 = −4.']],
+    langkah: [['Selisih x', '2 − (−1) = 3'], ['Selisih f(x)', '5 − (−4) = 9'], ['Nilai a', runtut('a = 9 : 3 = 3') + '<br>Setiap x naik 1, f(x) naik 3.'], ['Nilai b', runtut('3 × 2 + b = 5 | 6 + b = 5 | b = 5 − 6 = −1')], ['Rumus dan cek', 'f(x) = 3x − 1. Cek:<br>' + runtut('f(−1) = 3(−1) − 1 = −3 − 1 = −4')]],
     gambar: k => gambarBidang([-3, 4, -6, 8], { titik: [[-1, -4, '(−1, −4)'], [2, 5, '(2, 5)']], garis: k >= 4 ? [3, -1, -5 / 3, 3] : null }),
     catatan: 'Contoh 4.10 di buku siswa halaman 182, dikerjakan dengan cara selisih. Tunjukkan cara buku lewat tab Cara buku bila ada murid yang bertanya.' },
 
@@ -160,9 +160,9 @@ const SLIDES = [
     catatan: 'Tahap 1 adalah Soal Latihan 4.3 nomor 9 di buku siswa halaman 189. Jawaban pertanyaannya: V(15) = 5 + 6 × 15 = 95 liter. Tarif ojek hanya ilustrasi.' },
 
   { tipe: 'penentu', id: 'penentu3', waktu: 5, n: 'Nirokke', p: 3, label: 'Penentu', judul: 'Menemukan a dan b', tp: ['TP3'], ulang: 'eks3',
-    soal: [{ id: 'P-05', tp: 'TP3', soal: 'Fungsi linear f dengan f(1) = 5 dan f(3) = 11. Nilai a adalah …', kunci: 0, alasan: 'a = (11 − 5) : (3 − 1) = 6 : 2 = 3.',
+    soal: [{ id: 'P-05', tp: 'TP3', soal: 'Fungsi linear f dengan f(1) = 5 dan f(3) = 11. Nilai a adalah …', kunci: 0, alasan: runtut('a = (11 − 5) : (3 − 1) = 6 : 2 = 3'),
              opsi: [{ t: '3' }, { t: '6', s: 'Selisih f(x) belum dibagi selisih x.' }, { t: '2', s: 'Dibagi 3, bukan selisih x yaitu 3 − 1 = 2.' }, { t: '4', s: 'Kedua nilai dijumlah lalu dibagi 4. Yang dipakai selisihnya.' }] },
-           { id: 'P-06', tp: 'TP3', soal: 'f(x) = 3x + b dan f(1) = 5. Nilai b adalah …', kunci: 0, alasan: '3 × 1 + b = 5, jadi b = 2.',
+           { id: 'P-06', tp: 'TP3', soal: 'f(x) = 3x + b dan f(1) = 5. Nilai b adalah …', kunci: 0, alasan: runtut('3 × 1 + b = 5 | 3 + b = 5 | b = 5 − 3 = 2'),
              opsi: [{ t: '2' }, { t: '8', s: '3 ditambahkan pada 5. Seharusnya 5 − 3.' }, { t: '5', s: 'f(1) belum tentu sama dengan b. b adalah f(0).' }, { t: '−2', s: 'Tanda tertukar. Periksa: 3 − 2 = 1, bukan 5.' }] }],
     catatan: PENENTU_CAT },
 
@@ -208,12 +208,12 @@ const BANK = [
   { id: 'L2-G2', tag: 'nilai', level: 2, tp: 'TP1', kognitif: 'C3', tipe: 'gen', indikator: 'Menentukan anggota terkecil daerah hasil', gen() { const a = P([-3, -2, 2, 3]), b = nz(-6, 6), p = -R(1, 3), D = [p, p + 1, p + 2, p + 3], r = D.map(x => a * x + b), j = Math.min(...r);
     return { soal: `f(x) = ${rm(a, b)} dengan domain {${D.map(tanda).join(', ')}}. Anggota <b>terkecil</b> daerah hasil f adalah …`, jawab: j, satuan: '', label: 'anggota terkecil', salah: [[Math.max(...r), 'Itu anggota terbesar.'], [a * p + b === j ? a * (p + 3) + b + 1 : a * p + b, 'Belum tentu dari anggota domain terkecil. Hitung semuanya.']], petunjuk: ['Hitung f(x) untuk keempat anggota domain.', a < 0 ? 'Koefisien x negatif: x terbesar menghasilkan nilai terkecil.' : 'Koefisien x positif: x terkecil menghasilkan nilai terkecil.'], langkah: [...D.map((x, i) => `f(${tanda(x)}) = ${tanda(r[i])}`), `Terkecil: ${tanda(j)}`] }; } },
   { id: 'L3-G1', tag: 'nilai', level: 3, tp: 'TP1', kognitif: 'C4', tipe: 'gen', indikator: 'Menentukan koefisien lalu nilai fungsi', gen() { const a = nz(-5, 5), b = R(4, 9), k = R(2, 3), v = a * k + b, m = R(4, 6), j = a * m + b;
-    return { soal: `h(x) = ax + ${b} dan h(${k}) = ${tanda(v)}. Nilai h(${m}) adalah …`, jawab: j, satuan: '', label: `h(${m})`, salah: [[a, 'Itu nilai a. Masih harus menghitung h(' + m + ').'], [v + (m - k), 'Polanya bukan bertambah 1. Cari a dulu.'], [a * m - b, `Tambahan ${b} ikut menjadi pengurangan.`]], petunjuk: [`Tulis ${k}a + ${b} = ${tanda(v)}, lalu cari a.`, `Setelah a ketemu, hitung h(${m}) = ${m}a + ${b}.`], langkah: [`${k}a + ${b} = ${tanda(v)}, jadi ${k}a = ${tanda(v - b)} dan a = ${tanda(a)}`, `h(${m}) = ${tanda(a)} × ${m} + ${b} = ${tanda(j)}`] }; } },
+    return { soal: `h(x) = ax + ${b} dan h(${k}) = ${tanda(v)}. Nilai h(${m}) adalah …`, jawab: j, satuan: '', label: `h(${m})`, salah: [[a, 'Itu nilai a. Masih harus menghitung h(' + m + ').'], [v + (m - k), 'Polanya bukan bertambah 1. Cari a dulu.'], [a * m - b, `Tambahan ${b} ikut menjadi pengurangan.`]], petunjuk: [`Tulis ${k}a + ${b} = ${tanda(v)}, lalu cari a.`, `Setelah a ketemu, hitung h(${m}) = ${m}a + ${b}.`], langkah: [`${k}a + ${b} = ${tanda(v)}`, `${k}a = ${tanda(v - b)}`, `a = ${tanda(a)}`, `h(${m}) = ${tanda(a)} × ${m} + ${b} = ${tanda(a * m)} + ${b} = ${tanda(j)}`] }; } },
 
   { id: 'L1-G3', tag: 'grafik', level: 1, tp: 'TP2', kognitif: 'C2', tipe: 'gen', indikator: 'Menentukan titik potong grafik dengan sumbu y', gen() { const a = nz(-4, 5), b = nz(-9, 9);
     return { soal: `Grafik f(x) = ${rm(a, b)} memotong sumbu y di titik (0, n). Nilai n adalah …`, jawab: b, satuan: '', label: 'n', salah: [[a, 'Itu koefisien x. Sumbu y dipotong saat x = 0.'], [-b, 'Tandanya tertukar.'], [a + b, 'Itu f(1). Sumbu y dipotong saat x = 0.']], petunjuk: ['Titik pada sumbu y selalu punya x = 0.', `Hitung f(0) = ${a} × 0 ${b > 0 ? '+ ' + b : '− ' + -b}.`], langkah: [`f(0) = ${tanda(b)}`, `Titiknya (0, ${tanda(b)})`] }; } },
   { id: 'L1-G4', tag: 'grafik', level: 1, tp: 'TP2', kognitif: 'C3', tipe: 'gen', indikator: 'Menentukan koordinat y titik pada grafik', gen() { const a = nz(-3, 4), b = nz(-6, 6), k = nz(-3, 4), j = a * k + b;
-    return { soal: `Titik (${tanda(k)}, n) terletak pada grafik f(x) = ${rm(a, b)}. Nilai n adalah …`, jawab: j, satuan: '', label: 'n', salah: [[k, 'Itu koordinat x.'], [a * k - b, 'Tanda b berubah.'], [a + k + b, `${a}x artinya ${a} kali x, bukan ditambah.`]], petunjuk: ['Titik (x, y) pada grafik berarti y = f(x).', `Hitung f(${tanda(k)}).`], langkah: [`n = f(${tanda(k)}) = ${tanda(a)} × ${kr(k)} ${b > 0 ? '+ ' + b : '− ' + -b} = ${tanda(j)}`] }; } },
+    return { soal: `Titik (${tanda(k)}, n) terletak pada grafik f(x) = ${rm(a, b)}. Nilai n adalah …`, jawab: j, satuan: '', label: 'n', salah: [[k, 'Itu koordinat x.'], [a * k - b, 'Tanda b berubah.'], [a + k + b, `${a}x artinya ${a} kali x, bukan ditambah.`]], petunjuk: ['Titik (x, y) pada grafik berarti y = f(x).', `Hitung f(${tanda(k)}).`], langkah: [`n = f(${tanda(k)}) = ${tanda(a)} × ${kr(k)} ${b > 0 ? '+ ' + b : '− ' + -b} = ${tanda(a * k)} ${b > 0 ? '+ ' + b : '− ' + -b} = ${tanda(j)}`] }; } },
   { id: 'L2-G3', tag: 'grafik', level: 2, tp: 'TP2', kognitif: 'C3', tipe: 'gen', indikator: 'Menentukan titik potong grafik dengan sumbu x', gen() { const r = nz(-4, 5), a = P([1, 2, 3, -1, -2]), b = -a * r;
     return { soal: `Grafik f(x) = ${rm(a, b)} memotong sumbu x di titik (m, 0). Nilai m adalah …`, jawab: r, satuan: '', label: 'm', salah: [[-r, 'Tandanya tertukar. Periksa dengan menghitung f(m).'], [b, 'Itu titik potong dengan sumbu y.']], petunjuk: ['Titik pada sumbu x punya y = 0, jadi f(m) = 0.', `Selesaikan ${rm(a, b).replace('x', 'm')} = 0.`], langkah: [`${rm(a, b).replace('x', 'm')} = 0`, ...(a === 1 ? [] : [`${cf(a)}m = ${tanda(-b)}`]), `m = ${tanda(r)}`] }; } },
   { id: 'L2-G4', tag: 'grafik', level: 2, tp: 'TP2', kognitif: 'C3', tipe: 'gen', indikator: 'Menentukan konstanta dari titik pada grafik', gen() { const a = nz(-4, 4), c = nz(-8, 8), k = nz(-3, 4), m = a * k + c;

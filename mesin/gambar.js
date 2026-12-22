@@ -4,6 +4,20 @@
 "use strict";
 /* ---- Alat gambar dan format (dipakai slide dan bank soal) ---- */
 const tanda = n => String(n).replace('-', '−');
+/* Penyelesaian runtut ke bawah dengan tanda = sejajar.
+   langkahHTML(['f(−2) = 4(−2) − 3 = −8 − 3 = −11', 'Jadi ...']) atau runtut('A = B = C | D = E').
+   Baris berupa kalimat (ada koma, "jadi", atau kata panjang) ditulis utuh satu baris. */
+const kalimat = s => /,|\bjadi\b|\bdan\b|[A-Za-z]{5,}/.test(s.replace(/<[^>]+>/g, ''));
+function langkahHTML(L) {
+  const r = [];
+  L.forEach(s => { s = String(s).trim(); const lanjut = s.startsWith('= ');
+    if (!lanjut && (!s.includes(' = ') || kalimat(s))) { r.push(`<span class="rt-p">${s}</span>`); return; }
+    const p = (lanjut ? s.slice(2) : s).split(' = '), kiri = lanjut ? '' : p.shift();
+    if (kalimat(p.join(' '))) { r.push(`<span class="rt-p">${s}</span>`); return; }
+    p.forEach((x, i) => r.push(`<span class="rt-k">${i ? '' : kiri}</span><span class="rt-s">=</span><span>${x}</span>`)); });
+  return `<span class="rt-f">${r.join('')}</span>`;
+}
+const runtut = teks => langkahHTML(teks.split(' | '));
 const koord = (x, y) => `(${tanda(x)}, ${tanda(y)})`;
 const arah = (a, b) => {                  // 3, -2 -> "3 satuan ke kanan dan 2 satuan ke bawah"
   const t = [];

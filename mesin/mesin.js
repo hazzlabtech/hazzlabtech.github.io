@@ -83,7 +83,7 @@ function buatSoal(it) {
     g.salah.forEach(([n]) => { if (sah(n) && sl.length < 3) { pakai.add(n); sl.push(n); } });
     for (let k = 1; sl.length < 3 && k < 60; k++) [g.jawab + k, g.jawab - k].forEach(n => { if (sl.length < 3 && sah(n)) { pakai.add(n); sl.push(n); } });
     const o = acak([g.jawab, ...sl]);
-    return { ...m, tipe: 'pg', soal: g.soal, opsi: o.map(n => `${tanda(n)} ${g.satuan || ''}`.trim()), kunci: o.indexOf(g.jawab), pembahasan: g.langkah.join('<br>'), gambar: g.gambar, mentah: g };
+    return { ...m, tipe: 'pg', soal: g.soal, opsi: o.map(n => `${tanda(n)} ${g.satuan || ''}`.trim()), kunci: o.indexOf(g.jawab), pembahasan: langkahHTML(g.langkah), gambar: g.gambar, mentah: g };
   }
   if (it.tipe === 'bs') return { ...m, tipe: 'bs', soal: it.soal, opsi: ['Benar', 'Salah'], kunci: it.kunci ? 0 : 1, pembahasan: it.pembahasan || '' };
   const u = acak(it.opsi.map((_, i) => i));
@@ -378,7 +378,7 @@ const RENDER = {
     const kunci = () => { selesai = true; inp.disabled = true; $('form button', el).disabled = true; bp.disabled = true; };
     const baru = () => { const pool = BANK.filter(b => b.level === lv && b.tipe === 'gen'); q = buatSoal(P(pool)).mentah; hint = 0; coba = 0; selesai = false; dicatat = false;
       sq.innerHTML = q.soal + (q.gambar ? `<div class="gbr">${q.gambar}</div>` : ''); $('.sat', el).textContent = (q.label || q.satuan) ? '(' + (q.label || q.satuan) + ')' : ''; inp.value = ''; inp.disabled = false; $('form button', el).disabled = false; bp.disabled = false; bp.textContent = 'Butuh petunjuk?'; U.hidden = true; bh.hidden = true; bh.innerHTML = ''; };
-    const bahas = () => { bh.innerHTML = q.langkah.map(l => `<li>${l}</li>`).join(''); bh.hidden = false; };
+    const bahas = () => { bh.innerHTML = `<li class="rt-li">${langkahHTML(q.langkah)}</li>`; bh.hidden = false; };
     $('form', el).onsubmit = e => { e.preventDefault(); if (selesai) return; const x = bacaAngka(inp.value);
       if (x === null || CONFIG.positif && x < 0) { umpan(U, 'info', 'Jawaban belum terbaca.', CONFIG.positif ? 'Tulis angka saja, misalnya 13.' : 'Tulis bilangan saja, misalnya 4 atau -3.'); return; } coba++;
       if (Math.abs(x - q.jawab) < 1e-9) { catat(coba === 1 && hint === 0); kunci(); bahas(); umpan(U, true, coba === 1 ? 'Benar.' : 'Benar, kamu berhasil memperbaikinya.', 'Cocokkan langkahmu dengan pembahasan di bawah.'); return; }
@@ -491,7 +491,7 @@ const RENDER = {
     el.innerHTML = kpl(s) + `<div class="aksi"><p class="lead" style="flex:1 1 20em">${s.soal}</p>${TIMER_HTML}<button class="btn o" data-b>Soal baru</button></div><div class="kol3">${JALUR.map((j, i) => `<section class="kartu jk"><header><div class="gl">${gelas(j.isi)}</div><div><b>${j.n}</b><br><span class="soft jm"></span></div><div class="aksi"><button class="btn o s" data-p="${i}">Petunjuk</button><button class="btn o s" data-k="${i}">Jawaban</button></div></header><p class="soft">${s.tugas[i]}</p><ol></ol></section>`).join('')}</div>`;
     const kl = $$('.jk', el); timer(el, s.durasi);
     const isi = () => kl.forEach((x, i) => { const pool = acak(BANK.filter(b => b.level === i + 1 && b.tipe === 'gen' && !b.gambarPerlu && (!s.tag || b.tag === s.tag))), q = []; for (let n = 0; n < s.banyak[i]; n++) { let c, aman = 0; do { c = buatSoal(pool[n % pool.length]).mentah; } while (q.some(z => z.soal === c.soal) && ++aman < 20); q.push(c); }
-      $('ol', x).innerHTML = q.map(z => `<li>${z.soal.replace(/ Nilai x adalah …$/, '')}<small class="pt" hidden>${z.petunjuk[0]}</small><small class="kj" hidden>${z.langkah.join('<br>')}</small></li>`).join(''); });
+      $('ol', x).innerHTML = q.map(z => `<li>${z.soal.replace(/ Nilai x adalah …$/, '')}<small class="pt" hidden>${z.petunjuk[0]}</small><small class="kj" hidden>${langkahHTML(z.langkah)}</small></li>`).join(''); });
     $$('[data-p],[data-k]', el).forEach(b => b.onclick = () => { const t = $$(b.dataset.p ? '.pt' : '.kj', b.closest('.jk')), buka = t[0].hidden; t.forEach(x => x.hidden = !buka); });
     $('[data-b]', el).onclick = isi; isi();
     const g = () => kl.forEach((x, i) => { $('.jm', x).textContent = S.jalur[i] ? S.jalur[i] + ' siswa' : JALUR[i].b; }); g(); return { onShow: g };
