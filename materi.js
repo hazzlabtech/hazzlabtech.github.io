@@ -247,5 +247,18 @@ const MATERI = [
       { tp: 2, sesudah: 36, t: 'Luas permukaan bola r = 5 cm, dalam π?', j: '100π cm²' },
       { tp: 2, sesudah: 37, t: 'Volume bola r = 3 cm, dalam π?', j: '36π cm³' }
     ]
+  },
+  {
+    id: 'spldv', mapel: 'Matematika', tingkat: 'IX', judul: 'Sistem Persamaan Linear Dua Variabel', url: 'spldv/index.html',
+    ringkas: 'Belanja pas di koperasi santri, nota tanpa label harga, titik potong dua garis, eliminasi dengan menjumlah dan mengurangkan persamaan, dan kandang berisi ayam dan kambing.',
+    tp: ['PLDV dan grafiknya', 'Metode grafik, substitusi, eliminasi', 'Soal cerita SPLDV'],
+    soal: [
+      { tp: 0, sesudah: 5, t: 'Apakah (4, 1) penyelesaian 2x + 3y = 11?', j: 'Ya, 8 + 3 = 11' },
+      { tp: 0, sesudah: 6, t: 'Titik potong 5x + 2y = 10 dengan sumbu x dan sumbu y?', j: '(2, 0) dan (0, 5)' },
+      { tp: 1, sesudah: 15, t: 'Penyelesaian x + y = 6 dan 2x + y = 10?', j: '(4, 2)' },
+      { tp: 1, sesudah: 25, t: 'Selesaikan 3x + 2y = 12 dan x + 2y = 8.', j: '(2, 3)' },
+      { tp: 2, sesudah: 35, t: 'Harga 3 buku dan 2 pulpen Rp17.000; 1 buku dan 2 pulpen Rp11.000. Harga 1 buku?', j: 'Rp3.000' },
+      { tp: 2, sesudah: 36, t: 'Kandang ayam dan kambing: 30 kepala, 80 kaki. Banyak kambing?', j: '10 ekor' }
+    ]
   }
 ];
