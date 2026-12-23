@@ -234,5 +234,18 @@ const MATERI = [
       { tp: 2, sesudah: 22, t: 'Tongkat 1 m berbayangan 1,5 m. Bayangan menara 30 m. Tinggi menara?', j: '20 m' },
       { tp: 2, sesudah: 23, t: 'ΔPAB ∼ ΔDCB, AB = 18 m, CB = 6 m, CD = 9 m. Lebar sungai AP?', j: '27 m' }
     ]
+  },
+  {
+    id: 'ruang-lengkung', mapel: 'Matematika', tingkat: 'IX', judul: 'Bangun Ruang Sisi Lengkung', url: 'ruang-lengkung/index.html',
+    ringkas: 'Mengecat beduk, membuka kaleng menjadi jaring-jaring, menuang air dari kerucut ke tabung, tumpeng syukuran, tandon asrama, dan kubah masjid.',
+    tp: ['Tabung', 'Kerucut', 'Bola dan bangun gabungan'],
+    soal: [
+      { tp: 0, sesudah: 6, t: 'Luas permukaan tabung r = 7 cm, t = 10 cm (π = 22/7)?', j: '748 cm²' },
+      { tp: 0, sesudah: 14, t: 'Volume tabung r = 7 cm, t = 20 cm (π = 22/7)?', j: '3.080 cm³' },
+      { tp: 1, sesudah: 25, t: 'Garis pelukis kerucut r = 9 cm, t = 12 cm?', j: '15 cm' },
+      { tp: 1, sesudah: 26, t: 'Volume kerucut r = 6 cm, t = 5 cm, dalam π?', j: '60π cm³' },
+      { tp: 2, sesudah: 36, t: 'Luas permukaan bola r = 5 cm, dalam π?', j: '100π cm²' },
+      { tp: 2, sesudah: 37, t: 'Volume bola r = 3 cm, dalam π?', j: '36π cm³' }
+    ]
   }
 ];
