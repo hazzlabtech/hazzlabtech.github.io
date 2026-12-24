@@ -180,6 +180,19 @@ const MATERI = [
     ]
   },
   {
+    id: 'lingkaran', mapel: 'Matematika', tingkat: 'IX', judul: 'Lingkaran', url: 'lingkaran/index.html',
+    ringkas: 'Roda gerobak piket, menggelindingkan benda untuk menemukan π, taman bundar masjid, juring yang disusun menjadi jajar genjang, dan kue bolu maulid yang dibagi adil.',
+    tp: ['Unsur dan keliling', 'Luas lingkaran', 'Panjang busur dan luas juring'],
+    soal: [
+      { tp: 0, sesudah: 6, t: 'Keliling lingkaran berjari-jari 35 cm (π = 22/7)?', j: '220 cm' },
+      { tp: 0, sesudah: 7, t: 'Roda berdiameter 14 cm berputar 25 kali. Berapa cm jaraknya?', j: '1.100 cm' },
+      { tp: 1, sesudah: 15, t: 'Luas lingkaran berdiameter 42 cm (π = 22/7)?', j: '1.386 cm²' },
+      { tp: 1, sesudah: 16, t: 'Luas lingkaran berjari-jari 20 cm (π = 3,14)?', j: '1.256 cm²' },
+      { tp: 2, sesudah: 25, t: 'Panjang busur 120° pada lingkaran berjari-jari 21 cm?', j: '44 cm' },
+      { tp: 2, sesudah: 26, t: 'Luas juring 72° pada lingkaran berjari-jari 10 cm (π = 3,14)?', j: '62,8 cm²' }
+    ]
+  },
+  {
     id: 'ruang-lengkung', mapel: 'Matematika', tingkat: 'IX', judul: 'Bangun Ruang Sisi Lengkung', url: 'ruang-lengkung/index.html',
     ringkas: 'Mengecat beduk, membuka kaleng menjadi jaring-jaring, menuang air dari kerucut ke tabung, tumpeng syukuran, tandon asrama, dan kubah masjid.',
     tp: ['Tabung', 'Kerucut', 'Bola dan bangun gabungan'],
