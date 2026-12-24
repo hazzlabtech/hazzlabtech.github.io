@@ -167,6 +167,19 @@ const MATERI = [
     ]
   },
   {
+    id: 'ruang-datar', mapel: 'Matematika', tingkat: 'IX', judul: 'Bangun Ruang Sisi Datar', url: 'ruang-datar/index.html',
+    ringkas: 'Kemasan di koperasi, pola yang bisa dilipat menjadi kubus, kertas sampul kotak amal masjid, kubus satuan, kolam ikan pondok, dan kotak kurma berbentuk limas.',
+    tp: ['Jenis, unsur, dan jaring-jaring', 'Luas permukaan', 'Volume dan perubahan skala'],
+    soal: [
+      { tp: 0, sesudah: 5, t: 'Banyak sisi, rusuk, dan titik sudut limas segi enam?', j: '7 sisi, 12 rusuk, 7 titik sudut' },
+      { tp: 0, sesudah: 6, t: 'Apakah 6 persegi yang tersusun 2 × 3 bisa dilipat menjadi kubus?', j: 'Tidak, ada blok 2 × 2' },
+      { tp: 1, sesudah: 14, t: 'Luas permukaan balok 8 × 3 × 2 cm?', j: '92 cm²' },
+      { tp: 1, sesudah: 23, t: 'Luas permukaan limas persegi dengan sisi 4 cm dan tinggi sisi tegak 6 cm?', j: '64 cm²' },
+      { tp: 2, sesudah: 26, t: 'Volume prisma dengan luas alas 15 cm² dan tinggi 8 cm?', j: '120 cm³' },
+      { tp: 2, sesudah: 35, t: 'Volume limas persegi dengan sisi 6 cm dan tinggi 10 cm?', j: '120 cm³' }
+    ]
+  },
+  {
     id: 'ruang-lengkung', mapel: 'Matematika', tingkat: 'IX', judul: 'Bangun Ruang Sisi Lengkung', url: 'ruang-lengkung/index.html',
     ringkas: 'Mengecat beduk, membuka kaleng menjadi jaring-jaring, menuang air dari kerucut ke tabung, tumpeng syukuran, tandon asrama, dan kubah masjid.',
     tp: ['Tabung', 'Kerucut', 'Bola dan bangun gabungan'],
