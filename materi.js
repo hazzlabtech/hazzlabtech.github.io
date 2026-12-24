@@ -286,5 +286,18 @@ const MATERI = [
       { tp: 2, sesudah: 22, t: 'Tongkat 1 m berbayangan 1,5 m. Bayangan menara 30 m. Tinggi menara?', j: '20 m' },
       { tp: 2, sesudah: 23, t: 'ΔPAB ∼ ΔDCB, AB = 18 m, CB = 6 m, CD = 9 m. Lebar sungai AP?', j: '27 m' }
     ]
+  },
+  {
+    id: 'peluang', mapel: 'Matematika', tingkat: 'IX', judul: 'Peluang dan Pemilihan Sampel', url: 'peluang/index.html',
+    ringkas: 'Aturan lomba dadu di asrama, kelereng rahasia, percobaan koin ratusan kali, roda kuis koperasi, dan survei 600 santri yang jujur.',
+    tp: ['Peluang teoretis', 'Peluang empiris', 'Frekuensi harapan', 'Pemilihan sampel'],
+    soal: [
+      { tp: 0, sesudah: 6, t: 'Peluang muncul mata dadu lebih dari 4?', j: '2/6 = 1/3' },
+      { tp: 0, sesudah: 7, t: 'Peluang dua gambar pada pelemparan dua koin?', j: '1/4' },
+      { tp: 1, sesudah: 15, t: 'Paku payung dilempar 40 kali, terlentang 26 kali. Frekuensi relatif terlentang?', j: '0,65' },
+      { tp: 2, sesudah: 25, t: 'Frekuensi harapan mata dadu 2 pada 300 lemparan?', j: '50' },
+      { tp: 2, sesudah: 26, t: 'Roda 5 juring, 1 juring hadiah, diputar 150 kali. Frekuensi harapan hadiah?', j: '30' },
+      { tp: 3, sesudah: 34, t: 'Sebutkan satu cara memilih sampel acak 20 santri dari 400 santri.', j: 'Undian nomor induk dari kotak yang dikocok' }
+    ]
   }
 ];
