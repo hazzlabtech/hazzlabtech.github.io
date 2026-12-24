@@ -176,7 +176,7 @@ svg.bk text{font-size:14px}svg.bk .nm{font-size:17px}
 .slide[data-tipe=jalur] .kol3{flex:1 1 0;min-height:0}.jk{display:flex;flex-direction:column;gap:.5em;min-height:0;overflow-y:auto;scrollbar-width:thin}.jk>*{flex:none}
 .jk header{display:grid;grid-template-columns:2.6em minmax(0,1fr);gap:.7em;align-items:center}.jk header .gl{height:3.4em}.jk header b{font:800 1.35em/1.1 var(--fd)}
 .jk ol{margin:0;padding-left:1.3em;display:grid;gap:.55em}.jk li::marker{font-weight:800;color:var(--acc)}.jk small{display:block;font-size:.88em;border-left:3px solid var(--ok);background:var(--okw);padding:.25em .6em;border-radius:5px;margin-top:.25em}.jk small.pt{border-color:var(--acc);background:var(--accw)}
-.jl .soft{min-height:2.9em}.rb .chip{padding:.35em .5em;text-align:center;min-width:0}.jk header{grid-template-columns:2.6em minmax(0,1fr) auto}.jk header .aksi{flex-direction:column;gap:.25em}.jk header .btn{width:100%}
+.jl3{flex:1 1 0;min-height:0}.jl .soft{min-height:2.9em}.rb .chip{padding:.35em .5em;text-align:center;min-width:0}.jk header{grid-template-columns:2.6em minmax(0,1fr) auto}.jk header .aksi{flex-direction:column;gap:.25em}.jk header .btn{width:100%}
 .slide[data-tipe=langkah] .lk{padding:.3em .7em;line-height:1.36}.slide[data-tipe=langkah] .sisi{gap:.45em}.slide[data-tipe=langkah] .kol{gap:.35em}.slide[data-tipe=lkpd] .gbr svg{max-height:37vh}
 /* variasi */
 .vr{display:grid;gap:.5em;margin:0;padding:0;list-style:none}.vr li{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr) minmax(0,1.15fr);gap:1em;align-items:center;background:var(--card);border:2px solid var(--line);border-radius:var(--r);padding:.5em 1em}.vr li:first-child{background:var(--accw)}.vr .q{font:800 1.4em/1.2 var(--fd)}.vr mark,.ubah{background:var(--gold);color:#1b2430;border-radius:.2em;padding:0 .15em}.vr .j{font-weight:600}
@@ -239,6 +239,7 @@ footer.nav:has(#ak-bar:not([hidden])) #cnt{margin:0 0 0 auto!important;padding-i
   .slide[data-tipe=flipcard] .grid2{grid-template-columns:1fr;grid-auto-rows:auto}
   .cara .isi>svg{flex:none;height:auto;max-height:40vh}
   .besar{flex:none!important;height:14em}
+  .jl3,.jl{flex:none;min-height:auto}.jl3{gap:1.2em}
 }
 /* ===== Grafik fungsi ===== */
 .gf .svg svg{width:100%;height:100%}.gf .ax{font:700 15px var(--f);fill:var(--soft)}.gf .ax.b{font:800 17px var(--fd);fill:var(--ink)}.gf .tk{cursor:pointer}
