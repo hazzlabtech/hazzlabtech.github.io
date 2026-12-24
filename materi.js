@@ -154,6 +154,32 @@ const MATERI = [
     ]
   },
   {
+    id: 'spldv', mapel: 'Matematika', tingkat: 'IX', judul: 'Sistem Persamaan Linear Dua Variabel', url: 'spldv/index.html',
+    ringkas: 'Belanja pas di koperasi santri, nota tanpa label harga, titik potong dua garis, eliminasi dengan menjumlah dan mengurangkan persamaan, dan kandang berisi ayam dan kambing.',
+    tp: ['PLDV dan grafiknya', 'Metode grafik, substitusi, eliminasi', 'Soal cerita SPLDV'],
+    soal: [
+      { tp: 0, sesudah: 5, t: 'Apakah (4, 1) penyelesaian 2x + 3y = 11?', j: 'Ya, 8 + 3 = 11' },
+      { tp: 0, sesudah: 6, t: 'Titik potong 5x + 2y = 10 dengan sumbu x dan sumbu y?', j: '(2, 0) dan (0, 5)' },
+      { tp: 1, sesudah: 15, t: 'Penyelesaian x + y = 6 dan 2x + y = 10?', j: '(4, 2)' },
+      { tp: 1, sesudah: 25, t: 'Selesaikan 3x + 2y = 12 dan x + 2y = 8.', j: '(2, 3)' },
+      { tp: 2, sesudah: 35, t: 'Harga 3 buku dan 2 pulpen Rp17.000; 1 buku dan 2 pulpen Rp11.000. Harga 1 buku?', j: 'Rp3.000' },
+      { tp: 2, sesudah: 36, t: 'Kandang ayam dan kambing: 30 kepala, 80 kaki. Banyak kambing?', j: '10 ekor' }
+    ]
+  },
+  {
+    id: 'ruang-lengkung', mapel: 'Matematika', tingkat: 'IX', judul: 'Bangun Ruang Sisi Lengkung', url: 'ruang-lengkung/index.html',
+    ringkas: 'Mengecat beduk, membuka kaleng menjadi jaring-jaring, menuang air dari kerucut ke tabung, tumpeng syukuran, tandon asrama, dan kubah masjid.',
+    tp: ['Tabung', 'Kerucut', 'Bola dan bangun gabungan'],
+    soal: [
+      { tp: 0, sesudah: 6, t: 'Luas permukaan tabung r = 7 cm, t = 10 cm (π = 22/7)?', j: '748 cm²' },
+      { tp: 0, sesudah: 14, t: 'Volume tabung r = 7 cm, t = 20 cm (π = 22/7)?', j: '3.080 cm³' },
+      { tp: 1, sesudah: 25, t: 'Garis pelukis kerucut r = 9 cm, t = 12 cm?', j: '15 cm' },
+      { tp: 1, sesudah: 26, t: 'Volume kerucut r = 6 cm, t = 5 cm, dalam π?', j: '60π cm³' },
+      { tp: 2, sesudah: 36, t: 'Luas permukaan bola r = 5 cm, dalam π?', j: '100π cm²' },
+      { tp: 2, sesudah: 37, t: 'Volume bola r = 3 cm, dalam π?', j: '36π cm³' }
+    ]
+  },
+  {
     id: 'translasi', mapel: 'Matematika', tingkat: 'IX', judul: 'Translasi (Pergeseran)', url: 'translasi/index.html',
     ringkas: 'Memindahkan titik, garis, dan bangun datar pada bidang Kartesius, mulai dari lemari yang digeser di lantai kelas.',
     tp: ['Bayangan titik', 'Bayangan garis dan bangun datar', 'Soal cerita'],
@@ -197,19 +223,6 @@ const MATERI = [
     ]
   },
   {
-    id: 'dilatasi', mapel: 'Matematika', tingkat: 'IX', judul: 'Dilatasi (Perkalian)', url: 'dilatasi/index.html',
-    ringkas: 'Bayangan gunungan wayang di kelir, lalu dilatasi dengan pusat O dan faktor skala positif, pecahan, dan negatif, serta perubahan panjang dan luas.',
-    tp: ['Faktor skala positif', 'Faktor skala negatif, panjang, dan luas', 'Masalah dilatasi'],
-    soal: [
-      { tp: 0, sesudah: 5, t: 'Bayangan (3, −2) oleh dilatasi pusat O, k = 2?', j: '(6, −4)' },
-      { tp: 0, sesudah: 5, t: 'Bayangan (8, 6) oleh dilatasi pusat O, k = ½?', j: '(4, 3)' },
-      { tp: 0, sesudah: 6, t: 'Dilatasi dengan k = 3 memperbesar atau memperkecil?', j: 'Memperbesar, jarak ke pusat menjadi 3 kali.' },
-      { tp: 1, sesudah: 13, t: 'Bayangan (2, −5) oleh dilatasi pusat O, k = −2?', j: '(−4, 10)' },
-      { tp: 1, sesudah: 14, t: 'Segitiga dengan luas 3 cm² didilatasi dengan k = 2. Luas bayangannya?', j: '12 cm²' },
-      { tp: 2, sesudah: 14, t: '(4, 1) menjadi (12, 3). Faktor skalanya?', j: '3' }
-    ]
-  },
-  {
     id: 'kongruen', mapel: 'Matematika', tingkat: 'IX', judul: 'Kekongruenan', url: 'kongruen/index.html',
     ringkas: 'Kaca jendela asrama yang retak, lalu bangun kongruen, sisi dan sudut bersesuaian, serta syarat dua segitiga kongruen.',
     tp: ['Bangun kongruen', 'Syarat segitiga kongruen', 'Masalah kekongruenan'],
@@ -223,6 +236,19 @@ const MATERI = [
     ]
   },
   {
+    id: 'dilatasi', mapel: 'Matematika', tingkat: 'IX', judul: 'Dilatasi (Perkalian)', url: 'dilatasi/index.html',
+    ringkas: 'Bayangan gunungan wayang di kelir, lalu dilatasi dengan pusat O dan faktor skala positif, pecahan, dan negatif, serta perubahan panjang dan luas.',
+    tp: ['Faktor skala positif', 'Faktor skala negatif, panjang, dan luas', 'Masalah dilatasi'],
+    soal: [
+      { tp: 0, sesudah: 5, t: 'Bayangan (3, −2) oleh dilatasi pusat O, k = 2?', j: '(6, −4)' },
+      { tp: 0, sesudah: 5, t: 'Bayangan (8, 6) oleh dilatasi pusat O, k = ½?', j: '(4, 3)' },
+      { tp: 0, sesudah: 6, t: 'Dilatasi dengan k = 3 memperbesar atau memperkecil?', j: 'Memperbesar, jarak ke pusat menjadi 3 kali.' },
+      { tp: 1, sesudah: 13, t: 'Bayangan (2, −5) oleh dilatasi pusat O, k = −2?', j: '(−4, 10)' },
+      { tp: 1, sesudah: 14, t: 'Segitiga dengan luas 3 cm² didilatasi dengan k = 2. Luas bayangannya?', j: '12 cm²' },
+      { tp: 2, sesudah: 14, t: '(4, 1) menjadi (12, 3). Faktor skalanya?', j: '3' }
+    ]
+  },
+  {
     id: 'sebangun', mapel: 'Matematika', tingkat: 'IX', judul: 'Kesebangunan', url: 'sebangun/index.html',
     ringkas: 'Foto mading yang tampak gepeng, persegi panjang yang diagonalnya berimpit, garis sejajar dalam segitiga, dan tinggi menara masjid dari bayangannya.',
     tp: ['Bangun datar sebangun', 'Segitiga sebangun', 'Masalah kesebangunan'],
@@ -233,32 +259,6 @@ const MATERI = [
       { tp: 1, sesudah: 14, t: 'DE ∥ BC, AD = 3, DB = 6, DE = 4. Panjang BC?', j: '12' },
       { tp: 2, sesudah: 22, t: 'Tongkat 1 m berbayangan 1,5 m. Bayangan menara 30 m. Tinggi menara?', j: '20 m' },
       { tp: 2, sesudah: 23, t: 'ΔPAB ∼ ΔDCB, AB = 18 m, CB = 6 m, CD = 9 m. Lebar sungai AP?', j: '27 m' }
-    ]
-  },
-  {
-    id: 'ruang-lengkung', mapel: 'Matematika', tingkat: 'IX', judul: 'Bangun Ruang Sisi Lengkung', url: 'ruang-lengkung/index.html',
-    ringkas: 'Mengecat beduk, membuka kaleng menjadi jaring-jaring, menuang air dari kerucut ke tabung, tumpeng syukuran, tandon asrama, dan kubah masjid.',
-    tp: ['Tabung', 'Kerucut', 'Bola dan bangun gabungan'],
-    soal: [
-      { tp: 0, sesudah: 6, t: 'Luas permukaan tabung r = 7 cm, t = 10 cm (π = 22/7)?', j: '748 cm²' },
-      { tp: 0, sesudah: 14, t: 'Volume tabung r = 7 cm, t = 20 cm (π = 22/7)?', j: '3.080 cm³' },
-      { tp: 1, sesudah: 25, t: 'Garis pelukis kerucut r = 9 cm, t = 12 cm?', j: '15 cm' },
-      { tp: 1, sesudah: 26, t: 'Volume kerucut r = 6 cm, t = 5 cm, dalam π?', j: '60π cm³' },
-      { tp: 2, sesudah: 36, t: 'Luas permukaan bola r = 5 cm, dalam π?', j: '100π cm²' },
-      { tp: 2, sesudah: 37, t: 'Volume bola r = 3 cm, dalam π?', j: '36π cm³' }
-    ]
-  },
-  {
-    id: 'spldv', mapel: 'Matematika', tingkat: 'IX', judul: 'Sistem Persamaan Linear Dua Variabel', url: 'spldv/index.html',
-    ringkas: 'Belanja pas di koperasi santri, nota tanpa label harga, titik potong dua garis, eliminasi dengan menjumlah dan mengurangkan persamaan, dan kandang berisi ayam dan kambing.',
-    tp: ['PLDV dan grafiknya', 'Metode grafik, substitusi, eliminasi', 'Soal cerita SPLDV'],
-    soal: [
-      { tp: 0, sesudah: 5, t: 'Apakah (4, 1) penyelesaian 2x + 3y = 11?', j: 'Ya, 8 + 3 = 11' },
-      { tp: 0, sesudah: 6, t: 'Titik potong 5x + 2y = 10 dengan sumbu x dan sumbu y?', j: '(2, 0) dan (0, 5)' },
-      { tp: 1, sesudah: 15, t: 'Penyelesaian x + y = 6 dan 2x + y = 10?', j: '(4, 2)' },
-      { tp: 1, sesudah: 25, t: 'Selesaikan 3x + 2y = 12 dan x + 2y = 8.', j: '(2, 3)' },
-      { tp: 2, sesudah: 35, t: 'Harga 3 buku dan 2 pulpen Rp17.000; 1 buku dan 2 pulpen Rp11.000. Harga 1 buku?', j: 'Rp3.000' },
-      { tp: 2, sesudah: 36, t: 'Kandang ayam dan kambing: 30 kepala, 80 kaki. Banyak kambing?', j: '10 ekor' }
     ]
   }
 ];
