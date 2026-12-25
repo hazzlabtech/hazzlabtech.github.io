@@ -350,4 +350,15 @@ const MATERI = [
       { tp: 1, sesudah: 16, t: 'Telusuri pohon pilah sampah untuk kardus bekas.', j: 'Bukan organik, bisa didaur ulang: pisahkan untuk daur ulang' }
     ]
   },
+  {
+    id: 'struktur-graph', mapel: 'Informatika', tingkat: 'IX', judul: 'Struktur Data Graph', url: 'struktur-graph/index.html',
+    ringkas: 'Jalan setapak antarbangunan pondok, santri yang saling meminjam kitab, truk sampah dengan bensin terbatas, dan gedung ajaib pengubah binatang. Tanpa komputer murid.',
+    tp: ['Konsep graph', 'Menelusuri dan menyusun graph'],
+    soal: [
+      { tp: 0, sesudah: 6, t: 'Graph: A–B, B–C, C–D, D–A, A–C. Berapa tetangga A?', j: '3 (B, C, D)' },
+      { tp: 0, sesudah: 7, t: 'Sebutkan satu alasan graph pada soal di atas bukan tree.', j: 'Ada putaran, misalnya A–B–C–A' },
+      { tp: 1, sesudah: 15, t: 'Jalan: P–Q 2 km, Q–R 2 km, P–R 5 km. Rute terpendek P ke R?', j: 'P → Q → R, 4 km' },
+      { tp: 1, sesudah: 16, t: 'Graph berarah: X → Y, Y → Z. Bisakah dari Z ke X?', j: 'Tidak bisa' }
+    ]
+  },
 ];
