@@ -383,4 +383,15 @@ const MATERI = [
       { tp: 1, sesudah: 26, t: 'luasSegitiga(a, t) = a × t : 2. Nilai yang dikembalikan luasSegitiga(6, 4)?', j: '12' }
     ]
   },
+  {
+    id: 'blok-tekstual', mapel: 'Informatika', tingkat: 'IX', judul: 'Pemrograman Visual Blok dan Tekstual', url: 'blok-tekstual/index.html',
+    ringkas: 'Resep wedang jahe bergambar dan tertulis, blok Scratch yang diterjemahkan ke Python, lalu flowchart dan pseudocode. Pertemuan 1 di kelas; pertemuan 2 dan 3 di lab dengan Blockly.',
+    tp: ['Blok dan Python', 'Flowchart, pseudocode, dan translasi'],
+    soal: [
+      { tp: 0, sesudah: 5, t: 'Tulis kode Python untuk blok say [Halo].', j: 'print("Halo")' },
+      { tp: 0, sesudah: 7, t: 'for i in range(4): print("Meong"). Berapa kali Meong tercetak?', j: '4' },
+      { tp: 1, sesudah: 12, t: 'Flowchart luas lingkaran dengan r = 10. Apa keluarannya?', j: '314' },
+      { tp: 1, sesudah: 19, t: 'Baris pseudocode CETAK luas ditulis dalam Python menjadi?', j: 'print(luas)' }
+    ]
+  },
 ];

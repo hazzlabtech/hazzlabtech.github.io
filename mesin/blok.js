@@ -1,14 +1,14 @@
 /* @file: mesin/blok.js. Jenis slide untuk modul, function, procedure, dan library dalam pemrograman blok (Informatika IX).
    Dimuat sesudah gambar.js dan sebelum isi.js, hanya oleh materi yang memakainya.
    Gambar blok: setiap baris ditulis 'jenis:teks'. Jenis: def (kepala modul Scratch), call (memanggil modul), set (mengisi variabel),
-   say (menampilkan), op (hitungan), fn (kepala function/procedure Blockly), run (memanggil procedure Blockly), ret (return Blockly). Teks di dalam kurung kurawal {…} digambar sebagai lonjong (isian atau parameter); di dalamnya boleh ada kurung biasa.
+   say (menampilkan), op (hitungan), ctl (kontrol: if, else, repeat), sen (sensing: ask), evt (event: when flag clicked), fn (kepala function/procedure Blockly), run (memanggil procedure Blockly), ret (return Blockly). Awalan > pada teks menjorokkan baris satu tingkat (isi if atau repeat). Teks di dalam kurung kurawal {…} digambar sebagai lonjong (isian atau parameter); di dalamnya boleh ada kurung biasa.
    Slide 'jalanmodul': s.soal[] = {n, tumpukan: [{x, y, baris, nama, label}] atau fungsi(args) yang menghasilkan daftar itu, param: [{n, v, min, max}], langkah(args) -> [{m: nama tumpukan, b: indeks baris, t: teks}], keluar(args), tanya, a}.
      Murid mengubah nilai parameter lalu menjalankan program langkah demi langkah. Temuan muncul sesudah program dijalankan dengan dua set nilai berbeda.
    Slide 'pilah': s.soal[] = {n, pilihan: [[kunci, teks]], kartu: [{t, jawab, alasan}], tanya, a}. Murid memilih kelompok untuk setiap kartu.
    Slide 'praktik': s.soal[] = {n, langkah: [{t, tumpukan?}], uji: {param, hitung(args), label}, tanya, a}. Panduan praktik di lab: langkah satu per satu
      dengan gambar blok, lalu kotak "Cek hasil programmu" yang menghitung hasil yang benar untuk nilai masukan pilihan murid. */
 'use strict';
-const WB = { def: '#ff6680', call: '#ff6680', set: '#ff8c1a', say: '#9966ff', op: '#59c059', fn: '#995ba5', ret: '#995ba5', run: '#995ba5', ink: '#2b2118' };
+const WB = { def: '#ff6680', call: '#ff6680', set: '#ff8c1a', say: '#9966ff', op: '#59c059', fn: '#995ba5', ret: '#995ba5', run: '#995ba5', ctl: '#ffab19', sen: '#5cb1d6', evt: '#ffbf00', ink: '#2b2118' };
 const lebarTeks = (t, f) => t.length * f * .56;
 /* Satu baris blok. Mengembalikan {svg, w}. */
 function barisBlok(jenis, teks, x, y, f, sorot) {
@@ -26,9 +26,9 @@ function gambarBlok(tumpukan, o = {}) {
   const f = o.f || 15; let g = '';
   tumpukan.forEach(tp => { let y = tp.y; const aktif = o.sorot && o.sorot.m === tp.nama;
     if (tp.label) g += `<text x="${tp.x}" y="${tp.y - 10}" font-size="14" font-weight="800" fill="${aktif ? '#c2410c' : '#6b6359'}">${tp.label}</text>`;
-    tp.baris.forEach((b, i) => { const k = b.indexOf(':'), r = barisBlok(b.slice(0, k), b.slice(k + 1), tp.x + (i && tp.inden && !/^ret:/.test(b) ? 18 : 0), y, f, aktif && o.sorot.b === i); g += r.svg; y += r.h; }); });
+    tp.baris.forEach((b, i) => { const k = b.indexOf(':'), teks = b.slice(k + 1).replace(/^>+/, ''), jorok = b.slice(k + 1).length - teks.length, r = barisBlok(b.slice(0, k), teks, tp.x + (i && tp.inden && !/^ret:/.test(b) ? 18 : 0) + jorok * 22, y, f, aktif && o.sorot.b === i); g += r.svg; y += r.h; }); });
   if (o.keluar) g += `<g><rect x="${o.kx || 330}" y="${o.ky || 340}" width="${Math.max(140, lebarTeks(o.keluar, 18) + 40)}" height="52" rx="14" fill="#fff" stroke="${WB.ink}" stroke-width="2.5"/><text x="${(o.kx || 330) + 20}" y="${(o.ky || 340) + 33}" font-size="18" font-weight="800" fill="${WB.ink}">${o.keluar}</text></g>`;
-  return `<svg viewBox="0 0 600 420" role="img" aria-label="${o.aria || 'Blok program'}">${g}</svg>`;
+  return `<svg viewBox="0 0 ${o.vw || 600} ${o.vh || 420}" role="img" aria-label="${o.aria || 'Blok program'}">${g}</svg>`;
 }
 /* Gaya kecil untuk layar teks dan tabel pada slide praktik. */
 (() => { const st = document.createElement('style'); st.textContent = '.lyr{font-size:1.25em;line-height:1.5;padding:.6em 1em;text-align:left}.lyr table{border-collapse:collapse;margin:.2em auto;font-size:.9em}.lyr td,.lyr th{border:1px solid var(--line,#ccc);padding:.12em .55em;text-align:center}.lyr th{background:var(--accw,#eef)}'; document.head.appendChild(st); })();
@@ -85,7 +85,7 @@ const TIPE_BLOK = {
     el.innerHTML = kerangkaB(s, `<div class="chips nn" role="group" aria-label="Pilih langkah" style="gap:.3em;font-size:.85em"></div><div class="kartu hs" style="padding:.35em .7em;line-height:1.45"></div><div class="aksi"><button type="button" class="btn" data-l>Langkah berikutnya</button><button type="button" class="btn o" data-c>Cek hasil programmu</button></div><div class="cek" hidden><div class="pg"></div><div class="kartu hc" style="padding:.3em .7em"></div></div>`);
     const V = $('.vw', el), HS = $('.hs', el), U = $('.umpan', el); let q, k, nilai, lihat, cek, catat = {};
     const gambar = () => {
-      const L = q.langkah[k], tp = L.tumpukan || q.langkah.slice(0, k + 1).reverse().find(x => x.tumpukan)?.tumpukan;
+      const L = q.langkah[k], tp = L.tumpukan || (L.layar ? null : q.langkah.slice(0, k + 1).reverse().find(x => x.tumpukan)?.tumpukan);
       V.innerHTML = tp ? gambarBlok(tp, { keluar: L.keluar || '' }) : `<div class="lyr">${L.layar || ''}</div>`;
       HS.innerHTML = `<b>Langkah ${k + 1}/${q.langkah.length}.</b> ${L.t}`;
       $$('[data-k]', el).forEach(t => { t.setAttribute('aria-pressed', +t.dataset.k === k); t.textContent = (lihat.has(+t.dataset.k) ? '✓ ' : '') + (+t.dataset.k + 1); });
