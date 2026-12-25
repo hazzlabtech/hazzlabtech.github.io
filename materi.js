@@ -21,6 +21,19 @@ const MATERI = [
     ]
   },
   {
+    id: 'teorema-pythagoras', mapel: 'Matematika', tingkat: 'VIII', judul: 'Teorema Pythagoras', url: 'teorema-pythagoras/index.html',
+    ringkas: 'Tali tukang di fondasi musala, persegi pada sisi segitiga siku-siku, petak taman yang diuji siku-siku, ubin dibelah diagonal, dan tangga di dinding asrama.',
+    tp: ['Teorema Pythagoras', 'Kebalikan teorema dan tripel', 'Segitiga istimewa', 'Penerapan'],
+    soal: [
+      { tp: 0, sesudah: 6, t: 'Sisi siku-siku 9 cm dan 12 cm. Sisi miringnya?', j: '15 cm' },
+      { tp: 0, sesudah: 7, t: 'Sisi miring 26 cm, sisi siku-siku 10 cm. Sisi lainnya?', j: '24 cm' },
+      { tp: 1, sesudah: 15, t: 'Jenis segitiga bersisi 5, 6, 8?', j: 'Tumpul, 64 > 61' },
+      { tp: 2, sesudah: 25, t: 'Diagonal persegi bersisi 12 cm?', j: '12√2 cm' },
+      { tp: 2, sesudah: 26, t: '30°-60°-90°, sisi miring 18. Sisi di depan 60°?', j: '9√3' },
+      { tp: 3, sesudah: 36, t: 'Tangga 17 m, kakinya 8 m dari dinding. Tinggi ujung atasnya?', j: '15 m' }
+    ]
+  },
+  {
     id: 'plsv', mapel: 'Matematika', tingkat: 'VIII', judul: 'Persamaan Linear Satu Variabel', url: 'plsv/index.html',
     ringkas: 'Mencari isi kardus jeruk yang tertutup dengan timbangan, lalu menemukan cara menyelesaikan persamaan.',
     tp: ['Arti variabel dan penyelesaian', 'Langkah menyelesaikan persamaan', 'Soal cerita'],
