@@ -12,8 +12,8 @@ const PETUNJUK = [
   'Setiap layar memuat soal paket A (kolom kiri) dan paket B (kolom kanan). Kerjakan paket milikmu saja.',
   'Waktu {menit} menit. Setiap soal punya batas waktu sendiri (lihat jam di pojok kanan atas), dan soal berganti otomatis saat waktunya habis.'
 ];
-/* Untuk mapel Informatika, butir 3 dan 4 petunjuk diganti (tidak ada hitungan desimal; murid menggambar tree). */
-const PETUNJUK_INF = { 2: 'Gambar tree dengan akar di paling atas dan garis dari parent ke setiap child-nya. Tulis jalur dengan tanda panah, misalnya A → B → D.', 3: 'Kerjakan sendiri. Gambar dan langkah yang benar tetap diberi skor walaupun jawaban akhirnya keliru.' };
+/* Untuk mapel Informatika, butir 3 dan 4 petunjuk diganti (tidak ada hitungan desimal; murid menggambar tree atau graph). */
+const PETUNJUK_INF = { 2: 'Gambar tree atau graph dengan rapi: simpul dan garis penghubungnya jelas, beri ujung panah bila berarah. Tulis jalur atau rute dengan tanda panah, misalnya A → B → D.', 3: 'Kerjakan sendiri. Gambar dan langkah yang benar tetap diberi skor walaupun jawaban akhirnya keliru.' };
 const petunjuk = () => PETUNJUK.map((p, i) => (/informatika/i.test(IDENTITAS.mapel) && PETUNJUK_INF[i]) || p);
 /* Teks dari spreadsheet tidak boleh menjadi kode: hanya tag tanpa atribut di bawah ini yang dibiarkan. <big> = baris data yang ditulis besar. */
 const amanA = t => String(t == null ? '' : t).trim().replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;')
