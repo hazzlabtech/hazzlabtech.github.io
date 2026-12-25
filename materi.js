@@ -50,6 +50,19 @@ const MATERI = [
     ]
   },
   {
+    id: 'ptlsv', mapel: 'Matematika', tingkat: 'VIII', judul: 'Pertidaksamaan Linear Satu Variabel', url: 'ptlsv/index.html',
+    ringkas: 'Rambu kecepatan di jalan tol, garis bilangan dengan bulatan penuh dan kosong, tanda yang berbalik saat dikali negatif, dan belanja di koperasi pondok.',
+    tp: ['Model dan garis bilangan', 'Sifat dan menyelesaikan', 'Masalah sehari-hari'],
+    soal: [
+      { tp: 0, sesudah: 6, t: 'Model "nilai paling sedikit 70"?', j: 'n ≥ 70' },
+      { tp: 0, sesudah: 7, t: 'Garis bilangan ● di −2, arah kiri?', j: 'x ≤ −2' },
+      { tp: 1, sesudah: 15, t: 'Selesaikan −2x > 8.', j: 'x < −4' },
+      { tp: 1, sesudah: 17, t: 'Selesaikan 3x + 2 ≤ x + 10.', j: 'x ≤ 4' },
+      { tp: 2, sesudah: 25, t: 'Uang Rp20.000, buku Rp3.000 per buah. Paling banyak?', j: '6 buku' },
+      { tp: 2, sesudah: 26, t: 'Lift 400 kg, petugas 60 kg, kardus 25 kg. Kardus paling banyak?', j: '13 kardus' }
+    ]
+  },
+  {
     id: 'relasi', mapel: 'Matematika', tingkat: 'VIII', judul: 'Relasi', url: 'relasi/index.html',
     ringkas: 'Santri dan kamarnya, bilangan dan faktornya: menuliskan hubungan dua himpunan dengan panah, pasangan, dan titik.',
     tp: ['Himpunan dan arti relasi', 'Tiga cara menyajikan relasi', 'Soal cerita'],
