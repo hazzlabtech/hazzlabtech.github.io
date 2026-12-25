@@ -372,4 +372,15 @@ const MATERI = [
       { tp: 1, sesudah: 16, t: 'Titik pencar menyebar tanpa arah. Apa hubungannya?', j: 'Tidak berhubungan' }
     ]
   },
+  {
+    id: 'modul-library', mapel: 'Informatika', tingkat: 'IX', judul: 'Modul, Fungsi, dan Library', url: 'modul-library/index.html',
+    ringkas: 'Robot blok kayu, Anto yang menjawab pertanyaan ibunya, dan rak modul bangun datar. Pertemuan 1 di kelas dengan simulasi blok; pertemuan 2 sampai 4 di lab dengan Scratch dan Blockly.',
+    tp: ['Modul berparameter dan modul utama', 'Function, procedure, dan library'],
+    soal: [
+      { tp: 0, sesudah: 5, t: 'linear1 menghitung (k3 + k2) : k1. Berapa hasil linear1 (2) (6) (10)?', j: '8' },
+      { tp: 0, sesudah: 12, t: 'Modul sudah dibuat, tetapi tidak ada yang tampil. Apa yang kurang?', j: 'Modul utama belum dibuat atau belum dipanggil' },
+      { tp: 1, sesudah: 19, t: 'Modul yang punya return statement disebut function atau procedure?', j: 'Function' },
+      { tp: 1, sesudah: 26, t: 'luasSegitiga(a, t) = a × t : 2. Nilai yang dikembalikan luasSegitiga(6, 4)?', j: '12' }
+    ]
+  },
 ];
