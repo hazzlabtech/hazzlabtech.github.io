@@ -13,7 +13,7 @@ const PETUNJUK = [
   'Waktu {menit} menit. Setiap soal punya batas waktu sendiri (lihat jam di pojok kanan atas), dan soal berganti otomatis saat waktunya habis.'
 ];
 /* Untuk mapel Informatika, butir 3 dan 4 petunjuk diganti (murid menggambar tree, graph, atau diagram). */
-const PETUNJUK_INF = { 2: 'Gambar dengan rapi dan beri keterangan yang jelas: nama simpul dan ujung panah pada tree atau graph, judul dan label sumbu pada diagram. Tulis langkah atau alasanmu.', 3: 'Kerjakan sendiri. Gambar dan langkah yang benar tetap diberi skor walaupun jawaban akhirnya keliru.' };
+const PETUNJUK_INF = { 2: 'Tulis langkah atau alasanmu dengan rapi. Bila soal meminta gambar, beri keterangan yang jelas: nama simpul dan ujung panah pada tree atau graph, judul dan label sumbu pada diagram.', 3: 'Kerjakan sendiri. Gambar dan langkah yang benar tetap diberi skor walaupun jawaban akhirnya keliru.' };
 const petunjuk = () => PETUNJUK.map((p, i) => (/informatika/i.test(IDENTITAS.mapel) && PETUNJUK_INF[i]) || p);
 /* Teks dari spreadsheet tidak boleh menjadi kode: hanya tag tanpa atribut di bawah ini yang dibiarkan. <big> = baris data yang ditulis besar. */
 const amanA = t => String(t == null ? '' : t).trim().replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;')
