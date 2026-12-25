@@ -67,7 +67,7 @@ const TIPE_GRAPH = {
     const mulai = i => { q = s.soal[i]; benar = new Set(); $('.rt', el).innerHTML = q.tanya;
       $('.nn', el).innerHTML = '<span class="soft">tugas</span>' + q.tugas.map((t, j) => `<button type="button" class="chip" data-k="${j}" aria-pressed="false">${j + 1}</button>`).join('');
       $$('[data-k]', el).forEach(t => t.onclick = () => ke(+t.dataset.k)); tandaiPilihan(el, i); ke(0); };
-    $('[data-m]', el).onclick = () => { const j = q.tugas[k].jawab; hasil = j.length === pilih.size && j.every(t => pilih.has(t)); if (hasil) { benar.add(k); if (k + 1 < q.tugas.length && !benar.has(k + 1)) { gambar(); setTimeout(() => ke(k + 1), 1100); return; } } gambar(); };
+    $('[data-m]', el).onclick = () => { const j = q.tugas[k].jawab; hasil = j.length === pilih.size && j.every(t => pilih.has(t)); if (hasil) { benar.add(k); const nx = k + 1; if (nx < q.tugas.length && !benar.has(nx)) { gambar(); setTimeout(() => { if (k === nx - 1 && q.tugas[nx]) ke(nx); }, 1100); return; } } gambar(); };
     $('[data-u]', el).onclick = () => ke(k);
     $$('[data-q]', el).forEach(t => t.onclick = () => mulai(+t.dataset.q)); mulai(0);
   },

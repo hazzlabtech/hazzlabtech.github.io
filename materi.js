@@ -361,4 +361,15 @@ const MATERI = [
       { tp: 1, sesudah: 16, t: 'Graph berarah: X → Y, Y → Z. Bisakah dari Z ke X?', j: 'Tidak bisa' }
     ]
   },
+  {
+    id: 'visualisasi-data', mapel: 'Informatika', tingkat: 'IX', judul: 'Analisis Data dengan Visualisasi', url: 'visualisasi-data/index.html',
+    ringkas: 'Buku catatan bank sampah, data tinggi badan yang belum bersih, mading botol plastik, dan jam belajar santri. Murid menggambar di kertas; guru memperagakan pengolah angka.',
+    tp: ['Langkah analisis dan membersihkan data', 'Memilih dan membaca diagram'],
+    soal: [
+      { tp: 0, sesudah: 6, t: 'Data: 8, -, 12, 10, 12 (angka 12 kedua adalah data ganda). Rata-rata sesudah dibersihkan?', j: '10' },
+      { tp: 0, sesudah: 7, t: 'Hasil =COUNT untuk data 5, 9, 2, 7?', j: '4' },
+      { tp: 1, sesudah: 15, t: 'Diagram apa yang cocok untuk bagian setiap jenis sampah dari total?', j: 'Diagram lingkaran' },
+      { tp: 1, sesudah: 16, t: 'Titik pencar menyebar tanpa arah. Apa hubungannya?', j: 'Tidak berhubungan' }
+    ]
+  },
 ];
