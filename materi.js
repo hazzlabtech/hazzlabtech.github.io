@@ -338,5 +338,16 @@ const MATERI = [
       { tp: 2, sesudah: 26, t: 'Roda 5 juring, 1 juring hadiah, diputar 150 kali. Frekuensi harapan hadiah?', j: '30' },
       { tp: 3, sesudah: 34, t: 'Sebutkan satu cara memilih sampel acak 20 santri dari 400 santri.', j: 'Undian nomor induk dari kotak yang dikocok' }
     ]
-  }
+  },
+  {
+    id: 'struktur-tree', mapel: 'Informatika', tingkat: 'IX', judul: 'Struktur Data Tree', url: 'struktur-tree/index.html',
+    ringkas: 'Rak kitab perpustakaan, bagan pengurus pondok, air yang mengalir di petak sawah, dan pohon aturan memilah sampah. Tanpa komputer murid.',
+    tp: ['Konsep dan menyusun tree', 'Menelusuri tree'],
+    soal: [
+      { tp: 0, sesudah: 6, t: 'Tree: K → L, M; L → N. Sebutkan akar dan semua daunnya.', j: 'Akar K; daun M dan N' },
+      { tp: 0, sesudah: 7, t: 'Siapa parent dari N pada tree di atas?', j: 'L' },
+      { tp: 1, sesudah: 15, t: 'Labirin: A → B, C; C → D. Jam berapa D terisi?', j: 'Jam ke-2' },
+      { tp: 1, sesudah: 16, t: 'Telusuri pohon pilah sampah untuk kardus bekas.', j: 'Bukan organik, bisa didaur ulang: pisahkan untuk daur ulang' }
+    ]
+  },
 ];
