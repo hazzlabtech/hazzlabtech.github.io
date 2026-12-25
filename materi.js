@@ -8,6 +8,19 @@
            sesudah = soal baru muncul setelah kelas melewati slide nomor ini */
 const MATERI = [
   {
+    id: 'bilangan-berpangkat', mapel: 'Matematika', tingkat: 'VIII', judul: 'Bilangan Berpangkat', url: 'bilangan-berpangkat/index.html',
+    ringkas: 'Kabar berantai di pondok, kartu faktor untuk menemukan sifat pangkat, tali yang dipotong setengah, sajadah persegi, dan jarak Matahari dalam bentuk baku.',
+    tp: ['Sifat bilangan berpangkat', 'Pangkat nol dan negatif', 'Bentuk akar', 'Merasionalkan dan bentuk baku'],
+    soal: [
+      { tp: 0, sesudah: 7, t: 'Sederhanakan a⁵ × a³.', j: 'a⁸' },
+      { tp: 0, sesudah: 8, t: 'Nilai (2²)³ : 2⁴?', j: '2² = 4' },
+      { tp: 1, sesudah: 15, t: 'Nilai 4⁻²?', j: '1/16' },
+      { tp: 2, sesudah: 25, t: 'Sederhanakan √75.', j: '5√3' },
+      { tp: 2, sesudah: 26, t: 'Sederhanakan √8 + √32.', j: '6√2' },
+      { tp: 3, sesudah: 38, t: 'Bentuk baku dari 2.300.000?', j: '2,3 × 10⁶' }
+    ]
+  },
+  {
     id: 'plsv', mapel: 'Matematika', tingkat: 'VIII', judul: 'Persamaan Linear Satu Variabel', url: 'plsv/index.html',
     ringkas: 'Mencari isi kardus jeruk yang tertutup dengan timbangan, lalu menemukan cara menyelesaikan persamaan.',
     tp: ['Arti variabel dan penyelesaian', 'Langkah menyelesaikan persamaan', 'Soal cerita'],
