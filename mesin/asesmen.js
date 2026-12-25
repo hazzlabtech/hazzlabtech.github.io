@@ -12,6 +12,9 @@ const PETUNJUK = [
   'Setiap layar memuat soal paket A (kolom kiri) dan paket B (kolom kanan). Kerjakan paket milikmu saja.',
   'Waktu {menit} menit. Setiap soal punya batas waktu sendiri (lihat jam di pojok kanan atas), dan soal berganti otomatis saat waktunya habis.'
 ];
+/* Untuk mapel Informatika, butir 3 dan 4 petunjuk diganti (tidak ada hitungan desimal; murid menggambar tree). */
+const PETUNJUK_INF = { 2: 'Gambar tree dengan akar di paling atas dan garis dari parent ke setiap child-nya. Tulis jalur dengan tanda panah, misalnya A → B → D.', 3: 'Kerjakan sendiri. Gambar dan langkah yang benar tetap diberi skor walaupun jawaban akhirnya keliru.' };
+const petunjuk = () => PETUNJUK.map((p, i) => (/informatika/i.test(IDENTITAS.mapel) && PETUNJUK_INF[i]) || p);
 /* Teks dari spreadsheet tidak boleh menjadi kode: hanya tag tanpa atribut di bawah ini yang dibiarkan. <big> = baris data yang ditulis besar. */
 const amanA = t => String(t == null ? '' : t).trim().replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;')
   .replace(/&lt;(\/?(?:b|i|u|sup|sub|table|tr|th|td|big))&gt;/gi, '<$1>').replace(/&lt;br\s*\/?&gt;/gi, '<br>').replace(/\r?\n/g, '<br>');
@@ -53,7 +56,7 @@ function html(sl) {
     <div class="pilih"><span class="pk-chip">Kolom kiri: Paket A</span><span class="pk-chip b">Kolom kanan: Paket B</span></div>
     <div class="durasi">Waktu mengerjakan:${PILIHAN_MENIT.map(m => `<button data-durasi="${m}" class="${m === durasi ? 'on' : ''}"${sudahMulai() ? ' disabled' : ''}>${m} menit</button>`).join('')}</div>
     <div class="info"><span>Mata pelajaran: <b>${esc(IDENTITAS.mapel)}</b></span><span>Kelas: <b>${esc(IDENTITAS.kelas)}</b></span><span>Waktu: <b>${durasi} menit</b></span><span>Bentuk: <b>${PAKET.A.length} soal uraian</b></span><span><b>${IDENTITAS.sekolah}</b></span></div></div>`;
-  if (sl.t === 'petunjuk') return `<div class="slide"><h2>Petunjuk mengerjakan</h2><ol class="pt">${PETUNJUK.map(p => `<li>${p.replace('{menit}', durasi)}</li>`).join('')}</ol></div>`;
+  if (sl.t === 'petunjuk') return `<div class="slide"><h2>Petunjuk mengerjakan</h2><ol class="pt">${petunjuk().map(p => `<li>${p.replace('{menit}', durasi)}</li>`).join('')}</ol></div>`;
   if (sl.t === 'selesai') return `<div class="slide selesai"><h1>Waktu mengerjakan selesai</h1><p class="sub">Periksa lagi nama, kelas, dan paket soal di lembar jawabanmu, lalu kumpulkan.</p></div>`;
   const s = sl.s, kol = (q, k) => `<div class="pk${k === 'B' ? ' b' : ''}"><div class="lbl">Paket ${k}</div><div class="badan">${q.stimulus}<ol class="tanya${q.tanya.length === 1 ? ' tunggal' : ''}">${q.tanya.map(t => `<li>${t}</li>`).join('')}</ol></div></div>`;
   return `<div class="slide"><div class="atas"><span class="no">Soal ${s.no}</span><span class="lv">Level ${s.level}</span><span class="sk">Skor ${s.skor} · waktu ${alokasi()[s.no - 1]} menit</span></div>
