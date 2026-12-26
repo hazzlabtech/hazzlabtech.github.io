@@ -394,4 +394,15 @@ const MATERI = [
       { tp: 1, sesudah: 19, t: 'Baris pseudocode CETAK luas ditulis dalam Python menjadi?', j: 'print(luas)' }
     ]
   },
+  {
+    id: 'pemrosesan-data', mapel: 'Informatika', tingkat: 'IX', judul: 'Pemrosesan Data', url: 'pemrosesan-data/index.html',
+    ringkas: 'Jus buah dan blender sebagai input, proses, output; dokter komputer untuk masalah sehari-hari; lalu memakai teknologi dengan bijak saat liburan. Pertemuan 1 di lab.',
+    tp: ['Input, proses, output, dan masalah komputer', 'Teknologi dengan bijak'],
+    soal: [
+      { tp: 0, sesudah: 5, t: 'Bagian CPU yang melakukan perhitungan disebut apa?', j: 'ALU' },
+      { tp: 0, sesudah: 7, t: 'Komputer lambat karena banyak aplikasi terbuka. Langkah pertamanya?', j: 'Menutup aplikasi yang tidak dipakai' },
+      { tp: 1, sesudah: 14, t: 'Membuang HP rusak ke tempat sampah biasa berdampak pada bidang apa?', j: 'Lingkungan' },
+      { tp: 1, sesudah: 16, t: 'Gim 3 jam sehari selama 14 hari. Berapa jam totalnya?', j: '42 jam' }
+    ]
+  },
 ];
