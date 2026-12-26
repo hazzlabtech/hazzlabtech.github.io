@@ -416,4 +416,15 @@ const MATERI = [
       { tp: 1, sesudah: 22, t: 'Koran 4 kg dengan harga Rp3.000/kg. Berapa saldonya?', j: 'Rp12.000' }
     ]
   },
+  {
+    id: 'perancangan-konten', mapel: 'Informatika', tingkat: 'IX', judul: 'Perancangan Konten', url: 'perancangan-konten/index.html',
+    ringkas: 'Dua poster di mading pondok: satu dilewati, satu diikuti. Delapan langkah merancang konten, kecerdasan artifisial sebagai alat bantu yang jujur, lalu poster kampanye kebaikan di PowerPoint. Pertemuan 2 di lab.',
+    tp: ['Langkah perancangan konten dan KA yang bijak', 'Membuat dan mengevaluasi poster kampanye'],
+    soal: [
+      { tp: 0, sesudah: 6, t: 'Dua langkah pertama merancang konten?', j: 'Menentukan tujuan dan audiens' },
+      { tp: 0, sesudah: 8, t: 'Apakah teks dari KA pasti benar?', j: 'Tidak, harus diperiksa' },
+      { tp: 1, sesudah: 14, t: 'Sebutkan dua ciri poster yang mudah dibaca.', j: 'Judul besar dan satu pesan utama' },
+      { tp: 1, sesudah: 16, t: '32 dari 40 santri ingat pesan poster. Berapa persen?', j: '80%' }
+    ]
+  },
 ];
