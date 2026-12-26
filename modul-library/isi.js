@@ -163,7 +163,7 @@ const SLIDES = [
     catatan: 'Sesuai uraian buku sebelum Aktivitas A03. Istilah function dan procedure memang tidak diterjemahkan di buku.' },
 
   { tipe: 'pilah', id: 'eks3', waktu: 8, n: 'Nirokke', p: 3, label: 'Aktivitas', judul: 'Function atau procedure?',
-    soal: [{ n: 'Enam modul', tanya: 'Ketuk kartu, baca, lalu pilih jenisnya. Kuncinya satu pertanyaan: <b>adakah nilai yang dikembalikan?</b>', a: 'Ada nilai yang dikembalikan kepada pemanggil: function. Hanya menjalankan perintah: procedure, walaupun ia menampilkan sesuatu ke layar.',
+    soal: [{ n: 'Enam modul', salah: 'Perhatikan apakah modul ini mengirim nilai kembali.', tanya: 'Ketuk kartu, baca, lalu pilih jenisnya. Kuncinya satu pertanyaan: <b>adakah nilai yang dikembalikan?</b>', a: 'Ada nilai yang dikembalikan kepada pemanggil: function. Hanya menjalankan perintah: procedure, walaupun ia menampilkan sesuatu ke layar.',
              pilihan: [['function', 'Function (ada return)'], ['procedure', 'Procedure (tanpa return)']],
              kartu: [{ t: 'Ibu bertanya, "Berapa apel di meja?" Anto menghitung lalu menjawab, "Tujuh, Bu."', jawab: 'function', alasan: 'Ada jawaban yang dikembalikan kepada Ibu.' },
                      { t: 'Ibu menyuruh Anto mencuci apel. Anto mencuci lalu meletakkan apel di meja tanpa melapor.', jawab: 'procedure', alasan: 'Perintah dikerjakan, tetapi tidak ada jawaban yang dikembalikan.', salah: 'Anto tidak mengembalikan jawaban apa pun kepada Ibu.' },

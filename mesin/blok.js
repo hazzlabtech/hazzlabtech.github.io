@@ -66,7 +66,7 @@ const TIPE_BLOK = {
     const V = $('.vw', el), U = $('.umpan', el); let q, k, pilih, benar, catat = {};
     const gambar = () => {
       const c = q.kartu[k], tepat = pilih === c.jawab;
-      V.innerHTML = `<div style="font-size:1.2em;line-height:1.5;padding:.6em 1em;text-align:left">${c.t}${pilih ? `<p style="margin-top:.6em;font-size:.9em">${tepat ? `<b style="color:#4c9a2a">Tepat. ${c.alasan}</b>` : `<span style="color:var(--bad,#c2410c)">Belum tepat. ${c.salah || 'Perhatikan apakah modul ini mengirim nilai kembali.'}</span>`}</p>` : ''}</div>`;
+      V.innerHTML = `<div style="font-size:1.2em;line-height:1.5;padding:.6em 1em;text-align:left">${c.t}${pilih ? `<p style="margin-top:.6em;font-size:.9em">${tepat ? `<b style="color:#4c9a2a">Tepat. ${c.alasan}</b>` : `<span style="color:var(--bad,#c2410c)">Belum tepat. ${c.salah || q.salah || 'Baca lagi kartunya, lalu coba pilihan lain.'}</span>`}</p>` : ''}</div>`;
       if (tepat) benar.add(k);
       $$('[data-j]', el).forEach(b => b.setAttribute('aria-pressed', b.dataset.j === pilih));
       $$('[data-k]', el).forEach(t => { t.setAttribute('aria-pressed', +t.dataset.k === k); t.textContent = (benar.has(+t.dataset.k) ? '✓ ' : '') + (+t.dataset.k + 1); });

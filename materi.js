@@ -405,4 +405,15 @@ const MATERI = [
       { tp: 1, sesudah: 16, t: 'Gim 3 jam sehari selama 14 hari. Berapa jam totalnya?', j: '42 jam' }
     ]
   },
+  {
+    id: 'penyajian-data', mapel: 'Informatika', tingkat: 'IX', judul: 'Penyajian Data', url: 'penyajian-data/index.html',
+    ringkas: 'Folder panitia Gelar Karya untuk mengenal format teks, gambar, audio, dan video; memilih aplikasi seperti memilih gunting atau pisau; surat undangan di Word dan laporan bank sampah dengan rumus Excel. Pertemuan 2 dan 3 di lab.',
+    tp: ['Jenis dan format data, perangkat lunak produktivitas', 'Integrasi teks, tabel, rumus, dan grafik'],
+    soal: [
+      { tp: 0, sesudah: 5, t: 'Format gambar yang tetap tajam saat diperbesar?', j: 'Vektor, misalnya SVG' },
+      { tp: 0, sesudah: 7, t: 'Aplikasi untuk menghitung saldo dan membuat grafik?', j: 'Lembar kerja, misalnya Excel' },
+      { tp: 1, sesudah: 15, t: 'Format agar tampilan surat sama di semua perangkat?', j: 'PDF' },
+      { tp: 1, sesudah: 22, t: 'Koran 4 kg dengan harga Rp3.000/kg. Berapa saldonya?', j: 'Rp12.000' }
+    ]
+  },
 ];
