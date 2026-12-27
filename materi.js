@@ -427,4 +427,15 @@ const MATERI = [
       { tp: 1, sesudah: 16, t: '32 dari 40 santri ingat pesan poster. Berapa persen?', j: '80%' }
     ]
   },
+  {
+    id: 'jenis-informasi', mapel: 'Informatika', tingkat: 'IX', judul: 'Jenis Informasi', url: 'jenis-informasi/index.html',
+    ringkas: 'Amplop publik dan amplop privat, foto kartu santri yang dipakai penipu, data pribadi umum dan spesifik menurut UU 27/2022, lalu analisis tiga kasus kebocoran data. Satu pertemuan di kelas.',
+    tp: ['Informasi publik, privat, dan jenis data pribadi', 'Analisis kasus kebocoran data'],
+    soal: [
+      { tp: 0, sesudah: 5, t: 'Sebutkan dua contoh informasi privat.', j: 'Alamat rumah dan kata sandi' },
+      { tp: 0, sesudah: 6, t: 'Sidik jari termasuk data pribadi apa?', j: 'Spesifik (biometrik)' },
+      { tp: 1, sesudah: 7, t: 'Bolehkah foto KK teman dikirim ke grup?', j: 'Tidak, harus seizin pemiliknya' },
+      { tp: 1, sesudah: 9, t: 'Ada yang mengaku pihak pondok minta transfer. Apa yang dilakukan?', j: 'Kroscek lewat nomor resmi pondok' }
+    ]
+  },
 ];
