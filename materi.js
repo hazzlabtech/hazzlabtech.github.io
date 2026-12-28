@@ -449,4 +449,15 @@ const MATERI = [
       { tp: 1, sesudah: 14, t: 'Serangan yang membanjiri server dengan permintaan palsu?', j: 'DDoS' }
     ]
   },
+  {
+    id: 'jaringan-nirkabel', mapel: 'Informatika', tingkat: 'IX', judul: 'Keamanan Jaringan Nirkabel', url: 'jaringan-nirkabel/index.html',
+    ringkas: 'Dua Wi-Fi bernama mirip di terminal, salah satunya palsu. Wi-Fi, Bluetooth, inframerah, dan NFC, akibat mengabaikan keamanan Wi-Fi, risiko Wi-Fi publik, analisis tiga kasus, lalu adu argumen pro-kontra. Satu pertemuan di kelas.',
+    tp: ['Jenis jaringan nirkabel dan dampak mengabaikan keamanannya', 'Risiko dan cara aman memakai jaringan di ruang publik'],
+    soal: [
+      { tp: 0, sesudah: 5, t: 'Jaringan apa yang dipakai remote TV?', j: 'Inframerah' },
+      { tp: 1, sesudah: 6, t: 'Bolehkah masuk m-banking lewat Wi-Fi gratis?', j: 'Sebaiknya tidak, pakai data seluler' },
+      { tp: 0, sesudah: 7, t: 'Apa akibat kata sandi Wi-Fi rumah 12345678?', j: 'Dipakai orang lain tanpa izin dan melambat' },
+      { tp: 1, sesudah: 8, t: 'Bagaimana tahu Wi-Fi yang resmi di tempat umum?', j: 'Tanyakan ke petugas' }
+    ]
+  },
 ];
