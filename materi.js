@@ -438,4 +438,15 @@ const MATERI = [
       { tp: 1, sesudah: 9, t: 'Ada yang mengaku pihak pondok minta transfer. Apa yang dilakukan?', j: 'Kroscek lewat nomor resmi pondok' }
     ]
   },
+  {
+    id: 'serangan-siber', mapel: 'Informatika', tingkat: 'IX', judul: 'Serangan Siber', url: 'serangan-siber/index.html',
+    ringkas: 'Flashdisk dari luar yang membawa worm ke lab, enam jenis malware dan penangkalnya (antivirus, firewall, backup), lalu phishing, DDoS, man in the middle, dan serangan kata sandi. Ditutup bermain peran penyerang lawan tim IT.',
+    tp: ['Jenis malware, dampak, dan penanganannya', 'Phishing, DDoS, MitM, dan serangan kata sandi'],
+    soal: [
+      { tp: 0, sesudah: 5, t: 'Malware yang menyebar sendiri lewat jaringan?', j: 'Worm' },
+      { tp: 0, sesudah: 7, t: 'Sebutkan tiga cara menangani malware.', j: 'Antivirus, firewall, backup' },
+      { tp: 1, sesudah: 13, t: 'Bolehkah memberikan kode OTP kepada pengirim hadiah?', j: 'Tidak, kode OTP rahasia' },
+      { tp: 1, sesudah: 14, t: 'Serangan yang membanjiri server dengan permintaan palsu?', j: 'DDoS' }
+    ]
+  },
 ];
