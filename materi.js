@@ -471,4 +471,15 @@ const MATERI = [
       { tp: 1, sesudah: 18, t: 'Pesan dienkripsi maju 4. Dibuka dengan apa?', j: 'Geser mundur 4' }
     ]
   },
+  {
+    id: 'mindfulness-digital', mapel: 'Informatika', tingkat: 'IX', judul: 'Mindfulness Dunia Digital', url: 'mindfulness-digital/index.html',
+    ringkas: 'Satu komentar jahat di video hafalan dan profil rekaan yang terlalu terbuka. Konten positif, dampak dan evaluasi perilaku digital, sembilan cara melindungi data, panduan privasi di Word, lalu jeda sadar IAA. Dua pertemuan: di kelas, lalu di lab.',
+    tp: ['Konten positif, dampak, dan evaluasi perilaku digital', 'Mindfulness untuk melindungi data privat dan kesehatan mental'],
+    soal: [
+      { tp: 0, sesudah: 5, t: 'Penggalangan dana untuk korban banjir termasuk konten apa?', j: 'Konten sosial dan empati' },
+      { tp: 0, sesudah: 6, t: 'Apa yang dilakukan sebelum membagikan berita?', j: 'Mengecek kebenarannya ke sumber resmi' },
+      { tp: 1, sesudah: 14, t: 'Sebutkan satu data yang sebaiknya tidak ditulis di bio.', j: 'Alamat rumah, nomor HP, atau nama sekolah' },
+      { tp: 1, sesudah: 17, t: 'Apa kepanjangan IAA?', j: 'Intention, Attention, Attitude' }
+    ]
+  },
 ];
