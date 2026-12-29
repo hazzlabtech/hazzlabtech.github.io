@@ -14,7 +14,9 @@ const PETUNJUK = [
 ];
 /* Untuk mapel Informatika, butir 3 dan 4 petunjuk diganti (murid menggambar tree, graph, atau diagram). */
 const PETUNJUK_INF = { 2: 'Tulis langkah atau alasanmu dengan rapi. Bila soal meminta gambar, beri keterangan yang jelas: nama simpul dan ujung panah pada tree atau graph, judul dan label sumbu pada diagram.', 3: 'Kerjakan sendiri. Gambar dan langkah yang benar tetap diberi skor walaupun jawaban akhirnya keliru.' };
-const petunjuk = () => PETUNJUK.map((p, i) => (/informatika/i.test(IDENTITAS.mapel) && PETUNJUK_INF[i]) || p);
+/* Bila ada layar PG, butir 2 dan 3 petunjuk diganti. */
+const PETUNJUK_PG = { 1: () => `Ada ${PAKET.A.filter(isPG).reduce((n, q) => n + q.tanya.length, 0)} soal pilihan ganda dan ${PAKET.A.filter(q => !isPG(q)).length} soal uraian. Untuk pilihan ganda, tulis nomor dan huruf jawabanmu, misalnya 1. B.`, 2: () => 'Soal uraian makin tinggi levelnya dan makin besar skornya. Tulis alasan atau langkahmu dengan rapi.' };
+const petunjuk = () => { const pg = PAKET.A.some(isPG); return PETUNJUK.map((p, i) => (pg && PETUNJUK_PG[i] && PETUNJUK_PG[i]()) || (/informatika/i.test(IDENTITAS.mapel) && PETUNJUK_INF[i]) || p); };
 /* Teks dari spreadsheet tidak boleh menjadi kode: hanya tag tanpa atribut di bawah ini yang dibiarkan. <big> = baris data yang ditulis besar. */
 const amanA = t => String(t == null ? '' : t).trim().replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;')
   .replace(/&lt;(\/?(?:b|i|u|sup|sub|table|tr|th|td|big))&gt;/gi, '<$1>').replace(/&lt;br\s*\/?&gt;/gi, '<br>').replace(/\r?\n/g, '<br>');
@@ -24,7 +26,7 @@ function susun(d) {
   const a = d.asesmen || {}, pk = { A: [], B: [] };
   (d.soal || []).forEach(x => {
     const p = String(x.Paket || '').trim().toUpperCase(); if (!pk[p]) return;
-    pk[p].push({ no: +x.No, level: +x.Level || +x.No, skor: +x.Skor || 0, menit: +String(x.Menit).replace(',', '.') || 0, stimulus: amanA(x.Stimulus), tanya: isian(x, 'Tanya'), kunci: isian(x, 'Kunci') });
+    pk[p].push({ no: +x.No, level: /^pg$/i.test(String(x.Level || '').trim()) ? 'PG' : +x.Level || +x.No, skor: +x.Skor || 0, menit: +String(x.Menit).replace(',', '.') || 0, stimulus: amanA(x.Stimulus), tanya: isian(x, 'Tanya'), kunci: isian(x, 'Kunci') });
   });
   ['A', 'B'].forEach(p => pk[p].sort((x, y) => x.no - y.no));
   if (!pk.A.length) throw new Error('Lembar SoalAsesmen belum berisi soal paket A untuk asesmen ini.');
@@ -48,18 +50,23 @@ function alokasi() {
 function batas() { let c = 0; return alokasi().map(m => (c += m * 60)); }
 const sudahMulai = () => jalan || dipakai > 0 || selesai;
 
+/* Layar PG (kolom Level = PG) berisi beberapa butir pilihan ganda. Nomor butir dihitung berurutan, lalu soal uraian melanjutkan nomornya. */
+const isPG = q => String(q.level).toUpperCase() === 'PG';
+const nomorAwal = i => PAKET.A.slice(0, i).reduce((n, q) => n + (isPG(q) ? q.tanya.length : 1), 1);
+const labelSoal = i => { const a = nomorAwal(i), q = PAKET.A[i]; return isPG(q) && q.tanya.length > 1 ? `Soal ${a}–${a + q.tanya.length - 1}` : `Soal ${a}`; };
+const bentuk = () => { const pg = PAKET.A.filter(isPG).reduce((n, q) => n + q.tanya.length, 0), ur = PAKET.A.filter(q => !isPG(q)).length; return pg ? `${pg} pilihan ganda dan ${ur} uraian` : `${ur} soal uraian`; };
 function slides() {
-  return [{ t: 'judul', n: 'Judul' }, { t: 'petunjuk', n: 'Petunjuk' }, ...PAKET.A.map((s, i) => ({ t: 'soal', n: `Soal ${s.no} · Level ${s.level}`, s, b: PAKET.B[i] })), { t: 'selesai', n: 'Selesai' }];
+  return [{ t: 'judul', n: 'Judul' }, { t: 'petunjuk', n: 'Petunjuk' }, ...PAKET.A.map((s, i) => ({ t: 'soal', n: `${labelSoal(i)} · ${isPG(s) ? 'Pilihan ganda' : 'Level ' + s.level}`, s, b: PAKET.B[i], i })), { t: 'selesai', n: 'Selesai' }];
 }
 function html(sl) {
   if (sl.t === 'judul') return `<div class="slide"><h1>${esc(IDENTITAS.judul)}</h1><p class="sub">${esc(IDENTITAS.sub)}</p>
     <div class="pilih"><span class="pk-chip">Kolom kiri: Paket A</span><span class="pk-chip b">Kolom kanan: Paket B</span></div>
     <div class="durasi">Waktu mengerjakan:${PILIHAN_MENIT.map(m => `<button data-durasi="${m}" class="${m === durasi ? 'on' : ''}"${sudahMulai() ? ' disabled' : ''}>${m} menit</button>`).join('')}</div>
-    <div class="info"><span>Mata pelajaran: <b>${esc(IDENTITAS.mapel)}</b></span><span>Kelas: <b>${esc(IDENTITAS.kelas)}</b></span><span>Waktu: <b>${durasi} menit</b></span><span>Bentuk: <b>${PAKET.A.length} soal uraian</b></span><span><b>${IDENTITAS.sekolah}</b></span></div></div>`;
+    <div class="info"><span>Mata pelajaran: <b>${esc(IDENTITAS.mapel)}</b></span><span>Kelas: <b>${esc(IDENTITAS.kelas)}</b></span><span>Waktu: <b>${durasi} menit</b></span><span>Bentuk: <b>${bentuk()}</b></span><span><b>${IDENTITAS.sekolah}</b></span></div></div>`;
   if (sl.t === 'petunjuk') return `<div class="slide"><h2>Petunjuk mengerjakan</h2><ol class="pt">${petunjuk().map(p => `<li>${p.replace('{menit}', durasi)}</li>`).join('')}</ol></div>`;
   if (sl.t === 'selesai') return `<div class="slide selesai"><h1>Waktu mengerjakan selesai</h1><p class="sub">Periksa lagi nama, kelas, dan paket soal di lembar jawabanmu, lalu kumpulkan.</p></div>`;
-  const s = sl.s, kol = (q, k) => `<div class="pk${k === 'B' ? ' b' : ''}"><div class="lbl">Paket ${k}</div><div class="badan">${q.stimulus}<ol class="tanya${q.tanya.length === 1 ? ' tunggal' : ''}">${q.tanya.map(t => `<li>${t}</li>`).join('')}</ol></div></div>`;
-  return `<div class="slide"><div class="atas"><span class="no">Soal ${s.no}</span><span class="lv">Level ${s.level}</span><span class="sk">Skor ${s.skor} · waktu ${alokasi()[s.no - 1]} menit</span></div>
+  const s = sl.s, kol = (q, k) => `<div class="pk${k === 'B' ? ' b' : ''}"><div class="lbl">Paket ${k}</div><div class="badan">${q.stimulus}<ol class="tanya${isPG(q) ? ' pg' : q.tanya.length === 1 ? ' tunggal' : ''}"${isPG(q) ? ` start="${nomorAwal(sl.i)}"` : ''}>${q.tanya.map(t => `<li>${t}</li>`).join('')}</ol></div></div>`;
+  return `<div class="slide"><div class="atas"><span class="no">${labelSoal(sl.i)}</span><span class="lv">${isPG(s) ? 'Pilihan ganda' : 'Level ' + s.level}</span><span class="sk">Skor ${isPG(s) ? s.skor / s.tanya.length + ' per butir' : s.skor} · waktu ${alokasi()[s.no - 1]} menit</span></div>
     <div class="isi">${kol(s, 'A')}${kol(sl.b, 'B')}</div></div>`;
 }
 function render() {
@@ -82,8 +89,8 @@ function go(i) {
 }
 function bukaBahas() {
   const sl = slides()[idx]; if (!guru || sl.t !== 'soal') return;
-  const el = $('#pembahasan'), daftar = q => `<ol class="${q.kunci.length === 1 ? 'tunggal' : ''}">${q.kunci.map(k => `<li>${k}</li>`).join('')}</ol>`;
-  el.innerHTML = `<button class="btn tutup" data-tutup>Tutup</button><h3>Pembahasan soal ${sl.s.no}</h3><div class="dua"><div><h4>Paket A</h4>${daftar(sl.s)}</div><div><h4 style="color:var(--emas)">Paket B</h4>${daftar(sl.b)}</div></div>`;
+  const el = $('#pembahasan'), daftar = q => `<ol class="${isPG(q) ? 'pg' : q.kunci.length === 1 ? 'tunggal' : ''}"${isPG(q) ? ` start="${nomorAwal(sl.i)}"` : ''}>${q.kunci.map(k => `<li>${k}</li>`).join('')}</ol>`;
+  el.innerHTML = `<button class="btn tutup" data-tutup>Tutup</button><h3>Pembahasan ${labelSoal(sl.i).replace('Soal', 'soal')}</h3><div class="dua"><div><h4>Paket A</h4>${daftar(sl.s)}</div><div><h4 style="color:var(--emas)">Paket B</h4>${daftar(sl.b)}</div></div>`;
   el.classList.add('buka');
   let f = 38; el.style.fontSize = f + 'px';
   while (el.scrollHeight > el.clientHeight + 1 && f > 24) { f -= 1; el.style.fontSize = f + 'px'; }
