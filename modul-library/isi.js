@@ -16,7 +16,7 @@ const CONFIG = {
   id: 'modul-library', singkat: 'Modul dan Library', pertemuan: 4, jp: 2, menitJP: 35,
   tp: { TP1: 'Membuat program pemrograman visual blok yang terdiri atas beberapa modul berparameter dan menjelaskan cara modul utama memanggil modul lain.',
         TP2: 'Membedakan function dan procedure, lalu menyusun dan memakai library modul untuk menghitung luas dan keliling bangun datar.' },
-  kbc: { cinta: ['Cinta Ilmu', 'Cinta Sesama'], dpl: ['Penalaran kritis', 'Kolaborasi'],
+  kbc: { cinta: ['Cinta Ilmu', 'Cinta Diri dan Sesama Manusia'], dpl: ['Penalaran kritis', 'Kolaborasi'],
     integrasi: 'Rasulullah bersabda: sebaik-baik manusia adalah yang paling bermanfaat bagi manusia lain (HR. Ath-Thabrani). Modul yang dibuat rapi dan disimpan dalam library bisa dipakai ulang oleh teman, seperti ilmu yang terus mengalir manfaatnya.',
     nilai: { t: 'Temanmu belum bisa membuat modul luas segitiga, padahal kamu sudah punya. Apa yang kamu lakukan?', contoh: 'Aku jelaskan cara kerja modulku dan membiarkan dia menyusunnya sendiri. Ilmunya bermanfaat, dia juga tetap belajar.' } }
 };

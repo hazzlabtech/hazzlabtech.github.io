@@ -13,7 +13,7 @@ const CONFIG = {
   guru: 'Pak Hazz', sekolah: 'MTs An-Nawawi 01 Berjan', jenjang: 'smp',
   id: 'lingkaran', singkat: 'Lingkaran', pertemuan: 3, jp: 2, menitJP: 35,
   tp: { TP1: 'Menjelaskan unsur lingkaran dan π sebagai perbandingan keliling dengan diameter, lalu menentukan keliling lingkaran.', TP2: 'Menentukan luas lingkaran dan memakainya dalam masalah.', TP3: 'Menentukan panjang busur dan luas juring berdasarkan sudut pusat, serta memakainya dalam masalah.' },
-  kbc: { cinta: ['Cinta Diri dan Sesama', 'Cinta Ilmu'], dpl: ['Penalaran kritis', 'Kolaborasi'],
+  kbc: { cinta: ['Cinta Diri dan Sesama Manusia', 'Cinta Ilmu'], dpl: ['Penalaran kritis', 'Kolaborasi'],
     integrasi: 'Allah memerintahkan berlaku adil (QS. An-Nahl: 90). Saat membagi makanan bundar kepada teman, sudut pusat yang sama membuat setiap potong benar-benar sama besar, sehingga pembagiannya adil.',
     nilai: { t: 'Satu kue bundar dibagi untuk 6 teman. Bagaimana cara memastikan setiap potong sama besar?', contoh: 'Potong dengan sudut pusat 360° : 6 = 60° untuk setiap potong. Sudutnya sama, jadi luas juringnya sama dan tidak ada yang dirugikan.' } }
 };

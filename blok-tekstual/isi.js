@@ -15,7 +15,7 @@ const CONFIG = {
   id: 'blok-tekstual', singkat: 'Blok dan Tekstual', pertemuan: 3, jp: 2, menitJP: 35,
   tp: { TP1: 'Membandingkan pemrograman visual blok dan tekstual, lalu menerjemahkan konsep keluaran, masukan, variabel, percabangan, perulangan, dan modul dari blok ke kode Python.',
         TP2: 'Menelusuri flowchart dan pseudocode, lalu mentranslasikannya ke kode program visual blok dan kode Python.' },
-  kbc: { cinta: ['Cinta Ilmu', 'Cinta Allah dan Rasul-Nya'], dpl: ['Penalaran kritis', 'Kemandirian'],
+  kbc: { cinta: ['Cinta Ilmu', 'Cinta Allah Swt. dan Rasul-Nya'], dpl: ['Penalaran kritis', 'Kemandirian'],
     integrasi: 'Wahyu pertama yang turun adalah perintah membaca: "Iqra\'" (QS. Al-\'Alaq: 1). Membaca tidak hanya tulisan; flowchart, blok, dan kode program juga dibaca dengan teliti agar maknanya dipahami.',
     nilai: { t: 'Programmu error hanya karena kurang satu tanda kurung. Apa yang kamu lakukan?', contoh: 'Aku membaca pesan error dengan tenang, memeriksa baris demi baris, lalu memperbaikinya. Teliti dan sabar adalah bagian dari belajar.' } }
 };

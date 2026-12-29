@@ -13,7 +13,7 @@ const CONFIG = {
   guru: 'Pak Hazz', sekolah: 'MTs An-Nawawi 01 Berjan', jenjang: 'smp',
   id: 'teorema-pythagoras', singkat: 'Pythagoras', pertemuan: 4, jp: 2, menitJP: 35,
   tp: { TP1: 'Menjelaskan Teorema Pythagoras dan memakainya untuk menghitung panjang sisi segitiga siku-siku.', TP2: 'Menentukan jenis segitiga dengan kebalikan Teorema Pythagoras dan mengenali tripel Pythagoras.', TP3: 'Menentukan panjang sisi segitiga siku-siku istimewa (45°-45°-90° dan 30°-60°-90°).', TP4: 'Menyelesaikan masalah sehari-hari dengan Teorema Pythagoras.' },
-  kbc: { cinta: ['Cinta Allah dan Rasul-Nya', 'Cinta Ilmu'], dpl: ['Penalaran kritis', 'Kemandirian'],
+  kbc: { cinta: ['Cinta Allah Swt. dan Rasul-Nya', 'Cinta Ilmu'], dpl: ['Penalaran kritis', 'Kemandirian'],
     integrasi: 'Allah menciptakan segala sesuatu menurut ukuran (QS. Al-Qamar: 49). Keteraturan 3² + 4² = 5² yang berlaku pada setiap segitiga siku-siku adalah salah satu tanda ukuran itu. Tukang yang membuat sudut siku fondasi musala dengan tali 3, 4, dan 5 meter memakai keteraturan ini, dan mengerjakannya dengan teliti karena untuk tempat ibadah.',
     nilai: { t: 'Tukang membuat sudut fondasi musala dengan tali 60 cm, 80 cm, dan 100 cm. Benarkah sudutnya siku-siku? Apa yang kamu pelajari dari ketelitian tukang itu?', contoh: '60² + 80² = 3.600 + 6.400 = 10.000 = 100², jadi sudutnya siku-siku. Aku juga mau mengukur dengan cermat, karena Allah menciptakan segala sesuatu menurut ukuran.' } }
 };

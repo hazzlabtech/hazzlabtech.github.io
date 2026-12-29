@@ -16,7 +16,7 @@ const CONFIG = {
   id: 'perancangan-konten', singkat: 'Perancangan Konten', pertemuan: 2, jp: 2, menitJP: 35,
   tp: { TP1: 'Menjelaskan langkah-langkah perancangan konten digital, dari menentukan tujuan dan audiens sampai evaluasi, serta memakai kecerdasan artifisial (KA) secara bijak dan jujur.',
         TP2: 'Merancang dan membuat konten digital sederhana berupa poster kampanye yang sesuai tujuan dan audiens, lalu memeriksa dan mengevaluasinya.' },
-  kbc: { cinta: ['Cinta Lingkungan', 'Cinta Diri dan Sesama'], dpl: ['Kreativitas', 'Komunikasi'],
+  kbc: { cinta: ['Cinta Lingkungan', 'Cinta Diri dan Sesama Manusia'], dpl: ['Kreativitas', 'Komunikasi'],
     integrasi: 'Rasulullah berwudhu cukup dengan satu mud air (HR. Bukhari dan Muslim). Poster kampanye di pondok mengajak kebaikan seperti ini: pesannya benar, bahasanya santun, dan tidak menyindir siapa pun.',
     nilai: { t: 'Temanmu meminta KA membuat poster, lalu mengaku poster itu seluruhnya buatannya sendiri. Apa yang kamu lakukan?', contoh: 'Aku mengingatkannya secara pribadi supaya jujur: sebutkan bagian yang dibantu KA dan bagian yang ia buat sendiri. Bantuan boleh, mengaku-aku tidak.' } }
 };

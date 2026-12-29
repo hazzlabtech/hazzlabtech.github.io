@@ -13,7 +13,7 @@ const CONFIG = {
   guru: 'Pak Hazz', sekolah: 'MTs An-Nawawi 01 Berjan', jenjang: 'smp',
   id: 'struktur-graph', singkat: 'Struktur Data Graph', pertemuan: 2, jp: 2, menitJP: 35,
   tp: { TP1: 'Menjelaskan struktur data graph (simpul, ruas, graph berarah, graph berbobot) dan membedakannya dengan tree.', TP2: 'Menelusuri dan menyusun graph untuk menyelesaikan masalah rute, jangkauan, dan aturan perubahan.' },
-  kbc: { cinta: ['Cinta Sesama', 'Cinta Lingkungan'], dpl: ['Penalaran kritis', 'Kolaborasi'],
+  kbc: { cinta: ['Cinta Diri dan Sesama Manusia', 'Cinta Lingkungan'], dpl: ['Penalaran kritis', 'Kolaborasi'],
     integrasi: 'Rasulullah ﷺ bersabda bahwa siapa yang ingin dilapangkan rezekinya dan dipanjangkan umurnya hendaklah menyambung silaturahmi (HR. Bukhari dan Muslim). Graph pertemanan memperlihatkan jaringan silaturahmi: setiap ruas adalah hubungan yang dijaga. Rute truk sampah yang tepat menghemat bahan bakar dan menjaga lingkungan.',
     nilai: { t: 'Fajar santri baru. Pada graph saling kenal di kamarmu, ia simpul tanpa ruas. Apa yang bisa kamu lakukan?', contoh: 'Aku menyapanya dan mengajaknya ke masjid bersama teman-teman, sehingga muncul ruas baru. Menyambung silaturahmi adalah ajaran Nabi.' } }
 };

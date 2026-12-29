@@ -19,7 +19,7 @@ const CONFIG = {
   id: 'perlindungan-data', singkat: 'Perlindungan Data', pertemuan: 2, jp: 2, menitJP: 35,
   tp: { TP1: 'Menerapkan cara melindungi data pribadi: membuat kata sandi kuat, memakai autentikasi dua faktor, dan memperbarui perangkat lunak.',
         TP2: 'Menjelaskan proses enkripsi dan dekripsi, lalu memakai Caesar\'s Cipher untuk mengirim dan membuka pesan rahasia.' },
-  kbc: { cinta: ['Cinta Diri dan Sesama', 'Cinta Ilmu'], dpl: ['Penalaran Kritis', 'Kolaborasi'],
+  kbc: { cinta: ['Cinta Diri dan Sesama Manusia', 'Cinta Ilmu'], dpl: ['Penalaran kritis', 'Kolaborasi'],
     integrasi: 'Allah memerintahkan agar amanat disampaikan kepada yang berhak menerimanya (QS. An-Nisa: 58). Data pribadi dan pesan rahasia adalah amanat: dikunci dengan kata sandi atau enkripsi, dan hanya dibuka oleh yang berhak memegang kuncinya.',
     nilai: { t: 'Teman sekamarmu lupa keluar dari akunnya di komputer lab. Apa yang kamu lakukan?', contoh: 'Aku tidak membuka isinya. Aku mengeluarkan (log out) akunnya, lalu memberi tahu dia agar mengganti kata sandi bila perlu.' } }
 };

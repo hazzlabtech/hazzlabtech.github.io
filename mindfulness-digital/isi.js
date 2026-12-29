@@ -15,7 +15,7 @@ const CONFIG = {
   id: 'mindfulness-digital', singkat: 'Mindfulness Digital', pertemuan: 2, jp: 2, menitJP: 35,
   tp: { TP1: 'Mengenali konten positif dan dampak perilaku digital, lalu mengevaluasi perilaku digital diri sendiri dan lingkungan.',
         TP2: 'Menerapkan sikap mindfulness untuk melindungi data privat dan menjaga kesehatan mental saat memakai teknologi.' },
-  kbc: { cinta: ['Cinta Diri dan Sesama', 'Cinta Allah dan Rasul-Nya'], dpl: ['Kewargaan', 'Kesehatan'],
+  kbc: { cinta: ['Cinta Diri dan Sesama Manusia', 'Cinta Allah Swt. dan Rasul-Nya'], dpl: ['Kewargaan', 'Kesehatan'],
     integrasi: 'Allah melarang suatu kaum mengolok-olok kaum yang lain dan saling mencela (QS. Al-Hujurat: 11). Larangan itu juga berlaku di kolom komentar. Sebelum menulis atau membagikan sesuatu, berhenti sejenak dan tanyakan: apakah ini bermanfaat dan tidak menyakiti?',
     nilai: { t: 'Ada video teman sekelas yang terjatuh. Teman-teman mengajakmu membagikannya ke grup karena lucu. Apa yang kamu lakukan?', contoh: 'Aku tidak ikut membagikan. Video itu bisa membuatnya malu. Aku mengajak teman-teman menghapusnya dan menanyakan keadaannya.' } }
 };

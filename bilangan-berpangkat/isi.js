@@ -14,7 +14,7 @@ const CONFIG = {
   guru: 'Pak Hazz', sekolah: 'MTs An-Nawawi 01 Berjan', jenjang: 'smp',
   id: 'bilangan-berpangkat', singkat: 'Bilangan Berpangkat', pertemuan: 4, jp: 2, menitJP: 35,
   tp: { TP1: 'Menjelaskan arti bilangan berpangkat dan memakai sifat perkalian, pembagian, dan perpangkatan bilangan berpangkat.', TP2: 'Menentukan nilai bilangan berpangkat nol, berpangkat negatif, dan pecahan berpangkat.', TP3: 'Mengubah pangkat pecahan ke bentuk akar, menyederhanakan, dan mengoperasikan bentuk akar.', TP4: 'Merasionalkan penyebut bentuk akar dan menuliskan bilangan sangat besar atau sangat kecil dalam bentuk baku.' },
-  kbc: { cinta: ['Cinta Allah dan Rasul-Nya', 'Cinta Ilmu'], dpl: ['Penalaran kritis', 'Komunikasi'],
+  kbc: { cinta: ['Cinta Allah Swt. dan Rasul-Nya', 'Cinta Ilmu'], dpl: ['Penalaran kritis', 'Komunikasi'],
     integrasi: 'Jarak benda langit yang sangat jauh dan sel tubuh yang sangat kecil ditulis dengan bentuk baku; semuanya tanda kebesaran Allah bagi orang yang berpikir (QS. Ali \'Imran: 190). Kabar berantai menyebar berlipat seperti bilangan berpangkat, sehingga santri perlu memeriksa kebenaran kabar sebelum meneruskannya (tabayyun, QS. Al-Hujurat: 6).',
     nilai: { t: 'Kabar bohong diteruskan setiap orang ke 3 orang baru setiap jam. Berapa orang yang baru menerima pada jam kelima? Apa sikapmu?', contoh: 'Pada jam kelima saja 3⁵ = 243 orang. Karena menyebar berlipat, aku memeriksa kebenaran kabar dulu sebelum meneruskannya.' } }
 };

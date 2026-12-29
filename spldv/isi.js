@@ -14,7 +14,7 @@ const CONFIG = {
   guru: 'Pak Hazz', sekolah: 'MTs An-Nawawi 01 Berjan', jenjang: 'smp',
   id: 'spldv', singkat: 'SPLDV', pertemuan: 4, jp: 2, menitJP: 35,
   tp: { TP1: 'Menentukan penyelesaian persamaan linear dua variabel dan menggambar grafiknya.', TP2: 'Menyelesaikan sistem persamaan linear dua variabel dengan metode grafik, substitusi, dan eliminasi.', TP3: 'Memodelkan masalah sehari-hari dengan sistem persamaan linear dua variabel dan menyelesaikannya.' },
-  kbc: { cinta: ['Cinta Ilmu', 'Cinta Diri dan Sesama'], dpl: ['Penalaran kritis', 'Kemandirian'],
+  kbc: { cinta: ['Cinta Ilmu', 'Cinta Diri dan Sesama Manusia'], dpl: ['Penalaran kritis', 'Kemandirian'],
     integrasi: 'Jual beli di koperasi santri memakai nota sebagai bukti yang jujur. Al-Qur\'an mengecam orang yang curang dalam takaran dan timbangan (QS. Al-Mutaffifin: 1–3). Dengan SPLDV, santri dapat memeriksa apakah harga di nota masuk akal dan menjaga amanah saat bertugas di koperasi.',
     nilai: { t: 'Kamu bertugas di koperasi dan menemukan harga di dua nota tidak cocok satu sama lain. Apa yang kamu lakukan?', contoh: 'Menghitung ulang dengan SPLDV, memberi tahu pengurus, dan mengembalikan kelebihan uang kepada pembeli.' } }
 };

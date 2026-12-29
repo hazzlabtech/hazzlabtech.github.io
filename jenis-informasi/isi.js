@@ -17,7 +17,7 @@ const CONFIG = {
   id: 'jenis-informasi', singkat: 'Jenis Informasi', pertemuan: 1, jp: 2, menitJP: 35,
   tp: { TP1: 'Membedakan informasi publik dan informasi privat, serta menggolongkan data pribadi umum dan spesifik menurut UU Nomor 27 Tahun 2022.',
         TP2: 'Menganalisis kasus kebocoran data pribadi: data yang bocor, dampaknya, penanganannya, dan cara mencegahnya.' },
-  kbc: { cinta: ['Cinta Diri dan Sesama', 'Cinta Allah dan Rasul'], dpl: ['Kewargaan', 'Penalaran Kritis'],
+  kbc: { cinta: ['Cinta Diri dan Sesama Manusia', 'Cinta Allah Swt. dan Rasul-Nya'], dpl: ['Kewargaan', 'Penalaran kritis'],
     integrasi: 'Allah melarang memasuki rumah orang lain sebelum meminta izin dan memberi salam (QS. An-Nur: 27). Data pribadi seseorang ibarat rumahnya: tidak dibuka, dilihat, atau disebarkan tanpa izin pemiliknya.',
     nilai: { t: 'Temanmu mengirim foto kartu keluarga milik santri lain ke grup sebagai candaan. Apa yang kamu lakukan?', contoh: 'Aku tidak ikut menyebarkan, meminta temanku menghapusnya, dan memberi tahu ustaz bila perlu. Data orang lain adalah amanah, bukan bahan candaan.' } }
 };

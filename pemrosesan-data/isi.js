@@ -16,7 +16,7 @@ const CONFIG = {
   id: 'pemrosesan-data', singkat: 'Pemrosesan Data', pertemuan: 2, jp: 2, menitJP: 35,
   tp: { TP1: 'Menjelaskan tahapan pemrosesan data pada komputer (input, proses, output, penyimpanan), lalu mengenali permasalahan dasar komputer dan memilih solusi praktisnya.',
         TP2: 'Menganalisis dampak penggunaan teknologi di bidang pendidikan, lingkungan, kesehatan, dan ekonomi, lalu menyusun solusi penggunaan yang bijak.' },
-  kbc: { cinta: ['Cinta Diri dan Sesama', 'Cinta Lingkungan'], dpl: ['Kemandirian', 'Kesehatan'],
+  kbc: { cinta: ['Cinta Diri dan Sesama Manusia', 'Cinta Lingkungan'], dpl: ['Kemandirian', 'Kesehatan'],
     integrasi: 'Allah berfirman: "Makan dan minumlah, dan janganlah berlebih-lebihan" (QS. Al-A\'raf: 31). Sikap tidak berlebihan juga berlaku untuk gawai: waktu layar, listrik, dan uang jajan dipakai secukupnya.',
     nilai: { t: 'Saat libur, temanmu mengajak main gim daring sampai larut malam setiap hari. Apa yang kamu lakukan?', contoh: 'Aku ikut sebentar, lalu pamit karena sudah waktunya tidur. Aku juga mengajaknya main bola sore hari supaya tetap bermain bersama tanpa begadang.' } }
 };

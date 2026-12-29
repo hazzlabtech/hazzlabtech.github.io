@@ -13,7 +13,7 @@ const CONFIG = {
   guru: 'Pak Hazz', sekolah: 'MTs An-Nawawi 01 Berjan', jenjang: 'smp',
   id: 'peluang', singkat: 'Peluang', pertemuan: 4, jp: 2, menitJP: 35,
   tp: { TP1: 'Menentukan ruang sampel dan peluang teoretis suatu kejadian, termasuk rentang nilai peluang.', TP2: 'Menentukan frekuensi relatif (peluang empiris) dan menjelaskan hubungannya dengan peluang teoretis.', TP3: 'Menentukan frekuensi harapan suatu kejadian dan memakainya dalam masalah.', TP4: 'Membedakan populasi dan sampel, serta menilai apakah cara memilih sampel menghasilkan sampel yang acak dan representatif.' },
-  kbc: { cinta: ['Cinta Ilmu', 'Cinta Diri dan Sesama'], dpl: ['Penalaran kritis', 'Kewargaan'],
+  kbc: { cinta: ['Cinta Ilmu', 'Cinta Diri dan Sesama Manusia'], dpl: ['Penalaran kritis', 'Kewargaan'],
     integrasi: 'Islam mengharamkan judi (maisir), seperti disebut dalam QS. Al-Ma\'idah: 90. Ilmu peluang menunjukkan bahwa permainan untung-untungan berbayar dirancang agar pemain rugi dalam jangka panjang. Ilmu sampel melatih santri jujur dan kritis saat membaca atau membuat survei.',
     nilai: { t: 'Seorang teman mengajakmu ikut undian berbayar dengan hadiah besar. Apa yang kamu pikirkan dengan ilmu peluang?', contoh: 'Peluang menangnya sangat kecil, sedangkan uangnya pasti keluar. Itu untung-untungan (maisir) yang dilarang, jadi aku menolak.' } }
 };

@@ -18,7 +18,7 @@ const CONFIG = {
   id: 'jaringan-nirkabel', singkat: 'Jaringan Nirkabel', pertemuan: 1, jp: 2, menitJP: 35,
   tp: { TP1: 'Membedakan jenis jaringan nirkabel (Wi-Fi, Bluetooth, inframerah, NFC) dan menjelaskan dampaknya bila keamanan jaringan diabaikan.',
         TP2: 'Menganalisis risiko memakai jaringan nirkabel di ruang publik dan menentukan cara melindungi data saat memakainya.' },
-  kbc: { cinta: ['Cinta Diri dan Sesama', 'Cinta Ilmu'], dpl: ['Penalaran Kritis', 'Komunikasi'],
+  kbc: { cinta: ['Cinta Diri dan Sesama Manusia', 'Cinta Ilmu'], dpl: ['Penalaran kritis', 'Komunikasi'],
     integrasi: 'Allah melarang tajassus, yaitu memata-matai dan mencari-cari keburukan orang lain (QS. Al-Hujurat: 12). Menyadap data orang lain di Wi-Fi publik termasuk memata-matai. Menjaga data sendiri agar tidak disadap juga bagian dari menjaga amanah.',
     nilai: { t: 'Temanmu tahu kata sandi Wi-Fi sebuah warung, lalu mengajakmu memakainya diam-diam. Apa yang kamu lakukan?', contoh: 'Aku meminta izin pemilik warung dulu. Memakai Wi-Fi orang tanpa izin sama dengan memakai barangnya tanpa izin, dan membuat internet pemiliknya melambat.' } }
 };

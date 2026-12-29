@@ -12,7 +12,7 @@ const CONFIG = {
   guru: 'Pak Hazz', sekolah: 'MTs An-Nawawi 01 Berjan', jenjang: 'smp',
   id: 'ptlsv', singkat: 'PtLSV', pertemuan: 3, jp: 2, menitJP: 35,
   tp: { TP1: 'Membuat model pertidaksamaan linear satu variabel dari kalimat dan menyajikan himpunan penyelesaiannya pada garis bilangan.', TP2: 'Menyelesaikan pertidaksamaan linear satu variabel dengan sifat-sifat pertidaksamaan.', TP3: 'Menyelesaikan masalah sehari-hari yang berkaitan dengan pertidaksamaan linear satu variabel.' },
-  kbc: { cinta: ['Cinta Allah dan Rasul-Nya', 'Cinta Diri dan Sesama'], dpl: ['Penalaran kritis', 'Kemandirian'],
+  kbc: { cinta: ['Cinta Allah Swt. dan Rasul-Nya', 'Cinta Diri dan Sesama Manusia'], dpl: ['Penalaran kritis', 'Kemandirian'],
     integrasi: 'Orang yang dicintai Allah membelanjakan hartanya tidak berlebihan dan tidak kikir, tetapi di tengah-tengahnya (QS. Al-Furqan: 67). Batas belanja seperti "paling banyak Rp30.000" adalah pertidaksamaan. Santri yang mengatur uang saku dengan batas yang jelas sedang belajar hidup secukupnya.',
     nilai: { t: 'Uang sakumu Rp50.000 seminggu. Kamu ingin membeli kitab Rp18.000 dan menyisakan paling sedikit Rp20.000 untuk kebutuhan lain. Berapa paling banyak uang untuk jajan? Apa sikapmu?', contoh: '18.000 + j ≤ 50.000 − 20.000, jadi j ≤ 12.000. Aku jajan secukupnya, tidak berlebihan, seperti pesan QS. Al-Furqan: 67.' } }
 };

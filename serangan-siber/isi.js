@@ -16,7 +16,7 @@ const CONFIG = {
   id: 'serangan-siber', singkat: 'Serangan Siber', pertemuan: 2, jp: 2, menitJP: 35,
   tp: { TP1: 'Menjelaskan jenis malware (virus, worm, ransomware, trojan horse, backdoor, spyware) dan dampaknya, serta cara mencegah dan menanganinya dengan antivirus, firewall, dan backup.',
         TP2: 'Mengenali serangan phishing, DDoS, man in the middle, dan serangan kata sandi, lalu menentukan cara menghadapinya.' },
-  kbc: { cinta: ['Cinta Diri dan Sesama', 'Cinta Ilmu'], dpl: ['Penalaran Kritis', 'Kewargaan'],
+  kbc: { cinta: ['Cinta Diri dan Sesama Manusia', 'Cinta Ilmu'], dpl: ['Penalaran kritis', 'Kewargaan'],
     integrasi: 'Allah memerintahkan agar setiap berita dari orang yang tidak jelas diperiksa dulu kebenarannya (QS. Al-Hujurat: 6). Sikap tabayun ini juga melindungi kita dari pesan phishing: jangan langsung percaya, periksa dulu.',
     nilai: { t: 'Kamu tahu cara menebak kata sandi teman sekamar. Apa yang kamu lakukan?', contoh: 'Aku tidak mencobanya, karena masuk ke akun orang lain tanpa izin sama dengan masuk rumah tanpa izin. Aku justru mengingatkannya untuk mengganti kata sandi yang lebih kuat.' } }
 };
