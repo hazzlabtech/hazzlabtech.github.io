@@ -460,4 +460,15 @@ const MATERI = [
       { tp: 1, sesudah: 8, t: 'Bagaimana tahu Wi-Fi yang resmi di tempat umum?', j: 'Tanyakan ke petugas' }
     ]
   },
+  {
+    id: 'perlindungan-data', mapel: 'Informatika', tingkat: 'IX', judul: 'Perlindungan Data Pribadi', url: 'perlindungan-data/index.html',
+    ringkas: 'Satu kata sandi ditebak, tetapi akun yang memakai 2FA selamat. Kata sandi kuat dengan alat cek offline, 2FA dan MFA, update software, lalu enkripsi, Caesar\'s Cipher dengan pita abjad, dan lomba pesan rahasia. Dua pertemuan: di kelas, lalu di lab.',
+    tp: ['Kata sandi kuat, autentikasi dua faktor, dan update software', 'Enkripsi, dekripsi, dan Caesar\'s Cipher'],
+    soal: [
+      { tp: 0, sesudah: 6, t: 'Mengapa Ab1! termasuk lemah?', j: 'Terlalu pendek, kurang dari 12 karakter' },
+      { tp: 0, sesudah: 8, t: 'Bolehkah kode OTP diberikan ke petugas yang menelepon?', j: 'Tidak boleh, kepada siapa pun' },
+      { tp: 1, sesudah: 16, t: 'Apa nama pesan yang sudah diacak?', j: 'Ciphertext' },
+      { tp: 1, sesudah: 18, t: 'Pesan dienkripsi maju 4. Dibuka dengan apa?', j: 'Geser mundur 4' }
+    ]
+  },
 ];
