@@ -16,8 +16,8 @@
 @font-face{font-family:Bricolage;src:url(font-judul.woff2) format("woff2");font-weight:200 800;font-display:swap}
 @font-face{font-family:Lexend;src:url(font-isi.woff2) format("woff2");font-weight:100 900;font-display:swap}
 :root{color-scheme:light dark;--papan:#0b4f4a;--papan2:#0f625c;--kapur:#effaf6;--kapur2:#b9d9d2;--kuning:#ffc145;
-  --dasar:#fff;--tinta:#10302d;--redup:#4b6864;--garis:#c9dcd8;--aksen:#0b6a62;--tepi:clamp(20px,5vw,80px)}
-@media(prefers-color-scheme:dark){:root{--dasar:#0d1f1d;--tinta:#e7f3f0;--redup:#a3bdb8;--garis:#29443f;--aksen:#74d3c6}}
+  --dasar:#fff;--tinta:#10302d;--redup:#4b6864;--garis:#c9dcd8;--aksen:#0b6a62;--sorot:#e6f2f0;--sorot2:#7fb5ae;--tepi:clamp(20px,5vw,80px)}
+@media(prefers-color-scheme:dark){:root{--dasar:#0d1f1d;--tinta:#e7f3f0;--redup:#a3bdb8;--garis:#29443f;--aksen:#74d3c6;--sorot:#17332f;--sorot2:#3f7d74}}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.bayangan{transition:none!important}}
 body{margin:0;background:var(--dasar);color:var(--tinta);font:400 1.0625rem/1.65 Lexend,"Segoe UI",system-ui,sans-serif}
@@ -52,7 +52,7 @@ section.lebar{padding:clamp(56px,8vw,112px) var(--tepi)}h2{font-size:clamp(2rem,
 .tab-mapel{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:clamp(24px,3vw,40px);border-bottom:2px solid var(--garis)}
 .tab-mapel button{background:none;border:0;border-bottom:4px solid transparent;margin-bottom:-2px;padding:.85em .4em .7em;color:var(--redup);font:600 clamp(.82rem,3.4vw,1.3rem)/1.25 Lexend,sans-serif;cursor:pointer;text-align:center;white-space:nowrap}
 .tab-mapel button small{display:block;font-size:.72em;font-weight:400;margin-top:.15em}
-.tab-mapel button:hover{color:var(--kapur)}.tab-mapel button[aria-selected=true]{color:var(--aksen);border-bottom-color:var(--aksen)}
+.tab-mapel button:hover{color:var(--aksen);background:var(--sorot);border-bottom-color:var(--sorot2)}.tab-mapel button[aria-selected=true]{color:var(--aksen);border-bottom-color:var(--aksen)}
 .tab-mapel button:focus-visible{outline:3px solid var(--aksen);outline-offset:-3px}
 .panel-m ul{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,290px),1fr));gap:26px clamp(24px,3vw,44px);padding:clamp(24px,3vw,36px) 0}
 .panel-m li{border-top:1px solid var(--garis);padding-top:14px}
