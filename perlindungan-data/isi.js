@@ -15,7 +15,7 @@
    ===================================================================== */
 const CONFIG = {
   judul: 'Perlindungan Data Pribadi', mapel: 'Informatika', kelas: 'IX', fase: 'D',
-  guru: 'Pak Hazz', sekolah: 'MTs An-Nawawi 01 Berjan', jenjang: 'smp',
+  guru: 'Pak Hazz', sekolah: 'MTs An-Nawawi 01 Berjan', jenjang: 'mts',
   id: 'perlindungan-data', singkat: 'Perlindungan Data', pertemuan: 2, jp: 2, menitJP: 35,
   tp: { TP1: 'Menerapkan cara melindungi data pribadi: membuat kata sandi kuat, memakai autentikasi dua faktor, dan memperbarui perangkat lunak.',
         TP2: 'Menjelaskan proses enkripsi dan dekripsi, lalu memakai Caesar\'s Cipher untuk mengirim dan membuka pesan rahasia.' },

@@ -10,7 +10,7 @@
    ===================================================================== */
 const CONFIG = {
   judul: 'Bangun Ruang Sisi Datar', mapel: 'Matematika', kelas: 'IX', fase: 'D',
-  guru: 'Pak Hazz', sekolah: 'MTs An-Nawawi 01 Berjan', jenjang: 'smp',
+  guru: 'Pak Hazz', sekolah: 'MTs An-Nawawi 01 Berjan', jenjang: 'mts',
   id: 'ruang-datar', singkat: 'Ruang datar', pertemuan: 4, jp: 2, menitJP: 35,
   tp: { TP1: 'Mengidentifikasi jenis bangun ruang sisi datar beserta unsur dan jaring-jaringnya.', TP2: 'Menentukan luas permukaan kubus, balok, prisma, dan limas serta memakainya dalam masalah.', TP3: 'Menentukan volume kubus, balok, prisma, dan limas, termasuk pengaruh perubahan skala, serta memakainya dalam masalah.' },
   kbc: { cinta: ['Cinta Lingkungan', 'Cinta Ilmu'], dpl: ['Penalaran kritis', 'Kreativitas'],

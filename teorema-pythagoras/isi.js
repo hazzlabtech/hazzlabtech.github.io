@@ -10,7 +10,7 @@
    ===================================================================== */
 const CONFIG = {
   judul: 'Teorema Pythagoras', mapel: 'Matematika', kelas: 'VIII', fase: 'D',
-  guru: 'Pak Hazz', sekolah: 'MTs An-Nawawi 01 Berjan', jenjang: 'smp',
+  guru: 'Pak Hazz', sekolah: 'MTs An-Nawawi 01 Berjan', jenjang: 'mts',
   id: 'teorema-pythagoras', singkat: 'Pythagoras', pertemuan: 4, jp: 2, menitJP: 35,
   tp: { TP1: 'Menjelaskan Teorema Pythagoras dan memakainya untuk menghitung panjang sisi segitiga siku-siku.', TP2: 'Menentukan jenis segitiga dengan kebalikan Teorema Pythagoras dan mengenali tripel Pythagoras.', TP3: 'Menentukan panjang sisi segitiga siku-siku istimewa (45°-45°-90° dan 30°-60°-90°).', TP4: 'Menyelesaikan masalah sehari-hari dengan Teorema Pythagoras.' },
   kbc: { cinta: ['Cinta Allah Swt. dan Rasul-Nya', 'Cinta Ilmu'], dpl: ['Penalaran kritis', 'Kemandirian'],

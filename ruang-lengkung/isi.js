@@ -10,7 +10,7 @@
    ===================================================================== */
 const CONFIG = {
   judul: 'Bangun Ruang Sisi Lengkung', mapel: 'Matematika', kelas: 'IX', fase: 'D',
-  guru: 'Pak Hazz', sekolah: 'MTs An-Nawawi 01 Berjan', jenjang: 'smp',
+  guru: 'Pak Hazz', sekolah: 'MTs An-Nawawi 01 Berjan', jenjang: 'mts',
   id: 'ruang-lengkung', singkat: 'Ruang lengkung', pertemuan: 4, jp: 2, menitJP: 35,
   tp: { TP1: 'Menentukan unsur, jaring-jaring, luas permukaan, dan volume tabung serta memakainya dalam masalah.', TP2: 'Menentukan garis pelukis, luas permukaan, dan volume kerucut serta memakainya dalam masalah.', TP3: 'Menentukan luas permukaan dan volume bola serta bangun gabungan, dan memakainya dalam masalah.' },
   kbc: { cinta: ['Cinta Lingkungan', 'Cinta Allah Swt. dan Rasul-Nya'], dpl: ['Penalaran kritis', 'Kemandirian'],

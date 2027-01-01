@@ -9,7 +9,7 @@
    ===================================================================== */
 const CONFIG = {
   judul: 'Fungsi', mapel: 'Matematika', kelas: 'VIII', fase: 'D',
-  guru: 'Pak Hazz', sekolah: 'MTs An-Nawawi 01 Berjan', jenjang: 'smp',
+  guru: 'Pak Hazz', sekolah: 'MTs An-Nawawi 01 Berjan', jenjang: 'mts',
   id: 'fungsi', singkat: 'Fungsi', pertemuan: 4, jp: 2, menitJP: 35, positif: true,
   tp: { TP1: 'Menjelaskan fungsi sebagai relasi khusus dan membedakan fungsi dengan bukan fungsi.', TP2: 'Menentukan domain, kodomain, range, dan banyak fungsi yang mungkin dari dua himpunan.', TP3: 'Menyajikan fungsi dengan diagram panah, himpunan pasangan, rumus, tabel, dan grafik.' },
   kbc: { cinta: ['Cinta Ilmu', 'Cinta Tanah Air'], dpl: ['Penalaran kritis', 'Kewargaan'],

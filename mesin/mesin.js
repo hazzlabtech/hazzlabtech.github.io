@@ -46,7 +46,7 @@ document.body.insertAdjacentHTML('afterbegin', `
   <div class="tabs" role="tablist"><button class="chip" role="tab" data-tab="alat" aria-selected="true">Alat kelas</button><button class="chip" role="tab" data-tab="cat" aria-selected="false">Catatan slide</button><button class="chip" role="tab" data-tab="wkt" aria-selected="false">Rencana waktu</button><button class="chip" role="tab" data-tab="pkt" aria-selected="false">Generator paket soal</button></div>
   <section data-p="alat" style="display:grid;gap:12px">
     <label><input type="checkbox" id="o-kunci"> <b>Tampilkan kunci jawaban.</b> <span class="soft">Matikan sebelum siswa mengerjakan.</span></label>
-    <label>Tampilan jenjang <select id="o-jenjang"><option value="sd">SD</option><option value="smp">SMP</option><option value="sma">SMA/SMK</option></select></label>
+    <label>Tampilan jenjang <select id="o-jenjang"><option value="sd">SD</option><option value="mts">MTs</option><option value="sma">SMA/SMK</option></select></label>
     <div class="aksi" id="w-lkpd" hidden><button class="btn" id="b-lkpd">Cetak LKPD</button><span class="soft">Pilih kertas A4. Kunci tidak ikut tercetak.</span></div>
     <div class="aksi"><button class="btn" id="b-ke-alat">Undian, regu, dan waktu</button><a class="btn o" href="../kartu.html" target="_blank" rel="noopener" style="text-decoration:none">Cetak kartu A-B-C-D</a></div>
     <div class="kartu"><h3>⏱ Jam pelajaran</h3>

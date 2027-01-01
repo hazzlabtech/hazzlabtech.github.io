@@ -10,7 +10,7 @@
    ===================================================================== */
 const CONFIG = {
   judul: 'Struktur Data Graph', mapel: 'Informatika', kelas: 'IX', fase: 'D',
-  guru: 'Pak Hazz', sekolah: 'MTs An-Nawawi 01 Berjan', jenjang: 'smp',
+  guru: 'Pak Hazz', sekolah: 'MTs An-Nawawi 01 Berjan', jenjang: 'mts',
   id: 'struktur-graph', singkat: 'Struktur Data Graph', pertemuan: 2, jp: 2, menitJP: 35,
   tp: { TP1: 'Menjelaskan struktur data graph (simpul, ruas, graph berarah, graph berbobot) dan membedakannya dengan tree.', TP2: 'Menelusuri dan menyusun graph untuk menyelesaikan masalah rute, jangkauan, dan aturan perubahan.' },
   kbc: { cinta: ['Cinta Diri dan Sesama Manusia', 'Cinta Lingkungan'], dpl: ['Penalaran kritis', 'Kolaborasi'],

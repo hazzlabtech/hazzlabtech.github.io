@@ -11,7 +11,7 @@
    ===================================================================== */
 const CONFIG = {
   judul: 'Pemusatan Data', mapel: 'Matematika', kelas: 'VIII', fase: 'D',
-  guru: 'Pak Hazz', sekolah: 'MTs An-Nawawi 01 Berjan', jenjang: 'smp',
+  guru: 'Pak Hazz', sekolah: 'MTs An-Nawawi 01 Berjan', jenjang: 'mts',
   id: 'pemusatan-data', singkat: 'Pemusatan data', pertemuan: 4, jp: 2, menitJP: 35, positif: true,
   tp: { TP1: 'Menentukan modus data tunggal, tabel frekuensi, dan diagram.', TP2: 'Menentukan median data ganjil, genap, dan tabel frekuensi.', TP3: 'Menentukan rata-rata data tunggal dan tabel frekuensi serta memaknainya sebagai titik seimbang.', TP4: 'Memilih ukuran pemusatan yang tepat dan menyelesaikan masalah sehari-hari yang berkaitan dengan rata-rata.' },
   kbc: { cinta: ['Cinta Lingkungan', 'Cinta Diri dan Sesama Manusia'], dpl: ['Penalaran kritis', 'Kolaborasi'],

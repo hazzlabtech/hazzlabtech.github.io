@@ -14,7 +14,7 @@
    ===================================================================== */
 const CONFIG = {
   judul: 'Keamanan Jaringan Nirkabel', mapel: 'Informatika', kelas: 'IX', fase: 'D',
-  guru: 'Pak Hazz', sekolah: 'MTs An-Nawawi 01 Berjan', jenjang: 'smp',
+  guru: 'Pak Hazz', sekolah: 'MTs An-Nawawi 01 Berjan', jenjang: 'mts',
   id: 'jaringan-nirkabel', singkat: 'Jaringan Nirkabel', pertemuan: 1, jp: 2, menitJP: 35,
   tp: { TP1: 'Membedakan jenis jaringan nirkabel (Wi-Fi, Bluetooth, inframerah, NFC) dan menjelaskan dampaknya bila keamanan jaringan diabaikan.',
         TP2: 'Menganalisis risiko memakai jaringan nirkabel di ruang publik dan menentukan cara melindungi data saat memakainya.' },

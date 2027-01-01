@@ -10,7 +10,7 @@
    ===================================================================== */
 const CONFIG = {
   judul: 'Dilatasi (Perkalian)', mapel: 'Matematika', kelas: 'IX', fase: 'D',
-  guru: 'Pak Hazz', sekolah: 'MTs An-Nawawi 01 Berjan', jenjang: 'smp',
+  guru: 'Pak Hazz', sekolah: 'MTs An-Nawawi 01 Berjan', jenjang: 'mts',
   id: 'dilatasi', singkat: 'Dilatasi', pertemuan: 2, jp: 2, menitJP: 35,
   tp: { TP1: 'Menentukan koordinat bayangan titik dan bangun datar hasil dilatasi dengan pusat O(0, 0) dan faktor skala positif, serta menjelaskan arti diperbesar dan diperkecil.', TP2: 'Menentukan bayangan hasil dilatasi dengan faktor skala negatif dan menjelaskan sifat dilatasi, termasuk perubahan panjang dan luas.', TP3: 'Menyelesaikan masalah yang berkaitan dengan dilatasi, termasuk menentukan faktor skala dari titik dan bayangannya.' },
   kbc: { cinta: ['Cinta Tanah Air', 'Cinta Diri dan Sesama Manusia'], dpl: ['Penalaran kritis', 'Komunikasi'],

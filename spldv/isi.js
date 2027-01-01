@@ -11,7 +11,7 @@
    ===================================================================== */
 const CONFIG = {
   judul: 'Sistem Persamaan Linear Dua Variabel', mapel: 'Matematika', kelas: 'IX', fase: 'D',
-  guru: 'Pak Hazz', sekolah: 'MTs An-Nawawi 01 Berjan', jenjang: 'smp',
+  guru: 'Pak Hazz', sekolah: 'MTs An-Nawawi 01 Berjan', jenjang: 'mts',
   id: 'spldv', singkat: 'SPLDV', pertemuan: 4, jp: 2, menitJP: 35,
   tp: { TP1: 'Menentukan penyelesaian persamaan linear dua variabel dan menggambar grafiknya.', TP2: 'Menyelesaikan sistem persamaan linear dua variabel dengan metode grafik, substitusi, dan eliminasi.', TP3: 'Memodelkan masalah sehari-hari dengan sistem persamaan linear dua variabel dan menyelesaikannya.' },
   kbc: { cinta: ['Cinta Ilmu', 'Cinta Diri dan Sesama Manusia'], dpl: ['Penalaran kritis', 'Kemandirian'],

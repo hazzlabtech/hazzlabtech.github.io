@@ -11,7 +11,7 @@
    ===================================================================== */
 const CONFIG = {
   judul: 'Pemrograman Visual Blok dan Tekstual', mapel: 'Informatika', kelas: 'IX', fase: 'D',
-  guru: 'Pak Hazz', sekolah: 'MTs An-Nawawi 01 Berjan', jenjang: 'smp',
+  guru: 'Pak Hazz', sekolah: 'MTs An-Nawawi 01 Berjan', jenjang: 'mts',
   id: 'blok-tekstual', singkat: 'Blok dan Tekstual', pertemuan: 3, jp: 2, menitJP: 35,
   tp: { TP1: 'Membandingkan pemrograman visual blok dan tekstual, lalu menerjemahkan konsep keluaran, masukan, variabel, percabangan, perulangan, dan modul dari blok ke kode Python.',
         TP2: 'Menelusuri flowchart dan pseudocode, lalu mentranslasikannya ke kode program visual blok dan kode Python.' },

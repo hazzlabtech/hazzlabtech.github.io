@@ -9,7 +9,7 @@
    ===================================================================== */
 const CONFIG = {
   judul: 'Penyebaran Data', mapel: 'Matematika', kelas: 'VIII', fase: 'D',
-  guru: 'Pak Hazz', sekolah: 'MTs An-Nawawi 01 Berjan', jenjang: 'smp',
+  guru: 'Pak Hazz', sekolah: 'MTs An-Nawawi 01 Berjan', jenjang: 'mts',
   id: 'penyebaran-data', singkat: 'Penyebaran data', pertemuan: 3, jp: 2, menitJP: 35, positif: true,
   tp: { TP1: 'Menentukan jangkauan data dan memaknainya sebagai ukuran penyebaran.', TP2: 'Menentukan kuartil bawah, tengah, dan atas dari data tunggal dan tabel frekuensi.', TP3: 'Menentukan jangkauan kuartil dan simpangan kuartil, lalu membandingkan dua kelompok data dengan ukuran pemusatan dan penyebaran.' },
   kbc: { cinta: ['Cinta Tanah Air', 'Cinta Diri dan Sesama Manusia'], dpl: ['Penalaran kritis', 'Kewargaan'],

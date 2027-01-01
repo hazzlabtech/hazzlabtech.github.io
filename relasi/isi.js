@@ -9,7 +9,7 @@
    ===================================================================== */
 const CONFIG = {
   judul: 'Relasi', mapel: 'Matematika', kelas: 'VIII', fase: 'D',
-  guru: 'Pak Hazz', sekolah: 'MTs An-Nawawi 01 Berjan', jenjang: 'smp',
+  guru: 'Pak Hazz', sekolah: 'MTs An-Nawawi 01 Berjan', jenjang: 'mts',
   id: 'relasi', singkat: 'Relasi', pertemuan: 5, jp: 2, menitJP: 35, positif: true,   // positif: semua jawaban hitungan > 0
   tp: { TP1: 'Menjelaskan relasi antara dua himpunan dan memberi contohnya.', TP2: 'Menyajikan relasi dengan diagram panah, himpunan pasangan berurutan, dan diagram Cartesius.', TP3: 'Menyelesaikan masalah sehari-hari dengan relasi.' },
   kbc: { cinta: ['Cinta Diri dan Sesama Manusia', 'Cinta Ilmu'], dpl: ['Komunikasi', 'Penalaran kritis'],

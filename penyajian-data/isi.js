@@ -13,7 +13,7 @@
    ===================================================================== */
 const CONFIG = {
   judul: 'Penyajian Data', mapel: 'Informatika', kelas: 'IX', fase: 'D',
-  guru: 'Pak Hazz', sekolah: 'MTs An-Nawawi 01 Berjan', jenjang: 'smp',
+  guru: 'Pak Hazz', sekolah: 'MTs An-Nawawi 01 Berjan', jenjang: 'mts',
   id: 'penyajian-data', singkat: 'Penyajian Data', pertemuan: 3, jp: 2, menitJP: 35,
   tp: { TP1: 'Membedakan jenis dan format data (teks, gambar, audio, video) beserta cirinya, lalu memilih perangkat lunak produktivitas yang sesuai dengan kebutuhan.',
         TP2: 'Mengintegrasikan teks, tabel, rumus, dan grafik dengan pengolah kata, lembar kerja, dan presentasi untuk menyusun surat, laporan, dan presentasi kegiatan.' },

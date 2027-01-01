@@ -13,7 +13,7 @@
    ===================================================================== */
 const CONFIG = {
   judul: 'Jenis Informasi', mapel: 'Informatika', kelas: 'IX', fase: 'D',
-  guru: 'Pak Hazz', sekolah: 'MTs An-Nawawi 01 Berjan', jenjang: 'smp',
+  guru: 'Pak Hazz', sekolah: 'MTs An-Nawawi 01 Berjan', jenjang: 'mts',
   id: 'jenis-informasi', singkat: 'Jenis Informasi', pertemuan: 1, jp: 2, menitJP: 35,
   tp: { TP1: 'Membedakan informasi publik dan informasi privat, serta menggolongkan data pribadi umum dan spesifik menurut UU Nomor 27 Tahun 2022.',
         TP2: 'Menganalisis kasus kebocoran data pribadi: data yang bocor, dampaknya, penanganannya, dan cara mencegahnya.' },

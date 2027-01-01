@@ -7,7 +7,7 @@
 "use strict";
 const CONFIG = {
   judul: 'Contoh: Keliling Persegi Panjang', mapel: 'Matematika', kelas: 'VIII', fase: 'D',
-  guru: 'Pak Hazz', sekolah: 'MTs An-Nawawi 01 Berjan', jenjang: 'smp',
+  guru: 'Pak Hazz', sekolah: 'MTs An-Nawawi 01 Berjan', jenjang: 'mts',
   id: 'contoh', singkat: 'Contoh', pertemuan: 1, jp: 2, menitJP: 35, positif: true,   // id harus sama dengan id di materi.js. positif: hapus bila ada jawaban negatif
   tp: { TP1: 'Menjelaskan arti keliling persegi panjang.', TP2: 'Menghitung keliling persegi panjang.' },
   kbc: { cinta: ['Cinta Lingkungan', 'Cinta Ilmu'], dpl: ['Penalaran kritis', 'Kreativitas'],

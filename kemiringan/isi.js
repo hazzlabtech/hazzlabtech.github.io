@@ -9,7 +9,7 @@
    ===================================================================== */
 const CONFIG = {
   judul: 'Kemiringan Garis (Gradien)', mapel: 'Matematika', kelas: 'VIII', fase: 'D',
-  guru: 'Pak Hazz', sekolah: 'MTs An-Nawawi 01 Berjan', jenjang: 'smp',
+  guru: 'Pak Hazz', sekolah: 'MTs An-Nawawi 01 Berjan', jenjang: 'mts',
   id: 'kemiringan', singkat: 'Kemiringan', pertemuan: 3, jp: 2, menitJP: 35, positif: false,
   tp: { TP1: 'Menjelaskan kemiringan sebagai perbandingan perubahan tegak terhadap perubahan mendatar dan memakainya pada masalah sehari-hari.', TP2: 'Menentukan kemiringan garis dari grafik dan dari dua titik, termasuk garis mendatar dan garis tegak.', TP3: 'Menentukan gradien dari persamaan garis dan memakai syarat garis sejajar dan tegak lurus.' },
   kbc: { cinta: ['Cinta Diri dan Sesama Manusia', 'Cinta Ilmu'], dpl: ['Penalaran kritis', 'Kewargaan'],

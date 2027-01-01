@@ -12,7 +12,7 @@
    ===================================================================== */
 const CONFIG = {
   judul: 'Pemrosesan Data', mapel: 'Informatika', kelas: 'IX', fase: 'D',
-  guru: 'Pak Hazz', sekolah: 'MTs An-Nawawi 01 Berjan', jenjang: 'smp',
+  guru: 'Pak Hazz', sekolah: 'MTs An-Nawawi 01 Berjan', jenjang: 'mts',
   id: 'pemrosesan-data', singkat: 'Pemrosesan Data', pertemuan: 2, jp: 2, menitJP: 35,
   tp: { TP1: 'Menjelaskan tahapan pemrosesan data pada komputer (input, proses, output, penyimpanan), lalu mengenali permasalahan dasar komputer dan memilih solusi praktisnya.',
         TP2: 'Menganalisis dampak penggunaan teknologi di bidang pendidikan, lingkungan, kesehatan, dan ekonomi, lalu menyusun solusi penggunaan yang bijak.' },

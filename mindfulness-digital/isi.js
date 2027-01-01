@@ -11,7 +11,7 @@
    ===================================================================== */
 const CONFIG = {
   judul: 'Mindfulness Dunia Digital', mapel: 'Informatika', kelas: 'IX', fase: 'D',
-  guru: 'Pak Hazz', sekolah: 'MTs An-Nawawi 01 Berjan', jenjang: 'smp',
+  guru: 'Pak Hazz', sekolah: 'MTs An-Nawawi 01 Berjan', jenjang: 'mts',
   id: 'mindfulness-digital', singkat: 'Mindfulness Digital', pertemuan: 2, jp: 2, menitJP: 35,
   tp: { TP1: 'Mengenali konten positif dan dampak perilaku digital, lalu mengevaluasi perilaku digital diri sendiri dan lingkungan.',
         TP2: 'Menerapkan sikap mindfulness untuk melindungi data privat dan menjaga kesehatan mental saat memakai teknologi.' },

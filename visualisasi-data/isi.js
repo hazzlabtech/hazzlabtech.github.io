@@ -11,7 +11,7 @@
    ===================================================================== */
 const CONFIG = {
   judul: 'Analisis Data dengan Visualisasi', mapel: 'Informatika', kelas: 'IX', fase: 'D',
-  guru: 'Pak Hazz', sekolah: 'MTs An-Nawawi 01 Berjan', jenjang: 'smp',
+  guru: 'Pak Hazz', sekolah: 'MTs An-Nawawi 01 Berjan', jenjang: 'mts',
   id: 'visualisasi-data', singkat: 'Visualisasi Data', pertemuan: 2, jp: 2, menitJP: 35,
   tp: { TP1: 'Menjelaskan langkah analisis data, membersihkan data terstruktur, dan mengeksplorasinya dengan fungsi COUNT, MIN, MAX, dan AVERAGE.', TP2: 'Memilih, membaca, dan menggambar diagram yang sesuai dengan tujuan analisis data (batang, batang grup, garis, lingkaran, pencar).' },
   kbc: { cinta: ['Cinta Ilmu', 'Cinta Lingkungan'], dpl: ['Penalaran kritis', 'Komunikasi'],

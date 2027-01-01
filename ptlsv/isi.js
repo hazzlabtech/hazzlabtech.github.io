@@ -9,7 +9,7 @@
    ===================================================================== */
 const CONFIG = {
   judul: 'Pertidaksamaan Linear Satu Variabel', mapel: 'Matematika', kelas: 'VIII', fase: 'D',
-  guru: 'Pak Hazz', sekolah: 'MTs An-Nawawi 01 Berjan', jenjang: 'smp',
+  guru: 'Pak Hazz', sekolah: 'MTs An-Nawawi 01 Berjan', jenjang: 'mts',
   id: 'ptlsv', singkat: 'PtLSV', pertemuan: 3, jp: 2, menitJP: 35,
   tp: { TP1: 'Membuat model pertidaksamaan linear satu variabel dari kalimat dan menyajikan himpunan penyelesaiannya pada garis bilangan.', TP2: 'Menyelesaikan pertidaksamaan linear satu variabel dengan sifat-sifat pertidaksamaan.', TP3: 'Menyelesaikan masalah sehari-hari yang berkaitan dengan pertidaksamaan linear satu variabel.' },
   kbc: { cinta: ['Cinta Allah Swt. dan Rasul-Nya', 'Cinta Diri dan Sesama Manusia'], dpl: ['Penalaran kritis', 'Kemandirian'],
