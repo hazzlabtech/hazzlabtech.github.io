@@ -181,7 +181,7 @@ const SLIDES = [
     catatan: 'J-01 menghubungkan keliling dengan ibadah tawaf; lintasan nyata tidak tepat lingkaran, jadi tekankan kata "anggap". Soal yang tidak terpakai menjadi tugas asrama.' },
 
   { tipe: 'karya', id: 'karya', waktu: 7, n: 'Nambahi', p: 3, label: 'Karya', judul: 'Pilih bentuk karyamu', durasi: 300,
-    soal: 'Tunjukkan pemahamanmu dengan cara yang paling kamu sukai. Kelompok 3 atau 4 santri, cukup setengah halaman buku.',
+    soal: 'Tunjukkan pemahamanmu dengan cara yang paling kamu sukai. Kelompok 3 atau 4 murid, cukup setengah halaman buku.',
     pilihan: [
       { t: '<b>Gambar lingkaran</b> beserta jari-jari, diameter, busur, dan juring, lalu beri nama.', c: 'Diameter melewati pusat. Busur adalah bagian keliling. Juring dibatasi dua jari-jari dan satu busur.' },
       { t: '<b>Satu soal</b> busur atau juring dengan jari-jari 14 cm, lengkap dengan kuncinya.', c: 'Sudut pusat 90°, π = 22/7. Kunci: busur ¼ × 88 = 22 cm, juring ¼ × 616 = 154 cm².' },

@@ -108,7 +108,7 @@ function beranda() {
   ].filter(Boolean));
 }
 
-/* ---------- Halaman kelas (aman dilihat siswa) ---------- */
+/* ---------- Halaman kelas (aman dilihat murid) ---------- */
 function halaman(k) {
   const m = kini(k), p = posisi(k, m);
   const mulai = m && m.url ? h('button', { className: 'btn besar', onclick: () => { location.href = `${m.url}?kelas=${encodeURIComponent(k.id)}#${p ? p.slide : 1}`; } }, p ? 'Lanjutkan materi →' : 'Mulai materi →') : null;

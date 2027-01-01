@@ -14,7 +14,7 @@ const CONFIG = {
   id: 'ruang-datar', singkat: 'Ruang datar', pertemuan: 4, jp: 2, menitJP: 35,
   tp: { TP1: 'Mengidentifikasi jenis bangun ruang sisi datar beserta unsur dan jaring-jaringnya.', TP2: 'Menentukan luas permukaan kubus, balok, prisma, dan limas serta memakainya dalam masalah.', TP3: 'Menentukan volume kubus, balok, prisma, dan limas, termasuk pengaruh perubahan skala, serta memakainya dalam masalah.' },
   kbc: { cinta: ['Cinta Lingkungan', 'Cinta Ilmu'], dpl: ['Penalaran kritis', 'Kreativitas'],
-    integrasi: 'Islam melarang sikap berlebih-lebihan (isrāf), misalnya dalam QS. Al-A\'raf: 31. Dengan menghitung luas permukaan dan volume, santri dapat memilih kemasan yang memuat isi sama dengan bahan lebih sedikit, sehingga sampah kemasan berkurang.',
+    integrasi: 'Islam melarang sikap berlebih-lebihan (isrāf), misalnya dalam QS. Al-A\'raf: 31. Dengan menghitung luas permukaan dan volume, murid dapat memilih kemasan yang memuat isi sama dengan bahan lebih sedikit, sehingga sampah kemasan berkurang.',
     nilai: { t: 'Dua kemasan memuat isi yang sama, tetapi yang satu memakai karton lebih sedikit. Mana yang kamu pilih, dan mengapa?', contoh: 'Kemasan yang hemat karton, karena bahannya lebih sedikit dan sampahnya juga lebih sedikit.' } }
 };
 
@@ -247,7 +247,7 @@ const SLIDES = [
     catatan: 'J-01 mengaitkan dengan KBC: merancang kemasan dari karton bekas tanpa sisa yang terbuang. Soal yang tidak terpakai menjadi tugas asrama.' },
 
   { tipe: 'karya', id: 'karya', waktu: 7, n: 'Nambahi', p: 4, label: 'Karya', judul: 'Pilih bentuk karyamu', durasi: 300,
-    soal: 'Tunjukkan pemahamanmu dengan cara yang paling kamu sukai. Kelompok 3 atau 4 santri, cukup setengah halaman buku.',
+    soal: 'Tunjukkan pemahamanmu dengan cara yang paling kamu sukai. Kelompok 3 atau 4 murid, cukup setengah halaman buku.',
     pilihan: [
       { t: '<b>Jaring-jaring kubus</b> yang bentuknya bukan salib.', c: 'Empat persegi berjajar, satu persegi di atas yang pertama, dan satu di bawah yang keempat.' },
       { t: '<b>Satu soal</b> balok yang volumenya 60 cm³, lengkap dengan kuncinya.', c: 'Balok 5 cm × 4 cm × 3 cm. Volumenya 60 cm³, luas permukaannya 2 × (20 + 15 + 12) = 94 cm².' },

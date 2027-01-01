@@ -83,7 +83,7 @@ const SLIDES = [
     catatan: 'Nomor 3 mengingatkan langkah PLSV yang dipakai lagi hari ini. Nomor 4 menyiapkan perkalian dengan bilangan negatif.' },
 
   { tipe: 'cerita', id: 'cerita2', waktu: 6, n: 'Niteni', p: 2, label: 'Dunia nyata', judul: 'Tanda yang berbalik di papan tulis', adegan: adeganPapan, detik: 60,
-    kisah: ['Ustaz menulis 2 < 5 di papan tulis. Semua santri setuju.', 'Ustaz menambahkan 3 pada kedua ruas: 5 < 8. Tandanya tetap.', 'Lalu kedua ruas dikali −1: −2 dan −5. Santri mulai berdebat.'],
+    kisah: ['Ustaz menulis 2 < 5 di papan tulis. Semua murid setuju.', 'Ustaz menambahkan 3 pada kedua ruas: 5 < 8. Tandanya tetap.', 'Lalu kedua ruas dikali −1: −2 dan −5. Murid mulai berdebat.'],
     tanya: '<b>Mana yang benar: −2 < −5 atau −2 > −5?</b> Mengapa?',
     catatan: 'Biarkan murid berdebat sebentar, lalu tunjuk garis bilangan: −2 di kanan −5, jadi −2 > −5. Eksplorasi berikutnya memeriksa semua operasi.' },
 
@@ -174,7 +174,7 @@ const SLIDES = [
     catatan: 'J-01 dan J-02 diadaptasi dari Soal Latihan 3.3 buku. Soal yang tidak terpakai menjadi tugas asrama.' },
 
   { tipe: 'karya', id: 'karya', waktu: 7, n: 'Nambahi', p: 3, label: 'Karya', judul: 'Pilih bentuk karyamu', durasi: 300,
-    soal: 'Tunjukkan pemahamanmu dengan cara yang paling kamu sukai. Kelompok 3 atau 4 santri, cukup setengah halaman buku.',
+    soal: 'Tunjukkan pemahamanmu dengan cara yang paling kamu sukai. Kelompok 3 atau 4 murid, cukup setengah halaman buku.',
     pilihan: [
       { t: '<b>Poster "Baca tandanya"</b>: dua kalimat, tanda, dan garis bilangannya.', c: 'Paling banyak 5: x ≤ 5, bulatan penuh. Kurang dari 5: x < 5, bulatan kosong.' },
       { t: '<b>Soal cerita belanja</b> dengan pertidaksamaan, lengkap dengan kuncinya.', c: 'Uang Rp20.000, satu buku Rp4.500. Kunci: 4.500x ≤ 20.000, x ≤ 4,44…, jadi paling banyak 4 buku.' },

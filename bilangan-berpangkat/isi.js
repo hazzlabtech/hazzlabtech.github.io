@@ -15,7 +15,7 @@ const CONFIG = {
   id: 'bilangan-berpangkat', singkat: 'Bilangan Berpangkat', pertemuan: 4, jp: 2, menitJP: 35,
   tp: { TP1: 'Menjelaskan arti bilangan berpangkat dan memakai sifat perkalian, pembagian, dan perpangkatan bilangan berpangkat.', TP2: 'Menentukan nilai bilangan berpangkat nol, berpangkat negatif, dan pecahan berpangkat.', TP3: 'Mengubah pangkat pecahan ke bentuk akar, menyederhanakan, dan mengoperasikan bentuk akar.', TP4: 'Merasionalkan penyebut bentuk akar dan menuliskan bilangan sangat besar atau sangat kecil dalam bentuk baku.' },
   kbc: { cinta: ['Cinta Allah Swt. dan Rasul-Nya', 'Cinta Ilmu'], dpl: ['Penalaran kritis', 'Komunikasi'],
-    integrasi: 'Jarak benda langit yang sangat jauh dan sel tubuh yang sangat kecil ditulis dengan bentuk baku; semuanya tanda kebesaran Allah bagi orang yang berpikir (QS. Ali \'Imran: 190). Kabar berantai menyebar berlipat seperti bilangan berpangkat, sehingga santri perlu memeriksa kebenaran kabar sebelum meneruskannya (tabayyun, QS. Al-Hujurat: 6).',
+    integrasi: 'Jarak benda langit yang sangat jauh dan sel tubuh yang sangat kecil ditulis dengan bentuk baku; semuanya tanda kebesaran Allah bagi orang yang berpikir (QS. Ali \'Imran: 190). Kabar berantai menyebar berlipat seperti bilangan berpangkat, sehingga murid perlu memeriksa kebenaran kabar sebelum meneruskannya (tabayyun, QS. Al-Hujurat: 6).',
     nilai: { t: 'Kabar bohong diteruskan setiap orang ke 3 orang baru setiap jam. Berapa orang yang baru menerima pada jam kelima? Apa sikapmu?', contoh: 'Pada jam kelima saja 3⁵ = 243 orang. Karena menyebar berlipat, aku memeriksa kebenaran kabar dulu sebelum meneruskannya.' } }
 };
 
@@ -243,7 +243,7 @@ const SLIDES = [
     catatan: 'Soal yang tidak terpakai menjadi tugas asrama.' },
 
   { tipe: 'karya', id: 'karya', waktu: 7, n: 'Nambahi', p: 4, label: 'Karya', judul: 'Pilih bentuk karyamu', durasi: 300,
-    soal: 'Tunjukkan pemahamanmu dengan cara yang paling kamu sukai. Kelompok 3 atau 4 santri, cukup setengah halaman buku.',
+    soal: 'Tunjukkan pemahamanmu dengan cara yang paling kamu sukai. Kelompok 3 atau 4 murid, cukup setengah halaman buku.',
     pilihan: [
       { t: 'Poster kecil <b>"Jangan tertukar"</b>: bedakan 2³ × 2² dengan (2³)².', c: '2³ × 2² = 2⁵ = 32, sedangkan (2³)² = 2⁶ = 64. Saat dikali, pangkat dijumlah. Saat dipangkatkan, pangkat dikali.' },
       { t: '<b>Satu soal</b> bentuk akar yang jawabannya 5√2, lengkap dengan kuncinya.', c: 'Sederhanakan √50. Kunci: √50 = √(25 × 2) = 5√2.' },

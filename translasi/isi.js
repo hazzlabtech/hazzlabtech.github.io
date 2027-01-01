@@ -63,7 +63,7 @@ const SLIDES = [
     catatan: 'Asesmen awal untuk diferensiasi menurut kesiapan. Murid mengoreksi sendiri, lalu menulis nama jalurnya di buku. Hitung dengan angkat tangan dan masukkan jumlahnya; angkanya muncul lagi di slide Latihan bertingkat (tanpa nama murid). Jalur bukan label tetap: murid pindah jalur begitu siap. Jika banyak yang salah di nomor 2, ulas dulu pengurangan bilangan negatif.' },
 
   { tipe: 'cerita', id: 'cerita', waktu: 6, n: 'Niteni', p: 1, label: 'Dunia nyata', judul: 'Memindahkan lemari kelas', adegan: adeganLantai, detik: 60,
-    kisah: ['Kelas akan dipakai lomba. Lemari buku harus pindah ke tempat yang diberi tanda merah. Kita melihat kelas dari atas.', 'Dua santri mendorong lemari ke kanan, lurus mengikuti garis ubin.', 'Lalu mereka mendorongnya ke depan, ke arah papan tulis.'],
+    kisah: ['Kelas akan dipakai lomba. Lemari buku harus pindah ke tempat yang diberi tanda merah. Kita melihat kelas dari atas.', 'Dua murid mendorong lemari ke kanan, lurus mengikuti garis ubin.', 'Lalu mereka mendorongnya ke depan, ke arah papan tulis.'],
     tanya: '<b>Berapa ubin ke kanan, dan berapa ubin ke depan?</b> Setelah dipindah, apakah lemarinya membesar, berputar, atau tetap sama? Tulis di buku.',
     catatan: 'Stimulus dunia nyata. Sengaja belum ada sumbu, koordinat, dan istilah translasi. Jalankan cerita satu langkah demi satu langkah. Setelah pertanyaan muncul, beri 60 detik. Murid menghitung ubin dari bekas lemari (kotak samar) ke posisi baru: 8 ke kanan dan 5 ke depan. Boleh diperagakan dengan menggeser meja di kelas.' },
 
@@ -168,7 +168,7 @@ const SLIDES = [
 
   { tipe: 'tinjau', id: 'tinjau', waktu: 5, n: 'Nirokke', p: 2, label: 'Buku salah', judul: 'Di baris mana jawabannya mulai salah?',
     kasus: { soal: 'Seorang murid mencari bayangan A(4, −1) oleh T(−3, 5).', s: 'A(4, −1), T(−3, 5)', baris: ['x′ = 4 + (−3)', 'x′ = 7', 'y′ = −1 + 5 = 4', 'Jadi A′(7, 4)'], salah: 1, sebab: 'Menambah −3 sama dengan mengurangi 3: 4 + (−3) = 1. Artinya titik bergeser ke <b>kiri</b>.', singkat: 'tanda negatif pada −3 diabaikan', benar: 'x′ = 1, jadi A′(1, 4)' },
-    catatan: 'Cuoti ben (buku salah) adalah kebiasaan belajar siswa di Tiongkok: kesalahan dicatat beserta sebabnya, lalu dikerjakan ulang. Murid mencari baris pertama yang salah, kemudian menulis satu kesalahannya sendiri dari latihan bertingkat atau LKPD dengan empat baris yang sama. Bila kuis pada bagian Tambahan dipakai, slide ini juga menampilkan soal yang salah dari kuis, benar-salah, dan latihan. Beri apresiasi dulu, baru luruskan. Minta murid memilih satu kesalahan dan menjelaskan penyebabnya kepada teman.' },
+    catatan: 'Cuoti ben (buku salah) adalah kebiasaan belajar murid di Tiongkok: kesalahan dicatat beserta sebabnya, lalu dikerjakan ulang. Murid mencari baris pertama yang salah, kemudian menulis satu kesalahannya sendiri dari latihan bertingkat atau LKPD dengan empat baris yang sama. Bila kuis pada bagian Tambahan dipakai, slide ini juga menampilkan soal yang salah dari kuis, benar-salah, dan latihan. Beri apresiasi dulu, baru luruskan. Minta murid memilih satu kesalahan dan menjelaskan penyebabnya kepada teman.' },
 
   { tipe: 'juara', id: 'juara', waktu: 8, n: 'Nambahi', p: 2, label: 'Soal juara', judul: 'Pilih satu soal, pikirkan sampai tuntas', durasi: 300,
     aturan: 'Lima menit tanpa petunjuk. Tulis yang sudah dicoba, termasuk yang gagal. Baru sesudah itu buka petunjuk pertama.',

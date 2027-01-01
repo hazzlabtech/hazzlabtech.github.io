@@ -122,12 +122,12 @@ const SLIDES = [
              jawab: '<b>a.</b> 7 pertandingan (7 tim gugur). <b>b.</b> 3 babak (8 → 4 → 2 → 1). <b>c.</b> 15 pertandingan dan 4 babak.' },
            { id: 'J-02', tp: 'TP1', judul: 'Folder tugas', t: 'Folder Tugas berisi subfolder Matematika, Informatika, dan Fikih. Folder Matematika berisi Bab1 dan Bab2. Folder Informatika berisi Tree. Folder Bab1 berisi 3 berkas.<br><br><b>a.</b> Gambar tree-nya (berkas boleh ditulis satu simpul "3 berkas").<br><b>b.</b> Tulis jalur dari Tugas menuju berkas di Bab1.<br><b>c.</b> Simpul mana saja yang menjadi daun?', petunjuk: ['Tugas adalah akar.', 'Daun adalah folder kosong atau berkas.'],
              jawab: '<b>b.</b> Tugas → Matematika → Bab1 → berkas. <b>c.</b> Berkas di Bab1, Bab2, Tree, dan Fikih (bila Bab2 dan Fikih tidak berisi apa pun).' },
-           { id: 'J-03', tp: 'TP2', judul: 'Pohon seragam', t: 'Rancang pohon aturan untuk memilih seragam santri: Senin dan Selasa seragam putih, Rabu dan Kamis batik, Jumat bebas rapi, Sabtu pramuka. Bila ada upacara, selalu seragam putih.<br><br><b>a.</b> Pertanyaan apa yang sebaiknya menjadi akar? Mengapa?<br><b>b.</b> Gambar pohon aturannya.<br><b>c.</b> Telusuri untuk hari Kamis tanpa upacara.', petunjuk: ['Aturan yang mengalahkan aturan lain sebaiknya ditanyakan lebih dulu.', 'Setelah itu tanyakan harinya.'],
+           { id: 'J-03', tp: 'TP2', judul: 'Pohon seragam', t: 'Rancang pohon aturan untuk memilih seragam murid: Senin dan Selasa seragam putih, Rabu dan Kamis batik, Jumat bebas rapi, Sabtu pramuka. Bila ada upacara, selalu seragam putih.<br><br><b>a.</b> Pertanyaan apa yang sebaiknya menjadi akar? Mengapa?<br><b>b.</b> Gambar pohon aturannya.<br><b>c.</b> Telusuri untuk hari Kamis tanpa upacara.', petunjuk: ['Aturan yang mengalahkan aturan lain sebaiknya ditanyakan lebih dulu.', 'Setelah itu tanyakan harinya.'],
              jawab: '<b>a.</b> "Ada upacara?" karena aturan itu berlaku apa pun harinya. <b>c.</b> Upacara? tidak → hari Rabu atau Kamis? ya → batik.' }],
     catatan: 'J-03 jawabannya bisa beragam; nilai susunan pertanyaannya, bukan bentuk gambarnya.' },
 
   { tipe: 'karya', id: 'karya', waktu: 7, n: 'Nambahi', p: 2, label: 'Karya', judul: 'Pilih bentuk karyamu', durasi: 300,
-    soal: 'Tunjukkan pemahamanmu dengan cara yang paling kamu sukai. Kelompok 3 atau 4 santri, cukup setengah halaman buku.',
+    soal: 'Tunjukkan pemahamanmu dengan cara yang paling kamu sukai. Kelompok 3 atau 4 murid, cukup setengah halaman buku.',
     pilihan: [
       { t: '<b>Tree pengurus</b> kelas atau kamar. Tandai akar dan daunnya.', c: 'Akar: ketua kamar. Child: seksi kebersihan dan seksi keamanan. Daun: anggota tiap seksi.' },
       { t: '<b>Tree keputusan</b> dengan dua pertanyaan. Teman menelusurinya.', c: 'Hujan? Ya: pakai payung. Tidak: tanya lagi, panas? Ya: pakai topi. Tidak: langsung berangkat.' },

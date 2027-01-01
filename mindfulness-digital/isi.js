@@ -67,7 +67,7 @@ const SLIDES = [
     soal: [{ n: 'Delapan konten', salah: 'Tanyakan: konten ini terutama memberi pengetahuan, semangat, karya, kepedulian, atau nilai agama?', tanya: 'Ketuk kartu, lalu pilih <b>jenis kontennya</b>.', a: 'Edukasi menambah pengetahuan, inspiratif membangkitkan semangat, kreatif menampilkan karya, sosial menunjukkan kepedulian, religi menguatkan nilai agama dan moral.',
              pilihan: [['edu', 'Edukasi'], ['ins', 'Inspiratif'], ['kre', 'Kreatif'], ['sos', 'Sosial'], ['rel', 'Religi']],
              kartu: [{ t: 'Video pembahasan soal pecahan', jawab: 'edu', alasan: 'Membantu orang belajar.' },
-                     { t: 'Kisah santri dari keluarga sederhana yang menjuarai olimpiade', jawab: 'ins', alasan: 'Membangkitkan semangat pantang menyerah.' },
+                     { t: 'Kisah murid dari keluarga sederhana yang menjuarai olimpiade', jawab: 'ins', alasan: 'Membangkitkan semangat pantang menyerah.' },
                      { t: 'Puisi karya sendiri tentang ibu', jawab: 'kre', alasan: 'Menampilkan hasil karya.' },
                      { t: 'Ajakan kerja bakti membersihkan sungai', jawab: 'sos', alasan: 'Menunjukkan kepedulian pada lingkungan.' },
                      { t: 'Kutipan hadis tentang senyum sebagai sedekah', jawab: 'rel', alasan: 'Berisi nilai agama yang mendorong kebaikan.' },
@@ -160,7 +160,7 @@ const SLIDES = [
   { tipe: 'jalur', id: 'jalur2', waktu: 7, n: 'Nirokke', p: 2, label: 'Latihan bertingkat', judul: 'Isi gelasmu dari tempatmu sekarang', durasi: 360, banyak: [2, 2, 1], tag: 'privasi', soal: '<b>Tandai atau tulis langkahnya dulu, baru hitung.</b>', tugas: JALUR_TUGAS, catatan: '6 menit kerja, 1 menit mencocokkan. Mengisi: menghitung data pribadi di profil. Menambah: menghitung tindakan yang mindful. Berbagi: menghitung permintaan teman yang sebaiknya ditolak. ' + JALUR_CAT },
 
   { tipe: 'karya', id: 'karya', waktu: 7, n: 'Nambahi', p: 2, label: 'Karya', judul: 'Pilih bentuk karyamu', durasi: 300,
-    soal: 'Tunjukkan pemahamanmu dengan cara yang paling kamu sukai. Kelompok 3 atau 4 santri, cukup setengah halaman buku.',
+    soal: 'Tunjukkan pemahamanmu dengan cara yang paling kamu sukai. Kelompok 3 atau 4 murid, cukup setengah halaman buku.',
     pilihan: [
       { t: '<b>Poster "Jeda sebelum mengirim"</b> berisi langkah sebelum menulis komentar.', c: 'Berhenti, tarik napas, lalu tanyakan: benarkah, bermanfaatkah, menyakitikah? Baru putuskan.' },
       { t: '<b>Kartu kasus</b> unggahan rekaan. Teman menilainya dengan pertanyaan evaluasi diri.', c: '"Foto teman yang tertidur diberi tulisan mengejek." Menyakiti orang? Ya. Keputusan: jangan diunggah.' },

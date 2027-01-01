@@ -260,7 +260,7 @@ const SLIDES = [
     catatan: 'J-01 sejalan dengan Ayo Berpikir Kritis buku tentang memperbaiki satu modul. J-02 memakai function di dalam function seperti A04.' },
 
   { tipe: 'karya', id: 'karya', waktu: 7, n: 'Nambahi', p: 4, label: 'Karya', judul: 'Pilih bentuk karyamu', durasi: 300,
-    soal: 'Tunjukkan pemahamanmu dengan cara yang paling kamu sukai. Kelompok 3 atau 4 santri, cukup setengah halaman buku.',
+    soal: 'Tunjukkan pemahamanmu dengan cara yang paling kamu sukai. Kelompok 3 atau 4 murid, cukup setengah halaman buku.',
     pilihan: [
       { t: '<b>Bagan modul utama</b> dan modul yang dipanggilnya, lengkap dengan nilai yang kembali.', c: 'utama memanggil luasPersegi(6), kembali 36. utama memanggil luasSegitiga(6, 4), kembali 12.' },
       { t: '<b>Satu function baru</b> untuk library, lengkap dengan contoh hasilnya.', c: 'kelilingPersegi(s): return 4 × s. Contoh: kelilingPersegi(5) menghasilkan 20.' },

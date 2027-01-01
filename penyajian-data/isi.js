@@ -168,7 +168,7 @@ const SLIDES = [
           { n: 'Grafik', h: '<p>Blok tabel ringkasan, lalu <b>Insert → Chart → Column</b>. Beri judul grafik dan label sumbu.<br>Grafik batang cocok untuk <b>membandingkan</b> jumlah antarkelompok, misalnya saldo setiap santri.</p>' },
           { n: 'Ke presentasi', h: '<p>Klik grafik di Excel, tekan <b>Ctrl + C</b>. Buka PowerPoint, pilih slide, tekan <b>Ctrl + V</b>.<br>Tambahkan judul slide yang menjelaskan isi grafik. Sekarang data dari lembar kerja tampil di presentasi.</p>' },
           { n: 'Salah kaprah', h: '<ul><li><b>Mengetik hasil hitungan sendiri.</b> Bila data berubah, hasilnya tidak ikut berubah. Pakai rumus.</li><li><b>Rumus =5*3000.</b> Benar hasilnya, tetapi tidak bisa disalin ke baris lain. Pakai alamat sel.</li><li><b>Data di buku cetak pasti benar.</b> Tetap periksa: hitung ulang satu atau dua baris.</li></ul>' }],
-    catatan: 'Sesuai Aktivitas IX-LD-B02-I dan B03-I. Fungsi SUMIF dan AVERAGEIF tidak disebut di buku; dipakai di sini untuk menghasilkan dua informasi yang diminta buku (rata-rata tiap jenis sampah dan saldo tiap siswa). Periksa pemisah argumen di komputer lab.' },
+    catatan: 'Sesuai Aktivitas IX-LD-B02-I dan B03-I. Fungsi SUMIF dan AVERAGEIF tidak disebut di buku; dipakai di sini untuk menghasilkan dua informasi yang diminta buku (rata-rata tiap jenis sampah dan saldo tiap murid). Periksa pemisah argumen di komputer lab.' },
 
   { tipe: 'praktik', id: 'lab3', waktu: 29, n: 'Nirokke', p: 3, label: 'Praktik B02 dan B03', judul: 'Laporan bank sampah dan presentasinya',
     soal: [{ n: 'Bank sampah', tanya: 'Nyalakan komputer, buka <b>Microsoft Excel</b>. Simpan sebagai <b>BankSampah_NamaKamu.xlsx</b>.',
@@ -190,7 +190,7 @@ const SLIDES = [
   { tipe: 'jalur', id: 'jalur3', waktu: 7, n: 'Nirokke', p: 3, label: 'Latihan bertingkat', judul: 'Isi gelasmu dari tempatmu sekarang', durasi: 360, banyak: [2, 2, 1], tag: 'olah', soal: 'Kerjakan soal di tingkatmu. Koran bekas Rp3.000/kg, botol plastik Rp2.000/kg.', tugas: JALUR_TUGAS, catatan: '6 menit kerja, 1 menit mencocokkan. ' + JALUR_CAT },
 
   { tipe: 'karya', id: 'karya', waktu: 7, n: 'Nambahi', p: 3, label: 'Karya', judul: 'Pilih bentuk karyamu', durasi: 300,
-    soal: 'Tunjukkan pemahamanmu dengan cara yang paling kamu sukai. Kelompok 3 atau 4 santri, cukup setengah halaman buku.',
+    soal: 'Tunjukkan pemahamanmu dengan cara yang paling kamu sukai. Kelompok 3 atau 4 murid, cukup setengah halaman buku.',
     pilihan: [
       { t: '<b>Sketsa satu slide</b> laporan bank sampah: judul, grafik, dan satu kalimat kesimpulan.', c: 'Judul "Koran paling banyak disetor", grafik batang di tengah, kesimpulan satu kalimat di bawahnya.' },
       { t: '<b>Satu soal lembar kerja</b>: tabel kecil, teman menulis rumusnya.', c: 'B2 berisi 4 (kg) dan C2 berisi 3.000. Kunci untuk D2: =B2*C2, hasilnya 12.000.' },

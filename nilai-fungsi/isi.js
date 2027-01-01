@@ -182,7 +182,7 @@ const SLIDES = [
     catatan: 'J-02 dari Ayo Berpikir Kreatif dan Soal Latihan 4.3 nomor 5, J-03 dari Contoh 4.11 di buku siswa. Semua murid mencoba; soal yang tidak terpakai menjadi tugas asrama.' },
 
   { tipe: 'karya', id: 'karya', waktu: 7, n: 'Nambahi', p: 3, label: 'Karya', judul: 'Pilih bentuk karyamu', durasi: 300,
-    soal: 'Tunjukkan pemahamanmu dengan cara yang paling kamu sukai. Kelompok 3 atau 4 santri, cukup setengah halaman buku.',
+    soal: 'Tunjukkan pemahamanmu dengan cara yang paling kamu sukai. Kelompok 3 atau 4 murid, cukup setengah halaman buku.',
     pilihan: [
       { t: '<b>Grafik f(x) = 2x − 1</b> untuk x = 0, 1, 2, 3.', c: 'Titiknya (0, −1), (1, 1), (2, 3), (3, 5). Cukup titik, karena domainnya hanya empat bilangan itu.' },
       { t: '<b>Satu soal</b> mencari rumus dari dua nilai fungsi, lengkap dengan kuncinya.', c: 'f(x) = ax + b, f(1) = 5, f(3) = 11. Kunci: a = 6 : 2 = 3 dan b = 5 − 3 = 2, jadi f(x) = 3x + 2.' },

@@ -76,3 +76,7 @@ Salin seluruh folder situs ke laptop, lalu klik ganda `index.html` di folder uta
 ## Jangan diunggah
 
 Repositori ini bisa dilihat siapa saja. Jangan mengunggah daftar nama murid, alamat dan kunci sambungan spreadsheet, berkas cadangan Ruang guru, soal ulangan, atau PDF buku.
+
+## Kata murid dan santri
+
+Pakai **murid** untuk kegiatan di kelas, madrasah, lab, ekskul, lapangan, dan ulangan. Pakai **santri** hanya untuk kehidupan di asrama atau pondok, misalnya kamar, lemari, piket asrama, dapur, koperasi pondok, dan mengaji.

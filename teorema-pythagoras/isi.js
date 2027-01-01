@@ -222,7 +222,7 @@ const SLIDES = [
     catatan: 'J-01 dan J-02 diadaptasi dari Soal Latihan 2.2 buku. J-03 adalah pengayaan rumus jarak. Soal yang tidak terpakai menjadi tugas asrama.' },
 
   { tipe: 'karya', id: 'karya', waktu: 7, n: 'Nambahi', p: 4, label: 'Karya', judul: 'Pilih bentuk karyamu', durasi: 300,
-    soal: 'Tunjukkan pemahamanmu dengan cara yang paling kamu sukai. Kelompok 3 atau 4 santri, cukup setengah halaman buku.',
+    soal: 'Tunjukkan pemahamanmu dengan cara yang paling kamu sukai. Kelompok 3 atau 4 murid, cukup setengah halaman buku.',
     pilihan: [
       { t: '<b>Segitiga 3, 4, 5</b> dengan persegi pada setiap sisinya.', c: 'Luas perseginya 9, 16, dan 25. Karena 9 + 16 = 25, Teorema Pythagoras terlihat dari gambarnya.' },
       { t: '<b>Soal cerita tangga</b> yang bersandar di tembok, lengkap dengan kuncinya.', c: 'Tangga 5 m, kakinya 3 m dari tembok. Kunci: tingginya √(25 − 9) = √16 = 4 m.' },

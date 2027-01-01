@@ -8,7 +8,7 @@ const awan = (x, y, wl, h, warna, isi) => `<rect x="${x}" y="${y}" width="${wl}"
 /* ---------- Komentar di video hafalan: 0 komentar baik dan satu hinaan; 1 kesal terbawa ke kelas; 2 berhenti sejenak, tidak membalas ---------- */
 function adeganKomentar(w) {
   const kom = (y, n, t, warna) => `<rect x="56" y="${y}" width="248" height="54" rx="8" fill="#f4f7fb" stroke="${warna}" stroke-width="2"/>${tulisan(68, y + 22, n, warna, 14, 'start')}${tulisan(68, y + 43, t, '#2b2118', 14, 'start')}`;
-  w.innerHTML = `<svg viewBox="0 0 900 640" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Video setoran hafalan di HP mendapat komentar baik dan satu komentar menghina. Santri itu kesal sampai terbawa ke kelas. Lalu ia berhenti sejenak, menarik napas, tidak membalas, dan bercerita kepada ustadz.">
+  w.innerHTML = `<svg viewBox="0 0 900 640" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Video setoran hafalan di HP mendapat komentar baik dan satu komentar menghina. Murid itu kesal sampai terbawa ke kelas. Lalu ia berhenti sejenak, menarik napas, tidak membalas, dan bercerita kepada ustadz.">
     <rect width="900" height="640" fill="#f4ecdc"/>
     <rect x="40" y="40" width="280" height="560" rx="30" fill="#1b2238" stroke="#2b2118" stroke-width="4"/><rect x="52" y="74" width="256" height="496" rx="8" fill="#fff"/>
     <rect x="52" y="74" width="256" height="150" fill="#2f7d6d"/>${tulisan(180, 140, '▶ Setoran hafalan', '#fff', 20)}${tulisan(180, 172, 'juz 30', '#fff', 18)}

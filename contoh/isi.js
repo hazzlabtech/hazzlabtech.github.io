@@ -92,7 +92,7 @@ const BANK = [
       salah: [[K - p, `Keliling memuat dua panjang dan dua lebar. Bagi ${K} dengan 2 dulu.`], [K / 2, 'Itu panjang ditambah lebar. Kurangi panjangnya.']],
       petunjuk: ['Bagi keliling dengan 2.', 'Kurangi hasilnya dengan panjang.'], langkah: [`p + l = ${K} : 2 = ${K / 2}`, `l = ${K / 2} − ${p}`, `l = ${l} m`] }; } },
   { id: 'L3-G1', level: 3, tp: 'TP2', kognitif: 'C4', tipe: 'gen', indikator: 'Menyelesaikan soal cerita keliling', gen() { const [p, l] = ukuran(), n = R(2, 4), J = 2 * (p + l) * n;
-    return { soal: `Seorang santri berlari ${n} kali mengelilingi lapangan ${p} m × ${l} m. Jarak larinya adalah …`, jawab: J, satuan: 'm', label: 'jarak (m)',
+    return { soal: `Seorang murid berlari ${n} kali mengelilingi lapangan ${p} m × ${l} m. Jarak larinya adalah …`, jawab: J, satuan: 'm', label: 'jarak (m)',
       salah: [[2 * (p + l), `Itu satu putaran. Ia berlari ${n} putaran.`], [p * l * n, 'Kamu memakai luas. Lari mengelilingi berarti memakai keliling.']],
       petunjuk: ['Hitung keliling satu putaran.', `Kalikan dengan ${n}.`], langkah: [`Satu putaran: 2 × (${p} + ${l}) = ${2 * (p + l)} m`, `${n} putaran: ${n} × ${2 * (p + l)} = ${J} m`] }; } }
 ];

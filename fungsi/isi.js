@@ -55,13 +55,13 @@ const SLIDES = [
   { tipe: 'konsep', id: 'konsep1', waktu: 7, n: 'Niteni', p: 1, label: 'Konsep', judul: 'Apa itu fungsi?',
     tab: [{ n: 'Definisi', h: '<p class="lead"><b>Fungsi</b> (pemetaan) dari himpunan A ke himpunan B adalah relasi yang memasangkan <b>setiap</b> anggota A dengan <b>tepat satu</b> anggota B.</p><p class="formula">f : A → B</p><p>Dibaca: f memetakan A ke B.</p>' },
           { n: 'Boleh dan tidak', h: '<p><b>Boleh:</b> dua anggota A menuju anggota B yang sama. Boleh juga ada anggota B yang tidak mendapat panah.</p><p><b>Tidak boleh:</b> anggota A yang tidak punya panah, atau anggota A yang punya dua panah atau lebih.</p><p class="soft">Yang diperiksa selalu anggota A.</p>' },
-          { n: 'Fungsi dan relasi', h: '<p class="lead">Setiap fungsi adalah relasi. Tidak setiap relasi adalah fungsi.</p><p>Fungsi adalah relasi yang memenuhi syarat tambahan. Seperti setiap santri kelas VIII adalah santri, tetapi tidak setiap santri adalah santri kelas VIII.</p>' },
+          { n: 'Fungsi dan relasi', h: '<p class="lead">Setiap fungsi adalah relasi. Tidak setiap relasi adalah fungsi.</p><p>Fungsi adalah relasi yang memenuhi syarat tambahan. Seperti setiap murid kelas VIII adalah murid, tetapi tidak setiap murid adalah murid kelas VIII.</p>' },
           { n: 'Salah kaprah', h: '<ul><li><b>Memeriksa anggota B.</b> Anggota B boleh mendapat banyak panah.</li><li><b>Mengabaikan anggota A tanpa panah.</b> Satu anggota tanpa pasangan sudah membuatnya bukan fungsi.</li><li><b>Mengira arah tidak penting.</b> Santri ke kamar fungsi; kamar ke santri bukan.</li></ul>' }],
     catatan: 'Tab Fungsi dan relasi menjawab pertanyaan "Ayo Berpikir Kritis" Tasya dan Rosi di buku siswa halaman 166.' },
 
   { tipe: 'kelompokkan', id: 'kelompok1', waktu: 6, n: 'Nirokke', p: 1, label: 'Fungsi atau bukan?', judul: 'Fungsi atau bukan fungsi?', wadah: ['Fungsi', 'Bukan fungsi'],
     soal: 'Untuk setiap kartu, periksa anggota daerah asalnya: apakah <b>setiap</b> anggota punya <b>tepat satu</b> pasangan?',
-    kartu: [{ t: 'Setiap santri → nomor induk santrinya', w: 0, a: 'Setiap santri punya tepat satu nomor induk.' }, { t: 'Setiap kamar → santri penghuninya', w: 1, a: 'Satu kamar dihuni beberapa santri.' }, { t: 'Setiap bilangan asli → kuadratnya', w: 0, a: 'Setiap bilangan punya tepat satu kuadrat.' }, { t: 'Setiap santri → saudara kandungnya', w: 1, a: 'Ada yang punya banyak saudara, ada yang tidak punya.' }, { t: 'Setiap santri → tanggal lahirnya', w: 0, a: 'Dua santri boleh lahir di tanggal yang sama. Itu tetap fungsi.' }, { t: 'Setiap guru → mapel yang diajarkannya', w: 1, a: 'Ada guru yang mengajar lebih dari satu mapel.' }, { t: 'Setiap hari → hari sesudahnya', w: 0, a: 'Senin ke Selasa, Selasa ke Rabu, dan seterusnya: tepat satu.' }, { t: 'Setiap bilangan asli → faktornya', w: 1, a: 'Kebanyakan bilangan punya lebih dari satu faktor.' }],
+    kartu: [{ t: 'Setiap murid → nomor induk muridnya', w: 0, a: 'Setiap murid punya tepat satu nomor induk.' }, { t: 'Setiap kamar → santri penghuninya', w: 1, a: 'Satu kamar dihuni beberapa santri.' }, { t: 'Setiap bilangan asli → kuadratnya', w: 0, a: 'Setiap bilangan punya tepat satu kuadrat.' }, { t: 'Setiap murid → saudara kandungnya', w: 1, a: 'Ada yang punya banyak saudara, ada yang tidak punya.' }, { t: 'Setiap murid → tanggal lahirnya', w: 0, a: 'Dua murid boleh lahir di tanggal yang sama. Itu tetap fungsi.' }, { t: 'Setiap guru → mapel yang diajarkannya', w: 1, a: 'Ada guru yang mengajar lebih dari satu mapel.' }, { t: 'Setiap hari → hari sesudahnya', w: 0, a: 'Senin ke Selasa, Selasa ke Rabu, dan seterusnya: tepat satu.' }, { t: 'Setiap bilangan asli → faktornya', w: 1, a: 'Kebanyakan bilangan punya lebih dari satu faktor.' }],
     catatan: 'Tangan kanan untuk fungsi, tangan kiri untuk bukan. Kartu guru dan mapel bisa diperagakan: Pak Hazz mengajar Matematika dan Informatika.' },
 
   { tipe: 'langkah', id: 'contoh1', waktu: 8, n: 'Nirokke', p: 1, label: 'Contoh', judul: 'Apakah relasi "satu lebihnya dari" ini fungsi?',
@@ -88,7 +88,7 @@ const SLIDES = [
     catatan: 'Buku ditutup, 3 menit menulis, 2 menit mencocokkan.' },
 
   { tipe: 'relasi', id: 'eks2', waktu: 12, n: 'Niteni', p: 2, label: 'Eksplorasi', judul: 'Perbaiki supaya menjadi fungsi', wajah: ['panah', 'titik'], fungsi: true,
-    soal: [{ n: 'Ekskul', A: ['Aisya', 'Dina', 'Fitri', 'Hana'], B: ['Hadrah', 'Kaligrafi', 'Pramuka'], rel: 'mengikuti', tujuan: 'fungsi', awal: [[0, 0], [0, 2], [1, 1], [3, 0], [3, 1]], P: [[0, 0], [1, 1], [2, 2], [3, 1]], t: 'Setiap santri cukup memilih <b>satu</b> ekskul. Ubah panahnya sesedikit mungkin.', a: 'Jawaban bisa berbeda: setiap santri cukup punya satu panah.' },
+    soal: [{ n: 'Ekskul', A: ['Aisya', 'Dina', 'Fitri', 'Hana'], B: ['Hadrah', 'Kaligrafi', 'Pramuka'], rel: 'mengikuti', tujuan: 'fungsi', awal: [[0, 0], [0, 2], [1, 1], [3, 0], [3, 1]], P: [[0, 0], [1, 1], [2, 2], [3, 1]], t: 'Setiap murid cukup memilih <b>satu</b> ekskul. Ubah panahnya sesedikit mungkin.', a: 'Jawaban bisa berbeda: setiap murid cukup punya satu panah.' },
            { n: 'Garis tegak', A: [1, 2, 3, 4], B: [1, 2, 3, 4, 5, 6], rel: 'dipasangkan dengan', tujuan: 'fungsi', awal: [[0, 1], [0, 3], [1, 2], [3, 5]], P: [[0, 1], [1, 2], [2, 3], [3, 5]], t: 'Pakai titik atau panah. Garis tegak merah menandai anggota yang bermasalah.', a: 'Setiap garis tegak berisi tepat satu titik.' },
            { n: 'Tetap ikut aturan', A: [2, 3, 5], B: [4, 6, 9, 10, 15], rel: 'faktor dari', P: (a, b) => b % a === 0, tujuan: 'fungsi', taat: true, awal: [[0, 0], [0, 1], [0, 3], [1, 1], [1, 2], [1, 4], [2, 3], [2, 4]], contoh: [[0, 0], [1, 2], [2, 3]], t: 'Sisakan satu panah untuk tiap anggota A, tetap menurut aturan "faktor dari".', a: 'Contoh: 2 → 4, 3 → 9, 5 → 10. Ada pilihan lain yang juga benar.' }],
     catatan: 'Jawabannya tidak tunggal: tombol Periksa hanya memeriksa syarat fungsi (dan aturan relasi pada soal 3). Pancing: berapa paling sedikit panah yang harus diubah? Pada soal 2, minta murid menutup diagram panah dan memakai diagram Cartesius saja.' },
@@ -117,7 +117,7 @@ const SLIDES = [
     catatan: 'Baris 1 dan 2 benar; kesalahannya baru muncul pada kesimpulan. Minta murid menulis satu kesalahannya sendiri dengan empat baris yang sama.' },
 
   { tipe: 'benar-salah', id: 'bs2', waktu: 4, n: 'Nirokke', p: 2, label: 'Kuis cepat', judul: 'Benar atau salah?',
-    pernyataan: [{ t: 'Setiap fungsi adalah relasi.', j: true, a: 'Fungsi adalah relasi dengan syarat tambahan.' }, { t: 'Setiap relasi adalah fungsi.', j: false, a: 'Relasi santri ke ekskul bukan fungsi.' }, { t: 'Pada fungsi, anggota kodomain boleh tidak punya pasangan.', j: true, a: 'Yang wajib punya tepat satu pasangan hanya anggota domain.' }, { t: 'Range sebuah fungsi selalu sama dengan kodomainnya.', j: false, a: 'Range hanya anggota kodomain yang mendapat pasangan.' }],
+    pernyataan: [{ t: 'Setiap fungsi adalah relasi.', j: true, a: 'Fungsi adalah relasi dengan syarat tambahan.' }, { t: 'Setiap relasi adalah fungsi.', j: false, a: 'Relasi murid ke ekskul bukan fungsi.' }, { t: 'Pada fungsi, anggota kodomain boleh tidak punya pasangan.', j: true, a: 'Yang wajib punya tepat satu pasangan hanya anggota domain.' }, { t: 'Range sebuah fungsi selalu sama dengan kodomainnya.', j: false, a: 'Range hanya anggota kodomain yang mendapat pasangan.' }],
     catatan: 'Murid menjawab dulu di buku, baru ketuk jawaban.' },
 
   { tipe: 'penentu', id: 'penentu2', waktu: 6, n: 'Nirokke', p: 2, label: 'Penentu', judul: 'Dari titik dan pasangan', tp: ['TP1', 'TP2'], ulang: 'eks2',
@@ -224,7 +224,7 @@ const SLIDES = [
     catatan: 'Soal bernalar setingkat seleksi. Tarif hanya ilustrasi. Semua murid mencoba; yang belum selesai menuliskan langkah pertama yang masuk akal. Soal yang tidak terpakai menjadi tugas asrama.' },
 
   { tipe: 'karya', id: 'karya', waktu: 8, n: 'Nambahi', p: 4, label: 'Karya', judul: 'Pilih bentuk karyamu', durasi: 360,
-    soal: 'Tunjukkan pemahamanmu dengan cara yang paling kamu sukai. Kelompok 3 atau 4 santri, cukup setengah halaman buku.',
+    soal: 'Tunjukkan pemahamanmu dengan cara yang paling kamu sukai. Kelompok 3 atau 4 murid, cukup setengah halaman buku.',
     pilihan: [
       { t: 'Dua <b>diagram panah</b>: satu fungsi dan satu bukan fungsi.', c: 'Fungsi: 1→a, 2→a, 3→b. Bukan fungsi: 1→a dan 1→b, karena 1 mempunyai dua panah.' },
       { t: '<b>Teka-teki mesin fungsi</b>: tulis tiga pasang masukan dan keluaran, teman menebak rumusnya.', c: '1 menjadi 5, 2 menjadi 7, 3 menjadi 9. Rumusnya f(x) = 2x + 3.' },

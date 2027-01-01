@@ -241,7 +241,7 @@ const SLIDES = [
     catatan: 'J-01 mengaitkan dengan integrasi KBC tentang hemat air wudu. Soal yang tidak terpakai menjadi tugas asrama.' },
 
   { tipe: 'karya', id: 'karya', waktu: 7, n: 'Nambahi', p: 4, label: 'Karya', judul: 'Pilih bentuk karyamu', durasi: 300,
-    soal: 'Tunjukkan pemahamanmu dengan cara yang paling kamu sukai. Kelompok 3 atau 4 santri, cukup setengah halaman buku.',
+    soal: 'Tunjukkan pemahamanmu dengan cara yang paling kamu sukai. Kelompok 3 atau 4 murid, cukup setengah halaman buku.',
     pilihan: [
       { t: '<b>Jaring-jaring tabung</b> lengkap dengan keterangan ukurannya.', c: 'Dua lingkaran dan satu persegi panjang. Panjangnya sama dengan keliling alas, lebarnya sama dengan tinggi tabung.' },
       { t: '<b>Soal cerita tumpeng</b> berbentuk kerucut, lengkap dengan kuncinya.', c: 'r = 7 cm, t = 12 cm, π = 22/7. Kunci: ⅓ × 22/7 × 49 × 12 = 616 cm³.' },

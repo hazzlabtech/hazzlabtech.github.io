@@ -142,7 +142,7 @@ const SLIDES = [
     catatan: 'J-02 menyambung nilai KBC tentang silaturahmi. Nilai cara berpikirnya, bukan kerapian gambar.' },
 
   { tipe: 'karya', id: 'karya', waktu: 7, n: 'Nambahi', p: 2, label: 'Karya', judul: 'Pilih bentuk karyamu', durasi: 300,
-    soal: 'Tunjukkan pemahamanmu dengan cara yang paling kamu sukai. Kelompok 3 atau 4 santri, cukup setengah halaman buku.',
+    soal: 'Tunjukkan pemahamanmu dengan cara yang paling kamu sukai. Kelompok 3 atau 4 murid, cukup setengah halaman buku.',
     pilihan: [
       { t: '<b>Graph lima tempat</b> di madrasah, lengkap dengan bobotnya.', c: 'Simpul: asrama, masjid, kelas, kantin, lapangan. Setiap ruas diberi angka menit berjalan kaki.' },
       { t: '<b>Satu soal rute terpendek</b>, lengkap dengan kuncinya.', c: 'A ke B 3, B ke C 4, A ke C 9. Dari A ke C paling pendek lewat B: 3 + 4 = 7.' },

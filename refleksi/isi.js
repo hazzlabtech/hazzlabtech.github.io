@@ -13,7 +13,7 @@ const CONFIG = {
   id: 'refleksi', singkat: 'Refleksi', pertemuan: 2, jp: 2, menitJP: 35,
   tp: { TP1: 'Menentukan koordinat bayangan titik dan bangun datar hasil refleksi terhadap sumbu x, sumbu y, dan titik asal.', TP2: 'Menentukan bayangan hasil refleksi terhadap garis y = x dan garis y = −x, serta menjelaskan sifat-sifat refleksi.', TP3: 'Menyelesaikan masalah yang berkaitan dengan refleksi, termasuk menentukan cermin dari titik dan bayangannya.' },
   kbc: { cinta: ['Cinta Allah Swt. dan Rasul-Nya', 'Cinta Diri dan Sesama Manusia'], dpl: ['Penalaran kritis', 'Kreativitas'],
-    integrasi: 'Simetri pada sayap kupu-kupu, daun, dan wajah manusia mengajak santri mengagumi ciptaan Allah. Bercermin juga mengingatkan untuk menilai diri sendiri: merapikan penampilan sekaligus memperbaiki sikap kepada teman.',
+    integrasi: 'Simetri pada sayap kupu-kupu, daun, dan wajah manusia mengajak murid mengagumi ciptaan Allah. Bercermin juga mengingatkan untuk menilai diri sendiri: merapikan penampilan sekaligus memperbaiki sikap kepada teman.',
     nilai: { t: 'Saat bercermin sebelum berangkat ke masjid, apa yang bisa kamu periksa selain kerapian pakaian?', contoh: 'Niat, sikap kepada teman, dan janji yang belum ditepati.' } }
 };
 
@@ -132,7 +132,7 @@ const SLIDES = [
     catatan: 'J-03 adalah pengayaan garis x = h. Slide Tambahan "Pengayaan: cermin x = h dan y = k" bisa dipakai untuk membahasnya. Soal yang tidak terpakai menjadi tugas asrama.' },
 
   { tipe: 'karya', id: 'karya', waktu: 7, n: 'Nambahi', p: 2, label: 'Karya', judul: 'Pilih bentuk karyamu', durasi: 300,
-    soal: 'Tunjukkan pemahamanmu dengan cara yang paling kamu sukai. Kelompok 3 atau 4 santri, cukup setengah halaman buku.',
+    soal: 'Tunjukkan pemahamanmu dengan cara yang paling kamu sukai. Kelompok 3 atau 4 murid, cukup setengah halaman buku.',
     pilihan: [
       { t: '<b>Segitiga dan bayangannya</b> oleh refleksi terhadap sumbu y.', c: 'A(1, 1), B(3, 1), C(1, 4) menjadi A′(−1, 1), B′(−3, 1), C′(−1, 4).' },
       { t: '<b>Teka-teki "tebak cerminnya"</b>: tulis titik dan bayangannya, teman menebak.', c: 'P(4, −1) menjadi P′(−1, 4). Cerminnya garis y = x, karena kedua koordinatnya bertukar.' },

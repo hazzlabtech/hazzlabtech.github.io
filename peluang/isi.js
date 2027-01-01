@@ -14,7 +14,7 @@ const CONFIG = {
   id: 'peluang', singkat: 'Peluang', pertemuan: 4, jp: 2, menitJP: 35,
   tp: { TP1: 'Menentukan ruang sampel dan peluang teoretis suatu kejadian, termasuk rentang nilai peluang.', TP2: 'Menentukan frekuensi relatif (peluang empiris) dan menjelaskan hubungannya dengan peluang teoretis.', TP3: 'Menentukan frekuensi harapan suatu kejadian dan memakainya dalam masalah.', TP4: 'Membedakan populasi dan sampel, serta menilai apakah cara memilih sampel menghasilkan sampel yang acak dan representatif.' },
   kbc: { cinta: ['Cinta Ilmu', 'Cinta Diri dan Sesama Manusia'], dpl: ['Penalaran kritis', 'Kewargaan'],
-    integrasi: 'Islam mengharamkan judi (maisir), seperti disebut dalam QS. Al-Ma\'idah: 90. Ilmu peluang menunjukkan bahwa permainan untung-untungan berbayar dirancang agar pemain rugi dalam jangka panjang. Ilmu sampel melatih santri jujur dan kritis saat membaca atau membuat survei.',
+    integrasi: 'Islam mengharamkan judi (maisir), seperti disebut dalam QS. Al-Ma\'idah: 90. Ilmu peluang menunjukkan bahwa permainan untung-untungan berbayar dirancang agar pemain rugi dalam jangka panjang. Ilmu sampel melatih murid jujur dan kritis saat membaca atau membuat survei.',
     nilai: { t: 'Seorang teman mengajakmu ikut undian berbayar dengan hadiah besar. Apa yang kamu pikirkan dengan ilmu peluang?', contoh: 'Peluang menangnya sangat kecil, sedangkan uangnya pasti keluar. Itu untung-untungan (maisir) yang dilarang, jadi aku menolak.' } }
 };
 
@@ -94,7 +94,7 @@ const SLIDES = [
     catatan: 'Nomor 3 dipakai untuk frekuensi relatif hari ini.' },
 
   { tipe: 'cerita', id: 'cerita2', waktu: 6, n: 'Niteni', p: 2, label: 'Dunia nyata', judul: 'Kantong kelereng rahasia', adegan: adeganKantong, detik: 60,
-    kisah: ['Pak Hazz membawa kantong kain berisi kelereng. Banyak dan warnanya dirahasiakan.', 'Seorang santri mengambil satu kelereng tanpa melihat, mencatat warnanya, lalu mengembalikannya.', 'Setelah 10 kali, catatannya: biru 6, merah 3, kuning 1.'],
+    kisah: ['Pak Hazz membawa kantong kain berisi kelereng. Banyak dan warnanya dirahasiakan.', 'Seorang murid mengambil satu kelereng tanpa melihat, mencatat warnanya, lalu mengembalikannya.', 'Setelah 10 kali, catatannya: biru 6, merah 3, kuning 1.'],
     tanya: '<b>Warna apa yang paling banyak di dalam kantong?</b> Apa yang harus dilakukan agar dugaanmu makin tepat?',
     catatan: 'Seperti Eksplorasi 4.7 buku. Ruang sampelnya tidak diketahui, jadi peluang teoretis tidak bisa dihitung. Arahkan jawaban: ulangi pengambilan lebih banyak kali.' },
 
@@ -112,7 +112,7 @@ const SLIDES = [
     catatan: 'Tanyakan: setelah 5 gambar berturut-turut, apakah lemparan berikutnya lebih mungkin angka? (Tidak, tetap 1/2.)' },
 
   { tipe: 'langkah', id: 'contoh2', waktu: 8, n: 'Nirokke', p: 2, label: 'Contoh', judul: 'Latihan tembakan bola basket',
-    soal: 'Seorang santri berlatih menembak bola basket 40 kali dan masuk 28 kali. Tentukan frekuensi relatif bola masuk dan tidak masuk.',
+    soal: 'Seorang murid berlatih menembak bola basket 40 kali dan masuk 28 kali. Tentukan frekuensi relatif bola masuk dan tidak masuk.',
     langkah: [['Masuk', baris('28 : 40 | = 0,7')], ['Tidak masuk', baris('40 − 28 = 12 | 12 : 40 = 0,3')], ['Periksa', baris('0,7 + 0,3 = 1 | Bila latihannya diperbanyak, nilai ini makin dapat dipercaya.')]],
     gambar: () => batangSVG([['masuk', 28], ['tidak masuk', 12]], '40 tembakan'),
     catatan: 'Peluang teoretis tembakan masuk tidak bisa dihitung dengan n(A) : n(S), karena masuk dan tidak masuk tidak sama mungkin. Di sini frekuensi relatif adalah satu-satunya pegangan.' },
@@ -230,7 +230,7 @@ const SLIDES = [
     catatan: 'J-03 mengaitkan dengan KBC: jujur saat menyampaikan hasil survei. Soal yang tidak terpakai menjadi tugas asrama.' },
 
   { tipe: 'karya', id: 'karya', waktu: 7, n: 'Nambahi', p: 4, label: 'Karya', judul: 'Pilih bentuk karyamu', durasi: 300,
-    soal: 'Tunjukkan pemahamanmu dengan cara yang paling kamu sukai. Kelompok 3 atau 4 santri, cukup setengah halaman buku.',
+    soal: 'Tunjukkan pemahamanmu dengan cara yang paling kamu sukai. Kelompok 3 atau 4 murid, cukup setengah halaman buku.',
     pilihan: [
       { t: '<b>Diagram pohon</b> atau tabel ruang sampel dua keping uang logam.', c: 'AA, AG, GA, GG: ada 4 hasil. Peluang muncul dua angka adalah ¼.' },
       { t: '<b>Satu soal</b> frekuensi harapan yang jawabannya 20, lengkap dengan kuncinya.', c: 'Dadu dilempar 120 kali. Berapa kali mata 5 diharapkan muncul? Kunci: 1/6 × 120 = 20 kali.' },

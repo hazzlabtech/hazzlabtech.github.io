@@ -132,7 +132,7 @@ const SLIDES = [
     catatan: 'J-03 adalah pengayaan pusat selain O. Slide Tambahan "Pengayaan: pusat bukan O" bisa dipakai untuk membahasnya. Soal yang tidak terpakai menjadi tugas asrama.' },
 
   { tipe: 'karya', id: 'karya', waktu: 7, n: 'Nambahi', p: 2, label: 'Karya', judul: 'Pilih bentuk karyamu', durasi: 300,
-    soal: 'Tunjukkan pemahamanmu dengan cara yang paling kamu sukai. Kelompok 3 atau 4 santri, cukup setengah halaman buku.',
+    soal: 'Tunjukkan pemahamanmu dengan cara yang paling kamu sukai. Kelompok 3 atau 4 murid, cukup setengah halaman buku.',
     pilihan: [
       { t: '<b>Motif</b> dari satu bangun yang diputar 90° empat kali dengan pusat O.', c: 'Titik (3, 1) ke (−1, 3), lalu (−3, −1), (1, −3), dan kembali ke (3, 1).' },
       { t: '<b>Teka-teki "tebak putarannya"</b>: tulis titik dan bayangannya, teman menebak.', c: 'P(2, 5) menjadi P′(−2, −5). Rotasi 180° dengan pusat O, karena kedua tandanya berubah.' },

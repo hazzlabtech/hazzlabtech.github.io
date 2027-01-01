@@ -241,7 +241,7 @@ const SLIDES = [
     catatan: 'J-01 bisa dikaitkan dengan rencana ziarah atau rihlah pondok. Soal yang tidak terpakai menjadi tugas asrama.' },
 
   { tipe: 'karya', id: 'karya', waktu: 7, n: 'Nambahi', p: 4, label: 'Karya', judul: 'Pilih bentuk karyamu', durasi: 300,
-    soal: 'Tunjukkan pemahamanmu dengan cara yang paling kamu sukai. Kelompok 3 atau 4 santri, cukup setengah halaman buku.',
+    soal: 'Tunjukkan pemahamanmu dengan cara yang paling kamu sukai. Kelompok 3 atau 4 murid, cukup setengah halaman buku.',
     pilihan: [
       { t: '<b>Grafik x + y = 5 dan x − y = 1</b>. Tandai titik potongnya.', c: 'Garis pertama lewat (0, 5) dan (5, 0). Garis kedua lewat (1, 0) dan (4, 3). Berpotongan di (3, 2).' },
       { t: '<b>Soal cerita belanja</b> dua barang, lengkap dengan kuncinya.', c: '2 pena dan 1 buku Rp9.000; 1 pena dan 1 buku Rp7.000. Kunci: pena Rp2.000, buku Rp5.000.' },

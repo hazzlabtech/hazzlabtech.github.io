@@ -14,7 +14,7 @@ const CONFIG = {
   id: 'dilatasi', singkat: 'Dilatasi', pertemuan: 2, jp: 2, menitJP: 35,
   tp: { TP1: 'Menentukan koordinat bayangan titik dan bangun datar hasil dilatasi dengan pusat O(0, 0) dan faktor skala positif, serta menjelaskan arti diperbesar dan diperkecil.', TP2: 'Menentukan bayangan hasil dilatasi dengan faktor skala negatif dan menjelaskan sifat dilatasi, termasuk perubahan panjang dan luas.', TP3: 'Menyelesaikan masalah yang berkaitan dengan dilatasi, termasuk menentukan faktor skala dari titik dan bayangannya.' },
   kbc: { cinta: ['Cinta Tanah Air', 'Cinta Diri dan Sesama Manusia'], dpl: ['Penalaran kritis', 'Komunikasi'],
-    integrasi: 'Wayang kulit, warisan budaya Nusantara, dikenal luas dalam cerita dakwah Walisongo, terutama Sunan Kalijaga. Bayangan wayang di kelir bisa jauh lebih besar dari wayangnya, seperti kabar yang dibesar-besarkan. Santri belajar memeriksa kabar (tabayun) sebelum menyebarkannya.',
+    integrasi: 'Wayang kulit, warisan budaya Nusantara, dikenal luas dalam cerita dakwah Walisongo, terutama Sunan Kalijaga. Bayangan wayang di kelir bisa jauh lebih besar dari wayangnya, seperti kabar yang dibesar-besarkan. Murid belajar memeriksa kabar (tabayun) sebelum menyebarkannya.',
     nilai: { t: 'Bayangan wayang bisa jauh lebih besar dari wayangnya. Bagaimana menjaga agar cerita tentang teman tidak kita besar-besarkan?', contoh: 'Memeriksa dulu kebenarannya, tidak menambah-nambah, dan tidak menceritakan aib teman.' } }
 };
 
@@ -132,7 +132,7 @@ const SLIDES = [
     catatan: 'J-03 adalah pengayaan pusat selain O. Slide Tambahan "Pengayaan: pusat bukan O" bisa dipakai untuk membahasnya. Soal yang tidak terpakai menjadi tugas asrama.' },
 
   { tipe: 'karya', id: 'karya', waktu: 7, n: 'Nambahi', p: 2, label: 'Karya', judul: 'Pilih bentuk karyamu', durasi: 300,
-    soal: 'Tunjukkan pemahamanmu dengan cara yang paling kamu sukai. Kelompok 3 atau 4 santri, cukup setengah halaman buku.',
+    soal: 'Tunjukkan pemahamanmu dengan cara yang paling kamu sukai. Kelompok 3 atau 4 murid, cukup setengah halaman buku.',
     pilihan: [
       { t: '<b>Segitiga dan bayangannya</b> oleh dilatasi berpusat di O dengan faktor skala 2.', c: 'A(1, 1), B(3, 1), C(1, 2) menjadi A′(2, 2), B′(6, 2), C′(2, 4).' },
       { t: '<b>Satu soal</b> mencari faktor skala yang jawabannya −2, lengkap dengan kuncinya.', c: 'P(2, −3) bayangannya P′(−4, 6). Kunci: −4 : 2 = −2 dan 6 : (−3) = −2.' },

@@ -57,7 +57,7 @@ const SLIDES = [
   { tipe: 'pilah', id: 'eks1', waktu: 7, n: 'Nirokke', p: 1, label: 'Aktivitas', judul: 'Input, proses, output, atau penyimpanan?',
     soal: [{ n: 'Delapan kartu', tanya: 'Ketuk kartu, lalu pilih tahapannya. Tanyakan: <b>data masuk, diolah, keluar, atau disimpan?</b>', a: 'Perangkat yang memasukkan data termasuk input; CPU, ALU, CU, dan RAM bekerja di tahap proses; monitor, speaker, dan printer menghasilkan output; hard disk dan flashdisk menyimpan permanen.',
              pilihan: [['input', 'Input'], ['proses', 'Proses'], ['output', 'Output'], ['simpan', 'Penyimpanan']],
-             kartu: [{ t: 'Mikrofon merekam suara santri yang sedang membaca puisi.', jawab: 'input', alasan: 'Suara masuk ke komputer.' },
+             kartu: [{ t: 'Mikrofon merekam suara murid yang sedang membaca puisi.', jawab: 'input', alasan: 'Suara masuk ke komputer.' },
                      { t: 'ALU menjumlahkan 5 + 3.', jawab: 'proses', alasan: 'ALU melakukan perhitungan.', salah: 'Menghitung adalah tugas di dalam CPU.' },
                      { t: 'Printer mencetak surat undangan kerja bakti.', jawab: 'output', alasan: 'Hasil keluar dalam bentuk kertas.' },
                      { t: 'Tugas disimpan ke flashdisk agar bisa dibuka di rumah.', jawab: 'simpan', alasan: 'Flashdisk menyimpan data secara permanen.' },
@@ -165,7 +165,7 @@ const SLIDES = [
     catatan: 'J-01 memakai rumus energi listrik dari mata pelajaran IPA. Angka daya komputer di sini contoh untuk latihan, bukan data lab yang sebenarnya.' },
 
   { tipe: 'karya', id: 'karya', waktu: 7, n: 'Nambahi', p: 2, label: 'Karya', judul: 'Pilih bentuk karyamu', durasi: 300,
-    soal: 'Tunjukkan pemahamanmu dengan cara yang paling kamu sukai. Kelompok 3 atau 4 santri, cukup setengah halaman buku.',
+    soal: 'Tunjukkan pemahamanmu dengan cara yang paling kamu sukai. Kelompok 3 atau 4 murid, cukup setengah halaman buku.',
     pilihan: [
       { t: '<b>Poster alur</b> input, proses, output, dan penyimpanan dari satu kegiatan.', c: 'Kasir koperasi: ketik harga, jumlahkan, cetak struk, lalu simpan catatannya.' },
       { t: '<b>Kartu keluhan komputer</b>. Teman menebak penyebab dan solusinya.', c: '"Komputer lambat saat banyak tab dibuka." Penyebab: RAM penuh. Solusi: tutup tab yang tidak dipakai.' },

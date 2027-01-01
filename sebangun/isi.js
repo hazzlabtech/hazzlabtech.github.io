@@ -157,7 +157,7 @@ const SLIDES = [
     catatan: 'Pasangkan tinggi dengan tinggi dan bayangan dengan bayangan. Kesalahan umum: 2 + (27 − 3) = 26 m, yang memakai selisih.' },
 
   { tipe: 'langkah', id: 'contoh4', waktu: 8, n: 'Nirokke', p: 3, label: 'Contoh', judul: 'Lebar sungai dengan segitiga sebangun',
-    soal: 'Pohon P berada di seberang sungai, tepat di depan A. Dari A, santri berjalan 20 m menyusuri tepi ke B, lalu 10 m lagi ke C. Dari C ia berjalan tegak lurus menjauhi sungai sampai D sehingga P, B, D segaris. CD = 15 m. Tentukan lebar sungai AP.',
+    soal: 'Pohon P berada di seberang sungai, tepat di depan A. Dari A, murid berjalan 20 m menyusuri tepi ke B, lalu 10 m lagi ke C. Dari C ia berjalan tegak lurus menjauhi sungai sampai D sehingga P, B, D segaris. CD = 15 m. Tentukan lebar sungai AP.',
     langkah: [['Sebangun', 'ΔPAB ∼ ΔDCB: ∠A = ∠C = 90°, ∠PBA = ∠DBC'], ['Perbandingan', 'AP : CD = AB : CB'], ['Substitusi', runtut('AP : 15 = 20 : 10')], ['Hitung', runtut('AP = 15 × 20 : 10 | = 30 m')]],
     gambar: gbrSG,
     catatan: 'Hubungkan dengan materi kekongruenan: bila AB = BC, segitiganya kongruen dan AP = CD. Bila tidak sama, segitiganya sebangun dengan faktor skala AB : CB.' },
@@ -181,12 +181,12 @@ const SLIDES = [
              jawab: '<b>a.</b> 18 cm × 24 cm. <b>b.</b> Tidak sebangun: 18 : 12 = 1,5 tetapi 24 : 18 = 4/3. Menambah ukuran yang sama di setiap sisi tidak menjaga perbandingan.' },
            { id: 'J-02', tp: 'TP2', judul: 'Dua garis sejajar', t: 'Pada ΔABC, D dan F pada AB, E dan G pada AC, dengan DE ∥ FG ∥ BC. AD = DF = FB = 4 cm dan BC = 18 cm.<br><br><b>a.</b> Tentukan DE dan FG.<br><b>b.</b> Berapa perbandingan luas ΔADE dan ΔABC?', petunjuk: ['AD : AB = 4 : 12 dan AF : AB = 8 : 12.', 'Luas berbanding sebagai kuadrat faktor skala.'],
              jawab: '<b>a.</b> DE = 18 × 4 : 12 = 6 cm, FG = 18 × 8 : 12 = 12 cm. <b>b.</b> Faktor skala ⅓, jadi luas berbanding (⅓)² = 1 : 9.' },
-           { id: 'J-03', tp: 'TP3', judul: 'Tinggi tiang bendera', t: 'Santri setinggi 150 cm berdiri 4 m dari tiang bendera. Ujung bayangan santri tepat berimpit dengan ujung bayangan tiang, 2 m di belakang santri.<br><br><b>a.</b> Gambarlah sketsanya dan sebutkan dua segitiga yang sebangun.<br><b>b.</b> Tentukan tinggi tiang bendera.', petunjuk: ['Bayangan tiang panjangnya 4 m + 2 m.', 'tinggi tiang : 1,5 = 6 : 2.'],
-             jawab: '<b>a.</b> Segitiga santri dan bayangannya sebangun dengan segitiga tiang dan bayangannya (sudut siku-siku dan sudut sinar sama). <b>b.</b> t : 1,5 = 6 : 2, jadi t = 4,5 m.' }],
+           { id: 'J-03', tp: 'TP3', judul: 'Tinggi tiang bendera', t: 'Murid setinggi 150 cm berdiri 4 m dari tiang bendera. Ujung bayangan murid tepat berimpit dengan ujung bayangan tiang, 2 m di belakang murid.<br><br><b>a.</b> Gambarlah sketsanya dan sebutkan dua segitiga yang sebangun.<br><b>b.</b> Tentukan tinggi tiang bendera.', petunjuk: ['Bayangan tiang panjangnya 4 m + 2 m.', 'tinggi tiang : 1,5 = 6 : 2.'],
+             jawab: '<b>a.</b> Segitiga murid dan bayangannya sebangun dengan segitiga tiang dan bayangannya (sudut siku-siku dan sudut sinar sama). <b>b.</b> t : 1,5 = 6 : 2, jadi t = 4,5 m.' }],
     catatan: 'J-02 bagian b adalah pengayaan perbandingan luas. Soal yang tidak terpakai menjadi tugas asrama.' },
 
   { tipe: 'karya', id: 'karya', waktu: 7, n: 'Nambahi', p: 3, label: 'Karya', judul: 'Pilih bentuk karyamu', durasi: 300,
-    soal: 'Tunjukkan pemahamanmu dengan cara yang paling kamu sukai. Kelompok 3 atau 4 santri, cukup setengah halaman buku.',
+    soal: 'Tunjukkan pemahamanmu dengan cara yang paling kamu sukai. Kelompok 3 atau 4 murid, cukup setengah halaman buku.',
     pilihan: [
       { t: '<b>Dua persegi panjang sebangun</b> di kertas berpetak. Tulis faktor skalanya.', c: '2 × 3 petak dan 4 × 6 petak. Faktor skalanya 2, karena 4 : 2 = 6 : 3 = 2.' },
       { t: '<b>Soal cerita bayangan</b> untuk mencari tinggi benda, lengkap dengan kuncinya.', c: 'Tongkat 1 m berbayangan 2 m, menara berbayangan 30 m. Kunci: tinggi menara 30 : 2 = 15 m.' },

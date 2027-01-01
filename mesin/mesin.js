@@ -45,14 +45,14 @@ document.body.insertAdjacentHTML('afterbegin', `
   <div class="dh"><h2 id="dgt">Panel guru</h2><button class="btn o s" data-x>Tutup ✕</button></div>
   <div class="tabs" role="tablist"><button class="chip" role="tab" data-tab="alat" aria-selected="true">Alat kelas</button><button class="chip" role="tab" data-tab="cat" aria-selected="false">Catatan slide</button><button class="chip" role="tab" data-tab="wkt" aria-selected="false">Rencana waktu</button><button class="chip" role="tab" data-tab="mdl" aria-selected="false" id="t-mdl" hidden>Model dan diferensiasi</button><button class="chip" role="tab" data-tab="pkt" aria-selected="false">Generator paket soal</button></div>
   <section data-p="alat" style="display:grid;gap:12px">
-    <label><input type="checkbox" id="o-kunci"> <b>Tampilkan kunci jawaban.</b> <span class="soft">Matikan sebelum siswa mengerjakan.</span></label>
+    <label><input type="checkbox" id="o-kunci"> <b>Tampilkan kunci jawaban.</b> <span class="soft">Matikan sebelum murid mengerjakan.</span></label>
     <label>Tampilan jenjang <select id="o-jenjang"><option value="sd">SD</option><option value="mts">MTs</option><option value="sma">SMA/SMK</option></select></label>
     <div class="aksi" id="w-lkpd" hidden><button class="btn" id="b-lkpd">Cetak LKPD</button><span class="soft">Pilih kertas A4. Kunci tidak ikut tercetak.</span></div>
     <div class="aksi"><button class="btn" id="b-ke-alat">Undian, regu, dan waktu</button><a class="btn o" href="../kartu.html" target="_blank" rel="noopener" style="text-decoration:none">Cetak kartu A-B-C-D</a></div>
     <div class="kartu"><h3>⏱ Jam pelajaran</h3>
       <p class="soft">Jam di atas layar menghitung mundur dari total alokasi dan membandingkannya dengan rencana tiap slide (lihat tab Rencana waktu). Pintasan: tombol J.</p>
       <div class="aksi" style="margin-top:8px"><button class="btn o" id="b-jam-reset">Atur ulang jam</button><span class="soft" id="st-jam" aria-live="polite"></span></div></div>
-    <div class="aksi"><button class="btn o" id="b-reset">Hapus semua poin siswa</button><span class="soft" id="st-reset" aria-live="polite"></span></div>
+    <div class="aksi"><button class="btn o" id="b-reset">Hapus semua poin murid</button><span class="soft" id="st-reset" aria-live="polite"></span></div>
   </section>
   <section data-p="cat" hidden><p class="eb" id="cat-meta"></p><p id="cat-isi" class="lead"></p><p class="soft" id="kisi" style="margin-top:1em"></p></section>
   <section data-p="wkt" hidden><p class="soft" id="wkt-ket" aria-live="polite"></p><div style="overflow-x:auto"><table id="wkt-tab"></table></div></section>
@@ -175,7 +175,7 @@ let NGELAS = 0;
 function gelas(isi = 0) { const id = 'gl' + (++NGELAS);
   return `<svg class="gelas" viewBox="0 0 120 160" aria-hidden="true"><defs><clipPath id="${id}"><path d="M16 12H104L94 146Q93 152 87 152H33Q27 152 26 146Z"/></clipPath></defs><g clip-path="url(#${id})"><rect width="120" height="160" fill="var(--accw)" opacity=".5"/><g class="air" style="transform:translateY(${152 - 128 * isi}px)"><path class="ombak" d="M0 4q15 -8 30 0t30 0t30 0t30 0t30 0t30 0V170H0Z" fill="#2f9fd0"/></g></g><path d="M16 12H104L94 146Q93 152 87 152H33Q27 152 26 146Z" fill="none" stroke="var(--ink)" stroke-width="4" stroke-linejoin="round"/><path d="M30 30L37 120" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".55"/></svg>`; }
 const isiGelas = (w, isi) => { $('.air', w).style.transform = `translateY(${152 - 128 * isi}px)`; };
-/* ---------- Tiga jalur belajar (diferensiasi menurut kesiapan). Jumlah siswa diingat per kelas, tanpa nama. ---------- */
+/* ---------- Tiga jalur belajar (diferensiasi menurut kesiapan). Jumlah murid diingat per kelas, tanpa nama. ---------- */
 const JALUR = [{ n: 'Mengisi', b: '0 atau 1 benar', isi: .2 }, { n: 'Menambah', b: '2 benar', isi: .55 }, { n: 'Berbagi', b: '3 benar', isi: .9 }];
 const kunciJalur = () => `papan-jalur:${new URLSearchParams(location.search).get('kelas')}:${CONFIG.id}`;
 const bacaJalur = () => { try { const a = JSON.parse(localStorage.getItem(kunciJalur())); return location.search.includes('kelas=') && Array.isArray(a) && a.length === 3 ? a : [0, 0, 0]; } catch (e) { return [0, 0, 0]; } };
@@ -527,7 +527,7 @@ const RENDER = {
     const w = $('.layar', el), jw = $$('.umpan', el), m = $('[data-m]', el); let k = 0;
     const g = () => { jw.forEach((x, i) => x.hidden = i >= k);
       if (k <= 3) { if (!$('.besar', w)) w.innerHTML = `<div class="besar" style="flex:1 1 0;min-height:0">${gelas(0)}</div><p class="lead tx" style="padding:.4em"></p>`; isiGelas(w, [.06, .34, .62, .92][k]); $('.tx', w).innerHTML = k ? 'Setiap jawaban yang benar menambah isi gelasmu.' : s.gelas; }
-      else { w.innerHTML = `<p class="lead" style="padding:.2em">Berapa jawabanmu yang benar? Tulis nama jalurmu di buku.</p><div class="kol3 jl3">${JALUR.map((j, i) => `<div class="jl"><div class="gl">${gelas(j.isi)}</div><b>${j.b}</b><span style="font:800 1.4em var(--fd);color:var(--acc)">${j.n}</span><span class="soft" style="font-size:.9em">${s.jalur[i]}</span><div class="hitung" role="group" aria-label="Jumlah siswa jalur ${j.n}"><button class="btn o s" data-j="${i}" data-d="-1" aria-label="Kurangi">−</button><output>${S.jalur[i]}</output><button class="btn o s" data-j="${i}" data-d="1" aria-label="Tambah">+</button></div></div>`).join('')}</div>`;
+      else { w.innerHTML = `<p class="lead" style="padding:.2em">Berapa jawabanmu yang benar? Tulis nama jalurmu di buku.</p><div class="kol3 jl3">${JALUR.map((j, i) => `<div class="jl"><div class="gl">${gelas(j.isi)}</div><b>${j.b}</b><span style="font:800 1.4em var(--fd);color:var(--acc)">${j.n}</span><span class="soft" style="font-size:.9em">${s.jalur[i]}</span><div class="hitung" role="group" aria-label="Jumlah murid jalur ${j.n}"><button class="btn o s" data-j="${i}" data-d="-1" aria-label="Kurangi">−</button><output>${S.jalur[i]}</output><button class="btn o s" data-j="${i}" data-d="1" aria-label="Tambah">+</button></div></div>`).join('')}</div>`;
         $$('[data-j]', w).forEach(b => b.onclick = () => { const i = +b.dataset.j; S.jalur[i] = Math.max(0, S.jalur[i] + +b.dataset.d); $$('output', w)[i].textContent = S.jalur[i]; simpanJalur(); }); }
       m.textContent = k < 3 ? `Buka jawaban nomor ${k + 1}` : 'Tentukan jalur'; m.disabled = k > 3; };
     m.onclick = () => { k++; g(); }; $('[data-u]', el).onclick = () => { k = 0; w.innerHTML = ''; g(); }; g();
@@ -558,7 +558,7 @@ const RENDER = {
       $('ol', x).innerHTML = q.map(z => `<li>${z.soal.replace(/ Nilai x adalah …$/, '')}<small class="pt" hidden>${z.petunjuk[0]}</small><small class="kj" hidden>${langkahHTML(z.langkah)}</small></li>`).join(''); });
     $$('[data-p],[data-k]', el).forEach(b => b.onclick = () => { const t = $$(b.dataset.p ? '.pt' : '.kj', b.closest('.jk')), buka = t[0].hidden; t.forEach(x => x.hidden = !buka); });
     $('[data-b]', el).onclick = isi; isi();
-    const g = () => kl.forEach((x, i) => { $('.jm', x).textContent = S.jalur[i] ? S.jalur[i] + ' siswa' : JALUR[i].b; }); g(); return { onShow: g };
+    const g = () => kl.forEach((x, i) => { $('.jm', x).textContent = S.jalur[i] ? S.jalur[i] + ' murid' : JALUR[i].b; }); g(); return { onShow: g };
   },
   cara(s, el) {
     el.innerHTML = kpl(s) + `<p class="lead">${s.soal}</p><div class="kol3" style="grid-template-columns:${innerWidth > 900 ? `repeat(${s.cara.length},minmax(0,1fr))` : '1fr'}">${s.cara.map((c, i) => `<section class="kartu cara tutup"><div class="aksi"><h3 style="flex:1">Cara ${i + 1}: ${c.n}</h3><button class="btn o s" aria-expanded="false">Buka</button></div><div class="isi"></div><p class="soft ket">${c.ket}</p></section>`).join('')}</div><div class="aksi"><button class="btn o" data-t>Cara mana yang kamu pilih?</button></div><div class="umpan tm" hidden><b>${s.banding[0]}</b> ${s.banding[1]}</div>`;
@@ -660,7 +660,7 @@ $$('[data-tab]', dg).forEach(b => b.onclick = () => tabGuru(b.dataset.tab));
 $('#o-kunci').onchange = e => document.body.classList.toggle('kunci', e.target.checked);
 $('#o-jenjang').onchange = e => { document.documentElement.dataset.jenjang = e.target.value; };
 $('#b-ke-alat').onclick = () => { dg.close(); bukaAlat('undian'); };
-(() => { let siap = false; const b = $('#b-reset'); b.onclick = () => { if (!siap) { siap = true; b.textContent = 'Klik sekali lagi untuk menghapus'; setTimeout(() => { siap = false; b.textContent = 'Hapus semua poin siswa'; }, 3500); return; } siap = false; b.textContent = 'Hapus semua poin siswa'; resetSemua(); $('#st-reset').textContent = 'Semua poin sudah dihapus.'; }; })();
+(() => { let siap = false; const b = $('#b-reset'); b.onclick = () => { if (!siap) { siap = true; b.textContent = 'Klik sekali lagi untuk menghapus'; setTimeout(() => { siap = false; b.textContent = 'Hapus semua poin murid'; }, 3500); return; } siap = false; b.textContent = 'Hapus semua poin murid'; resetSemua(); $('#st-reset').textContent = 'Semua poin sudah dihapus.'; }; })();
 
 /* Generator paket soal */
 let PAKET = [];

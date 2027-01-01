@@ -239,7 +239,7 @@ const SLIDES = [
     catatan: 'J-02 diolah dari Soal Latihan 5.3 nomor 2 (koordinat C mengikuti teks soal, (3, 4)). Soal yang tidak terpakai menjadi tugas asrama.' },
 
   { tipe: 'karya', id: 'karya', waktu: 7, n: 'Nambahi', p: 4, label: 'Karya', judul: 'Pilih bentuk karyamu', durasi: 300,
-    soal: 'Tunjukkan pemahamanmu dengan cara yang paling kamu sukai. Kelompok 3 atau 4 santri, cukup setengah halaman buku.',
+    soal: 'Tunjukkan pemahamanmu dengan cara yang paling kamu sukai. Kelompok 3 atau 4 murid, cukup setengah halaman buku.',
     pilihan: [
       { t: '<b>Garis melalui (1, 2) dengan gradien 3</b>, lalu tulis persamaannya.', c: 'Dari (1, 2) ke kanan 1 dan naik 3, sampai di (2, 5). Persamaannya y = 3x − 1.' },
       { t: '<b>Satu soal</b> persamaan garis dari dua titik, lengkap dengan kuncinya.', c: 'Titik (2, 3) dan (4, 7). Kunci: m = 4 : 2 = 2, lalu c = 3 − 4 = −1, jadi y = 2x − 1.' },

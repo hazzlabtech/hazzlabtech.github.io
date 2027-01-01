@@ -51,9 +51,9 @@ const SLIDES = [
     catatan: 'Nomor 1 dan 2 mengulang Jenis Informasi. Nomor 3 menyiapkan hitungan worm yang menggandakan diri.' },
 
   { tipe: 'cerita', id: 'cerita1', waktu: 7, n: 'Niteni', p: 1, label: 'Dunia nyata', judul: 'Flashdisk dari luar', adegan: adeganFlashdisk, detik: 60,
-    kisah: ['Seorang santri membawa flashdisk dari rental komputer di luar pondok, lalu mencolokkannya ke komputer lab.', 'Esoknya, file aneh berlipat-lipat dan komputer lab menjadi sangat lambat. Tugas teman-teman sulit dibuka.', 'Petugas lab memindai dengan antivirus, mengkarantina file berbahaya, dan memulihkan tugas dari cadangan.'],
+    kisah: ['Seorang murid membawa flashdisk dari rental komputer di luar pondok, lalu mencolokkannya ke komputer lab.', 'Esoknya, file aneh berlipat-lipat dan komputer lab menjadi sangat lambat. Tugas teman-teman sulit dibuka.', 'Petugas lab memindai dengan antivirus, mengkarantina file berbahaya, dan memulihkan tugas dari cadangan.'],
     tanya: '<b>Penyusup apa yang masuk lewat flashdisk itu?</b> Apa yang bisa mencegahnya?',
-    catatan: 'Kisah rekaan. Arahkan ke istilah malware, lalu ke jenisnya. Jangan menyalahkan santri tertentu bila kejadian serupa pernah terjadi di lab.' },
+    catatan: 'Kisah rekaan. Arahkan ke istilah malware, lalu ke jenisnya. Jangan menyalahkan murid tertentu bila kejadian serupa pernah terjadi di lab.' },
 
   { tipe: 'konsep', id: 'konsep1', waktu: 12, n: 'Niteni', p: 1, label: 'Konsep', judul: 'Malware: perangkat lunak jahat',
     tab: [{ n: 'Apa itu malware?', h: '<p><b>Malware</b> (malicious software) adalah program yang dibuat untuk merusak, mengubah, atau mencuri data.</p><ul><li><b>Tidak merusak</b>: mengganggu atau mencuri informasi, misalnya <b>adware</b> (iklan tak diinginkan) dan spyware.</li><li><b>Merusak</b>: menghapus atau mengunci file, bahkan mengambil alih perangkat. Masuk lewat unduhan, phishing, atau celah keamanan.</li></ul>' },
@@ -144,7 +144,7 @@ const SLIDES = [
   { tipe: 'jalur', id: 'jalur2', waktu: 8, n: 'Nirokke', p: 2, label: 'Latihan bertingkat', judul: 'Isi gelasmu dari tempatmu sekarang', durasi: 420, banyak: [2, 2, 1], tag: 'sandi', soal: 'Kerjakan soal di tingkatmu. Soal ini tentang <b>brute force</b>: mencoba semua kombinasi.', tugas: JALUR_TUGAS, catatan: '7 menit kerja, 1 menit mencocokkan. Pesannya: sandi yang lebih panjang membuat kombinasi berlipat sangat banyak. ' + JALUR_CAT },
 
   { tipe: 'karya', id: 'karya', waktu: 7, n: 'Nambahi', p: 2, label: 'Karya', judul: 'Pilih bentuk karyamu', durasi: 300,
-    soal: 'Tunjukkan pemahamanmu dengan cara yang paling kamu sukai. Kelompok 3 atau 4 santri, cukup setengah halaman buku.',
+    soal: 'Tunjukkan pemahamanmu dengan cara yang paling kamu sukai. Kelompok 3 atau 4 murid, cukup setengah halaman buku.',
     pilihan: [
       { t: '<b>Poster "Kenali phishing"</b> berisi tiga ciri.', c: 'Pengirimnya tidak jelas, isinya mendesak, dan meminta kata sandi atau OTP lewat tautan.' },
       { t: '<b>Kartu kejadian</b>: tulis gejalanya, teman menebak serangan dan penanganannya.', c: '"File terkunci dan muncul permintaan uang." Ransomware. Putuskan jaringan, lapor, lalu pulihkan dari backup.' },

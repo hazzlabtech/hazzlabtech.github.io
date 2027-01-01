@@ -230,7 +230,7 @@ const SLIDES = [
     catatan: 'J-01 memakai kesalahan yang memang tercetak di buku (printf pada contoh Python); bisa dipakai untuk melatih ketelitian. J-02 memakai Gambar 2.10.' },
 
   { tipe: 'karya', id: 'karya', waktu: 7, n: 'Nambahi', p: 3, label: 'Karya', judul: 'Pilih bentuk karyamu', durasi: 300,
-    soal: 'Tunjukkan pemahamanmu dengan cara yang paling kamu sukai. Kelompok 3 atau 4 santri, cukup setengah halaman buku.',
+    soal: 'Tunjukkan pemahamanmu dengan cara yang paling kamu sukai. Kelompok 3 atau 4 murid, cukup setengah halaman buku.',
     pilihan: [
       { t: '<b>Flowchart</b> program yang menghitung luas persegi dari panjang sisinya.', c: 'Mulai → input s → luas = s × s → tampilkan luas → Selesai.' },
       { t: '<b>Program Python pendek</b> dengan satu kesalahan. Teman mencari kesalahannya.', c: 's = input("Sisi: ") lalu print(s * s). Kesalahannya: s masih berupa teks, seharusnya int(input("Sisi: ")).' },

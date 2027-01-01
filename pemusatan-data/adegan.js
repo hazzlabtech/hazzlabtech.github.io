@@ -12,14 +12,14 @@ function adeganSandal(w) {
   const q = c => w.querySelector('.' + c);
   return { tampil(k) { q('d').style.opacity = k >= 1 ? 1 : 0; q('t').style.opacity = k >= 2 ? 1 : 0; } };
 }
-/* ---------- Barisan santri urut tinggi badan: 0 barisan acak, 1 sudah urut, 2 santri di tengah ditandai ---------- */
+/* ---------- Barisan murid urut tinggi badan: 0 barisan acak, 1 sudah urut, 2 murid di tengah ditandai ---------- */
 function adeganBaris(w) {
   const t = [150, 147, 155, 152, 149, 158, 151, 153, 148, 156, 154], u = [...t].sort((a, b) => a - b);
   const orang = (x, h, warna, lbl) => `<g transform="translate(${x} 0)"><rect x="-16" y="${400 - (h - 120) * 7}" width="32" height="${(h - 120) * 7 - 40}" rx="12" fill="${warna}"/><circle cx="0" cy="${400 - (h - 120) * 7 - 18}" r="17" fill="#e7c9a1"/><rect x="-16" y="360" width="13" height="40" fill="#2b3a46"/><rect x="3" y="360" width="13" height="40" fill="#2b3a46"/><text x="0" y="430" text-anchor="middle" font-size="18" font-weight="700" fill="#2b3a46">${lbl}</text></g>`;
-  w.innerHTML = `<svg viewBox="0 0 900 520" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Sebelas santri berbaris menurut tinggi badan."><rect width="900" height="520" fill="#e3eef4"/><rect y="400" width="900" height="120" fill="#cdbb99"/>
+  w.innerHTML = `<svg viewBox="0 0 900 520" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Sebelas murid berbaris menurut tinggi badan."><rect width="900" height="520" fill="#e3eef4"/><rect y="400" width="900" height="120" fill="#cdbb99"/>
     <g class="a">${t.map((h, i) => orang(80 + i * 74, h, '#1d6b54', h)).join('')}</g>
     <g class="b" style="opacity:0">${u.map((h, i) => orang(80 + i * 74, h, i === 5 ? '#b4400c' : '#1d6b54', h)).join('')}</g>
-    <text class="c" x="450" y="490" text-anchor="middle" font-size="26" font-weight="800" fill="#b4400c" style="opacity:0;transition:opacity .6s">Santri ke-6 berdiri tepat di tengah barisan</text></svg>`;
+    <text class="c" x="450" y="490" text-anchor="middle" font-size="26" font-weight="800" fill="#b4400c" style="opacity:0;transition:opacity .6s">Murid ke-6 berdiri tepat di tengah barisan</text></svg>`;
   const q = c => w.querySelector('.' + c);
   return { tampil(k) { q('a').style.opacity = k >= 1 ? 0 : 1; q('b').style.opacity = k >= 1 ? 1 : 0; q('c').style.opacity = k >= 2 ? 1 : 0; } };
 }

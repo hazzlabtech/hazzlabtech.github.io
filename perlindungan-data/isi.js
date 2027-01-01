@@ -209,7 +209,7 @@ const SLIDES = [
   { tipe: 'jalur', id: 'jalur2', waktu: 7, n: 'Nirokke', p: 2, label: 'Latihan bertingkat', judul: 'Isi gelasmu dari tempatmu sekarang', durasi: 360, banyak: [2, 2, 1], tag: 'caesar', soal: '<b>Pakai pita abjad atau tulis urutan hurufnya dulu.</b>', tugas: JALUR_TUGAS, catatan: '6 menit kerja, 1 menit mencocokkan. Mengisi: mencari kunci tanpa putaran abjad. Menambah: mencari kunci yang melewati z. Berbagi: dekripsi setelah dua kali enkripsi. ' + JALUR_CAT },
 
   { tipe: 'karya', id: 'karya', waktu: 7, n: 'Nambahi', p: 2, label: 'Karya', judul: 'Pilih bentuk karyamu', durasi: 300,
-    soal: 'Tunjukkan pemahamanmu dengan cara yang paling kamu sukai. Kelompok 3 atau 4 santri, cukup setengah halaman buku.',
+    soal: 'Tunjukkan pemahamanmu dengan cara yang paling kamu sukai. Kelompok 3 atau 4 murid, cukup setengah halaman buku.',
     pilihan: [
       { t: '<b>Poster kata sandi kuat</b> berisi tiga ciri.', c: 'Minimal 12 karakter. Campuran huruf besar, huruf kecil, angka, dan simbol. Berbeda di setiap akun.' },
       { t: '<b>Pesan rahasia</b> satu kata dengan Caesar\'s Cipher. Tulis kuncinya, teman membukanya.', c: 'PDVMLG dengan kunci maju 3. Geser mundur 3, terbaca MASJID.' },

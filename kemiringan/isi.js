@@ -187,7 +187,7 @@ const SLIDES = [
     catatan: 'J-01 dari buku siswa halaman 228. J-02 terinspirasi Ayo Berpikir Kreatif halaman 230. Soal yang tidak terpakai menjadi tugas asrama.' },
 
   { tipe: 'karya', id: 'karya', waktu: 7, n: 'Nambahi', p: 3, label: 'Karya', judul: 'Pilih bentuk karyamu', durasi: 300,
-    soal: 'Tunjukkan pemahamanmu dengan cara yang paling kamu sukai. Kelompok 3 atau 4 santri, cukup setengah halaman buku.',
+    soal: 'Tunjukkan pemahamanmu dengan cara yang paling kamu sukai. Kelompok 3 atau 4 murid, cukup setengah halaman buku.',
     pilihan: [
       { t: '<b>Jalur landai</b> dengan kemiringan 1/4 di kertas berpetak.', c: 'Mulai dari (0, 0) sampai (8, 2). Naik 2, mendatar 8, jadi 2 : 8 = 1/4.' },
       { t: '<b>Satu soal</b> dua titik yang gradiennya −2, lengkap dengan kuncinya.', c: 'A(1, 5) dan B(3, 1). Kunci: (1 − 5) : (3 − 1) = −4 : 2 = −2.' },

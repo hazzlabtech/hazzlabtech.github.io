@@ -99,7 +99,7 @@ const SLIDES = [
   { tipe: 'jalur', id: 'jalur1', waktu: 7, n: 'Nirokke', p: 1, label: 'Latihan bertingkat', judul: 'Isi gelasmu dari tempatmu sekarang', durasi: 360, banyak: [2, 2, 1], tag: 'nirkabel', soal: '<b>Tandai atau tulis langkahnya dulu, baru hitung.</b>', tugas: JALUR_TUGAS, catatan: '6 menit kerja, 1 menit mencocokkan. Mengisi: menghitung perangkat menurut jenis jaringannya. Menambah: menghitung kegiatan berisiko di Wi-Fi publik. Berbagi: menghitung turunnya kecepatan Wi-Fi saat ada pengguna tanpa izin. ' + JALUR_CAT },
 
   { tipe: 'karya', id: 'karya', waktu: 7, n: 'Nambahi', p: 1, label: 'Karya', judul: 'Pilih bentuk karyamu', durasi: 300,
-    soal: 'Tunjukkan pemahamanmu dengan cara yang paling kamu sukai. Kelompok 3 atau 4 santri, cukup setengah halaman buku.',
+    soal: 'Tunjukkan pemahamanmu dengan cara yang paling kamu sukai. Kelompok 3 atau 4 murid, cukup setengah halaman buku.',
     pilihan: [
       { t: '<b>Poster "Aman di Wi-Fi publik"</b> berisi tiga aturan.', c: 'Tanyakan nama jaringan resmi ke petugas. Jangan masuk ke akun penting. Lupakan jaringan setelah selesai.' },
       { t: '<b>Kartu kasus</b>: cerita pendek satu risiko Wi-Fi publik. Teman menebak risiko dan pencegahannya.', c: '"Ali masuk ke jaringan KafeGratis2 tanpa bertanya, lalu mengetik kata sandi." Risiko: jaringan palsu. Cegah: tanyakan nama resminya.' },

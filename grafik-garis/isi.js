@@ -181,7 +181,7 @@ const SLIDES = [
     catatan: 'J-01 dari Soal Latihan 5.1 nomor 4, J-02 dari nomor 9. J-03 menghubungkan dengan teorema Pythagoras di Bab 2. Soal yang tidak terpakai menjadi tugas asrama.' },
 
   { tipe: 'karya', id: 'karya', waktu: 7, n: 'Nambahi', p: 3, label: 'Karya', judul: 'Pilih bentuk karyamu', durasi: 300,
-    soal: 'Tunjukkan pemahamanmu dengan cara yang paling kamu sukai. Kelompok 3 atau 4 santri, cukup setengah halaman buku.',
+    soal: 'Tunjukkan pemahamanmu dengan cara yang paling kamu sukai. Kelompok 3 atau 4 murid, cukup setengah halaman buku.',
     pilihan: [
       { t: '<b>Grafik y = 2x − 4</b> lengkap dengan kedua titik potongnya.', c: 'Memotong sumbu x di (2, 0) dan sumbu y di (0, −4). Hubungkan kedua titik itu.' },
       { t: '<b>Soal cerita tabungan</b> yang rumusnya y = 2.000x + 5.000, lengkap dengan kuncinya.', c: 'Tabungan awal Rp5.000, lalu ditambah Rp2.000 tiap hari. Berapa sesudah 7 hari? Kunci: Rp19.000.' },
