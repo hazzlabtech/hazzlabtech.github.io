@@ -86,13 +86,13 @@ const SLIDES = [
     soal: [{ t: 'Bayangan (1, 4) oleh rotasi 90° berlawanan arah, pusat O?', j: '(−4, 1)' }, { t: 'Bayangan (−3, −2) oleh rotasi 180°, pusat O?', j: '(3, 2)' }, { t: 'Bayangan (2, −6) oleh rotasi 90° searah, pusat O?', j: '(−6, −2)' }, { t: 'Soal lama: bayangan (4, −1) terhadap garis y = x?', j: '(−1, 4)' }],
     catatan: 'Nomor 4 mengingatkan beda refleksi garis y = x (hanya bertukar) dan rotasi 90° (bertukar lalu satu tanda berubah).' },
 
-  { tipe: 'putar', id: 'eks2', waktu: 13, n: 'Niteni', p: 2, label: 'Eksplorasi', judul: 'Rotasi 270° dan sifat rotasi',
+  { tipe: 'putar', id: 'eks2', waktu: 12, n: 'Niteni', p: 2, label: 'Eksplorasi', judul: 'Rotasi 270° dan sifat rotasi',
     soal: [{ n: '270° berlawanan', sudut: 270, titik: [[3, 2]], nama: ['P'], R: [-6, 6, -6, 6], gerak: true, tebak: true, rumus: true, t: 'Putar P sejauh 270° <b>berlawanan arah jarum jam</b>, tiga perempat putaran. Tebak dulu, cek, lalu geser P. Bandingkan aturannya dengan 90° searah.', a: 'Hasilnya sama dengan 90° searah jarum jam: (x, y) → (y, −x).' },
            { n: 'Segitiga 90°', sudut: 90, titik: [[2, 1], [5, 1], [2, 3]], nama: ['A', 'B', 'C'], R: [-6, 6, -6, 6], t: 'Segitiga ABC diputar 90° berlawanan arah jarum jam. Sebelum menekan tombol, perkirakan: apakah ukurannya berubah? Apakah urutan A, B, C tetap berlawanan arah jarum jam?', a: 'Ukuran dan bentuknya tetap, dan urutan titiknya <b>tidak</b> berbalik arah. Inilah beda rotasi dengan refleksi.' },
            { n: 'Segitiga 180°', sudut: 180, titik: [[1, 1], [4, 1], [1, 3]], nama: ['A', 'B', 'C'], R: [-6, 6, -6, 6], t: 'Segitiga ABC diputar 180°. Perhatikan sisi AB dan bayangannya A′B′. Apa hubungan keduanya?', a: 'A′B′ sejajar AB dan sama panjang, tetapi arahnya berlawanan. Rotasi 180° sama dengan refleksi terhadap titik asal.' }],
     catatan: 'Soal 1: minta murid membandingkan tabel dengan tabel 90° searah di pertemuan lalu. Soal 2 dan 3 menyiapkan sifat rotasi. Bila perlu, gunting segitiga kertas dan putar di atas buku berpetak.' },
 
-  { tipe: 'konsep', id: 'konsep2', waktu: 7, n: 'Niteni', p: 2, label: 'Konsep', judul: 'Rotasi 270° dan sifat rotasi',
+  { tipe: 'konsep', id: 'konsep2', waktu: 6, n: 'Niteni', p: 2, label: 'Konsep', judul: 'Rotasi 270° dan sifat rotasi',
     tab: [{ n: '270°', h: '<p class="formula">(x, y) → (y, −x)</p><p>Rotasi 270° berlawanan arah jarum jam sama dengan rotasi 90° searah jarum jam, karena 270° + 90° = 360°, satu putaran penuh.</p>' },
           { n: 'Sifat', h: '<ul><li>Jarak setiap titik ke pusat tidak berubah.</li><li>Bentuk dan ukuran bangun tidak berubah.</li><li>Urutan titik tidak berbalik arah (berbeda dengan refleksi).</li><li>Pusat rotasi tidak berpindah.</li><li>Rotasi 360° mengembalikan setiap titik ke tempatnya.</li></ul>' },
           { n: 'Ringkasan', h: RINGKAS },
@@ -106,15 +106,11 @@ const SLIDES = [
     gambar: k => gbr(-90, [[1, 2], [4, 2], [1, 4]], ['P', 'Q', 'R'], k >= 4),
     catatan: 'Hitung pelan: tukar dulu, lalu ganti tanda ordinat baru. P(1, 2): ditukar (2, 1), ordinat diganti tanda (2, −1). Segitiga di kuadran I berpindah ke kuadran IV.' },
 
-  { tipe: 'lengkapi', id: 'lengkapi2', waktu: 8, n: 'Nirokke', p: 2, label: 'Lengkapi langkah', judul: 'Bantuannya makin sedikit. Langkahmu makin banyak.',
+  { tipe: 'lengkapi', id: 'lengkapi2', waktu: 7, n: 'Nirokke', p: 2, label: 'Lengkapi langkah', judul: 'Bantuannya makin sedikit. Langkahmu makin banyak.',
     tahap: [{ n: 'Tinggal satu', kosong: 1, soal: 'Tentukan bayangan B(−2, 5) oleh rotasi 180° dengan pusat O.', baris: [['(x, y) → (−x, −y)', 'aturan'], ['x = −2, y = 5', 'baca koordinat'], ['B′(2, −5)', 'ganti tanda keduanya']], tanya: 'di kuadran berapa B dan B′?' },
             { n: 'Tinggal dua', kosong: 2, soal: 'Tentukan bayangan C(4, −1) oleh rotasi 90° searah jarum jam dengan pusat O.', baris: [['(x, y) → (y, −x)', 'aturan'], ['tukar: (−1, 4)', 'langkah 1'], ['C′(−1, −4)', 'ganti tanda ordinat baru']], tanya: 'apa jadinya bila arahnya berlawanan jarum jam?' },
             { n: 'Sendiri', kosong: 3, soal: 'Titik D(2, −3) diputar dengan pusat O dan bayangannya D′(3, 2). Tentukan sudut putarnya.', baris: [['coba 90° berlawanan: (−y, x)', 'pilih aturan'], ['(−(−3), 2) = (3, 2)', 'hitung'], ['90° berlawanan arah jarum jam', 'cocok dengan D′']], tanya: 'aturan mana yang memberi (−2, 3)?' }],
     catatan: 'Tahap 3 membalik arah soal: dari titik dan bayangan ke sudut putar. Jawaban pertanyaan terakhir: (−2, 3) adalah hasil rotasi 180°.' },
-
-  { tipe: 'benar-salah', id: 'bs2', waktu: 4, n: 'Nirokke', p: 2, label: 'Kuis cepat', judul: 'Benar atau salah?',
-    pernyataan: [{ t: 'Rotasi 270° berlawanan arah jarum jam sama dengan rotasi 90° searah jarum jam.', j: true, a: '270° + 90° = 360°, satu putaran penuh.' }, { t: 'Setelah diputar, luas segitiga menjadi lebih besar.', j: false, a: 'Rotasi tidak mengubah bentuk dan ukuran.' }, { t: 'Pada rotasi, urutan titik A, B, C berbalik arah seperti pada refleksi.', j: false, a: 'Rotasi menjaga arah urutan; refleksi yang membaliknya.' }, { t: 'Rotasi 180° dengan pusat O memberi hasil yang sama dengan refleksi terhadap titik asal.', j: true, a: 'Keduanya (x, y) → (−x, −y).' }],
-    catatan: 'Murid menjawab dulu di buku, baru ketuk jawaban.' },
 
   { tipe: 'penentu', id: 'penentu2', waktu: 5, n: 'Nirokke', p: 2, label: 'Penentu', judul: 'Rotasi 270° dan menentukan sudut', tp: ['TP2', 'TP3'], ulang: 'eks2',
     soal: [{ id: 'P-03', tp: 'TP2', soal: 'Bayangan titik (1, 6) oleh rotasi 270° berlawanan arah jarum jam dengan pusat O adalah …', kunci: 0, alasan: '270° berlawanan = 90° searah: (x, y) → (y, −x) = (6, −1).',
@@ -135,6 +131,14 @@ const SLIDES = [
              jawab: '<b>a.</b> (3, 0) diputar menjadi (0, 3), digeser kembali menjadi P′(1, 4). <b>b.</b> Q = (2 × 2 − 5, 2 × 0 − (−3)) = (−1, 3).' }],
     catatan: 'J-03 adalah pengayaan pusat selain O. Slide Tambahan "Pengayaan: pusat bukan O" bisa dipakai untuk membahasnya. Soal yang tidak terpakai menjadi tugas asrama.' },
 
+  { tipe: 'karya', id: 'karya', waktu: 7, n: 'Nambahi', p: 2, label: 'Karya', judul: 'Pilih bentuk karyamu', durasi: 300,
+    soal: 'Tunjukkan pemahamanmu dengan cara yang paling kamu sukai. Kelompok 3 atau 4 santri, cukup setengah halaman buku.',
+    pilihan: [
+      { t: '<b>Motif</b> dari satu bangun yang diputar 90° empat kali dengan pusat O.', c: 'Titik (3, 1) ke (−1, 3), lalu (−3, −1), (1, −3), dan kembali ke (3, 1).' },
+      { t: '<b>Teka-teki "tebak putarannya"</b>: tulis titik dan bayangannya, teman menebak.', c: 'P(2, 5) menjadi P′(−2, −5). Rotasi 180° dengan pusat O, karena kedua tandanya berubah.' },
+      { t: 'Jelaskan <b>mengapa 90° searah jarum jam sama dengan 270° berlawanan arah</b>.', c: 'Satu putaran 360°, dan 90 + 270 = 360. Keduanya berhenti di tempat yang sama.' }],
+    catatan: 'Nambahi dan diferensiasi produk: kelompok memilih menggambar, menulis, atau berbicara. Kriterianya sama untuk ketiganya: benar, jelas, ada alasan. 5 menit bekerja, 2 menit bertukar karya dengan kelompok sebelah; yang memilih berbicara menyampaikannya saat bertukar. Ketuk Contoh hanya bila kelompok buntu. Karya yang belum selesai diteruskan di asrama.' },
+
   { tipe: 'refleksi', id: 'refleksi', waktu: 3, n: 'Tutup', p: 2, label: 'Refleksi', judul: 'Sekarang, seberapa penuh gelasmu?',
     tujuan: [{ t: 'Aku bisa memutar titik 90° dan 180° dengan pusat O, searah maupun berlawanan arah jarum jam.', ulang: 'eks1' }, { t: 'Aku bisa memutar 270° dan menyebut sifat rotasi serta bedanya dengan refleksi.', ulang: 'eks2' }, { t: 'Aku bisa menentukan sudut putar bila titik dan bayangannya diketahui.', ulang: 'penentu2' }],
     tiket: 'Jelaskan kepada temanmu: <b>apa beda rotasi 90° berlawanan arah jarum jam dan refleksi terhadap garis y = x?</b>',
@@ -148,6 +152,10 @@ const SLIDES = [
   { tipe: 'rekap', waktu: 1, n: 'Tutup', p: 2, label: 'Rekap', judul: 'Hasil belajarmu di materi ini', catatan: 'Tutup dengan rekap. Tandai "Materi ini sudah selesai" saat mengakhiri pertemuan.' },
 
   /* ===== TAMBAHAN ===== */
+  { tipe: 'benar-salah', id: 'bs2', waktu: 0, n: 'Tambahan', p: 0, label: 'Kuis cepat', judul: 'Benar atau salah?',
+    pernyataan: [{ t: 'Rotasi 270° berlawanan arah jarum jam sama dengan rotasi 90° searah jarum jam.', j: true, a: '270° + 90° = 360°, satu putaran penuh.' }, { t: 'Setelah diputar, luas segitiga menjadi lebih besar.', j: false, a: 'Rotasi tidak mengubah bentuk dan ukuran.' }, { t: 'Pada rotasi, urutan titik A, B, C berbalik arah seperti pada refleksi.', j: false, a: 'Rotasi menjaga arah urutan; refleksi yang membaliknya.' }, { t: 'Rotasi 180° dengan pusat O memberi hasil yang sama dengan refleksi terhadap titik asal.', j: true, a: 'Keduanya (x, y) → (−x, −y).' }],
+    catatan: 'Murid menjawab dulu di buku, baru ketuk jawaban.' },
+
   { tipe: 'putar', id: 'pengayaan', waktu: 0, n: 'Tambahan', p: 0, label: 'Pengayaan', judul: 'Pengayaan: pusat bukan O',
     soal: [{ n: 'Pusat (1, 1), 90°', sudut: 90, pusat: [1, 1], titik: [[4, 1]], nama: ['P'], R: [-6, 6, -6, 6], gerak: true, tebak: true, rumus: true, t: 'Pusatnya titik emas (1, 1). Putar P sejauh 90° berlawanan arah jarum jam. Hitung dulu letak P dari pusat, lalu tebak.', a: 'Geser pusat ke O, putar dengan aturan (−y, x), lalu geser kembali.' },
            { n: 'Pusat (2, 0), 180°', sudut: 180, pusat: [2, 0], titik: [[5, -3]], nama: ['P'], R: [-6, 6, -6, 6], gerak: true, tebak: true, rumus: true, t: 'Pusatnya (2, 0). Putar P sejauh 180°. Pusat selalu tepat di tengah P dan P′.', a: 'Pada rotasi 180° dengan pusat (a, b): (x, y) → (2a − x, 2b − y).' }],

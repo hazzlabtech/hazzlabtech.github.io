@@ -197,25 +197,25 @@ const SLIDES = [
     tanya: '<b>Berapa ekor ayam dan berapa ekor kambing?</b> Tuliskan dua persamaannya dulu.',
     catatan: 'Arahkan: x = ayam, y = kambing. Kepala: x + y = 20. Kaki: 2x + 4y = 56. Jawaban: 12 ayam dan 8 kambing, dibahas di slide Contoh.' },
 
-  { tipe: 'potong', id: 'eks4', waktu: 10, n: 'Niteni', p: 4, label: 'Eksplorasi', judul: 'Cerita menjadi dua garis',
+  { tipe: 'potong', id: 'eks4', waktu: 9, n: 'Niteni', p: 4, label: 'Eksplorasi', judul: 'Cerita menjadi dua garis',
     soal: [{ n: 'Ayam dan kambing', g1: [1, 1, 20], g2: [2, 4, 56], R: [0, 20, 0, 20], tanya: 'x = ayam, y = kambing. Garis hijau: banyak kepala. Garis kuning: banyak kaki. Ketuk titik potongnya.', a: '12 ayam dan 8 kambing: 12 + 8 = 20 kepala, 24 + 32 = 56 kaki.' },
            { n: 'Kitab dan pulpen', g1: [2, 3, 31], g2: [1, 2, 18], R: [0, 16, 0, 12], tanya: 'x = harga kitab, y = harga pulpen (ribu rupiah). 2 kitab dan 3 pulpen Rp31.000; 1 kitab dan 2 pulpen Rp18.000.', a: 'Kitab Rp8.000 dan pulpen Rp5.000.' },
            { n: 'Persegi panjang', g1: [2, 2, 34], g2: [1, -1, 5], R: [0, 18, 0, 12], tanya: 'x = panjang, y = lebar (cm). Kelilingnya 34 cm dan panjangnya 5 cm lebih dari lebarnya.', a: 'Panjang 11 cm dan lebar 6 cm.' }],
     catatan: 'Minta murid menuliskan dulu kedua persamaan dari cerita sebelum melihat garisnya. Tanyakan arti titik potong dalam cerita.' },
 
-  { tipe: 'konsep', id: 'konsep4', waktu: 7, n: 'Niteni', p: 4, label: 'Konsep', judul: 'Dari cerita ke SPLDV',
+  { tipe: 'konsep', id: 'konsep4', waktu: 6, n: 'Niteni', p: 4, label: 'Konsep', judul: 'Dari cerita ke SPLDV',
     tab: [{ n: 'Langkah', h: '<ol><li>Tentukan variabel beserta artinya dan satuannya.</li><li>Ubah dua keterangan menjadi dua persamaan.</li><li>Selesaikan dengan cara yang paling mudah.</li><li>Cek ke cerita, lalu jawab dengan kalimat.</li></ol>' },
           { n: 'Kata kunci', h: '<ul><li><b>Jumlah</b>: x + y.</li><li><b>Selisih</b>, <b>lebih dari</b>: x − y = …, x = y + ….</li><li><b>Dua kali</b>: x = 2y.</li><li><b>Harga total</b>: banyak × harga satuan.</li></ul>' },
           { n: 'Salah kaprah', h: '<ul><li><b>Arti variabel tidak ditulis.</b> Akibatnya x dan y tertukar saat menjawab.</li><li><b>Kaki dihitung seperti kepala.</b> Ayam 2 kaki, kambing 4 kaki: 2x + 4y.</li><li><b>Menjawab hanya x.</b> Pertanyaan biasanya meminta keduanya.</li></ul>' }],
     catatan: 'Minta murid menyusun satu cerita sendiri dari kehidupan pondok yang menghasilkan SPLDV.' },
 
-  { tipe: 'langkah', id: 'contoh4', waktu: 8, n: 'Nirokke', p: 4, label: 'Contoh', judul: 'Harga kitab dan pulpen',
+  { tipe: 'langkah', id: 'contoh4', waktu: 7, n: 'Nirokke', p: 4, label: 'Contoh', judul: 'Harga kitab dan pulpen',
     soal: 'Harga 2 kitab dan 3 pulpen Rp31.000. Harga 1 kitab dan 2 pulpen Rp18.000. Tentukan harga 1 kitab dan 1 pulpen.',
     langkah: [['Model', baris('x = harga kitab, y = harga pulpen (ribu) | 2x + 3y = 31 | x + 2y = 18')], ['Eliminasi x', baris('(2) × 2: 2x + 4y = 36 | (2) × 2 − (1): y = 5')], ['Jawab', baris('x + 2 × 5 = 18, x = 8 | Kitab Rp8.000, pulpen Rp5.000')]],
     gambar: k => papan([0, 16, 0, 12], [[2, 3, 31], [1, 2, 18, 'var(--gold)']], [k >= 3 && [8, 5, 'var(--bad, #c2410c)', '(8, 5)']].filter(Boolean), 'Garis 2x + 3y = 31 dan x + 2y = 18'),
     catatan: 'Cek ke cerita: 2 × 8 + 3 × 5 = 31 dan 8 + 2 × 5 = 18.' },
 
-  { tipe: 'langkah', id: 'contoh5', waktu: 8, n: 'Nirokke', p: 4, label: 'Contoh', judul: 'Ayam dan kambing dengan substitusi',
+  { tipe: 'langkah', id: 'contoh5', waktu: 7, n: 'Nirokke', p: 4, label: 'Contoh', judul: 'Ayam dan kambing dengan substitusi',
     soal: 'Kandang berisi ayam dan kambing. Ada 20 kepala dan 56 kaki. Berapa ekor ayam dan kambing?',
     langkah: [['Model', baris('x = ayam, y = kambing | x + y = 20 → x = 20 − y | 2x + 4y = 56')], ['Substitusi', baris('2(20 − y) + 4y = 56 | 40 + 2y = 56 | y = 8')], ['Jawab', baris('x = 20 − 8 = 12 | 12 ayam dan 8 kambing')]],
     gambar: k => papan([0, 20, 0, 20], [[1, 1, 20], [2, 4, 56, 'var(--gold)']], [k >= 3 && [12, 8, 'var(--bad, #c2410c)', '(12, 8)']].filter(Boolean), 'Garis x + y = 20 dan 2x + 4y = 56'),
@@ -228,10 +228,10 @@ const SLIDES = [
              opsi: [{ t: '3x + 2y = 62 dan x + y = 24' }, { t: '3x + 2y = 24 dan x + y = 62', s: 'Harga totalnya tertukar.' }, { t: '2x + 3y = 62 dan x + y = 24', s: 'Koefisien beras dan gula tertukar.' }, { t: '3x + 2y = 62 dan x − y = 24', s: 'Kalimat kedua jumlah harga, bukan selisih.' }] }],
     catatan: PENENTU_CAT },
 
-  { tipe: 'jalur', id: 'jalur4', waktu: 8, n: 'Nirokke', p: 4, label: 'Latihan bertingkat', judul: 'Lanjutkan isi gelasmu', durasi: 360, banyak: [2, 2, 1], tag: 'cerita', soal: 'Kerjakan soal di tingkatmu. <b>Tulis arti x dan y dulu.</b>', tugas: JALUR_TUGAS, catatan: '6 menit kerja, 2 menit mencocokkan. ' + JALUR_CAT },
+  { tipe: 'jalur', id: 'jalur4', waktu: 6, n: 'Nirokke', p: 4, label: 'Latihan bertingkat', judul: 'Lanjutkan isi gelasmu', durasi: 240, banyak: [2, 2, 1], tag: 'cerita', soal: 'Kerjakan soal di tingkatmu. <b>Tulis arti x dan y dulu.</b>', tugas: JALUR_TUGAS, catatan: '4 menit kerja, 2 menit mencocokkan. ' + JALUR_CAT },
 
-  { tipe: 'juara', id: 'juara', waktu: 7, n: 'Nambahi', p: 4, label: 'Soal juara', judul: 'Pilih satu soal, pikirkan sampai tuntas', durasi: 360,
-    aturan: 'Enam menit. Tiga menit pertama tanpa petunjuk. Tulis yang sudah dicoba, termasuk yang gagal.',
+  { tipe: 'juara', id: 'juara', waktu: 6, n: 'Nambahi', p: 4, label: 'Soal juara', judul: 'Pilih satu soal, pikirkan sampai tuntas', durasi: 300,
+    aturan: 'Lima menit. Tiga menit pertama tanpa petunjuk. Tulis yang sudah dicoba, termasuk yang gagal.',
     soal: [{ id: 'J-01', tp: 'TP3', judul: 'Tiket ziarah', t: 'Rombongan pertama membayar Rp95.000 untuk 3 tiket dewasa dan 5 tiket anak. Rombongan kedua membayar Rp60.000 untuk 2 tiket dewasa dan 3 tiket anak.<br><br><b>a.</b> Tentukan harga satu tiket dewasa dan satu tiket anak.<br><b>b.</b> Berapa biaya untuk 4 ustaz dan 30 santri (tiket anak)?', petunjuk: ['x = tiket dewasa, y = tiket anak (ribu): 3x + 5y = 95 dan 2x + 3y = 60.', 'Kalikan (1) dengan 2 dan (2) dengan 3, lalu kurangkan.'],
              jawab: '<b>a.</b> 6x + 10y = 190 dan 6x + 9y = 180, jadi y = 10 dan x = 15. Dewasa Rp15.000, anak Rp10.000. <b>b.</b> 4 × 15 + 30 × 10 = 360, jadi Rp360.000.' },
            { id: 'J-02', tp: 'TP2', judul: 'Mencari k', t: 'Diketahui sistem 2x + 3y = 6 dan 4x + ky = 5.<br><br><b>a.</b> Untuk nilai k berapa sistem ini tidak mempunyai penyelesaian?<br><b>b.</b> Dengan k itu, angka 5 diganti berapa agar penyelesaiannya tak hingga banyak?', petunjuk: ['Tidak ada penyelesaian bila garisnya sejajar: koefisien sebanding.', '4 = 2 × 2, jadi k = 2 × 3.'],
@@ -239,6 +239,14 @@ const SLIDES = [
            { id: 'J-03', tp: 'TP3', judul: 'Bilangan dua angka', t: 'Jumlah angka-angka sebuah bilangan dua angka adalah 9. Bila kedua angkanya ditukar, bilangan baru 27 lebih besar dari bilangan semula.<br><br><b>a.</b> Tuliskan dua persamaannya.<br><b>b.</b> Tentukan bilangan itu.', petunjuk: ['Bilangan dengan angka puluhan x dan satuan y nilainya 10x + y.', '(10y + x) − (10x + y) = 27 menjadi y − x = 3.'],
              jawab: '<b>a.</b> x + y = 9 dan (10y + x) − (10x + y) = 27, atau y − x = 3. <b>b.</b> x = 3, y = 6. Bilangannya 36 (ditukar menjadi 63, selisih 27).' }],
     catatan: 'J-01 bisa dikaitkan dengan rencana ziarah atau rihlah pondok. Soal yang tidak terpakai menjadi tugas asrama.' },
+
+  { tipe: 'karya', id: 'karya', waktu: 7, n: 'Nambahi', p: 4, label: 'Karya', judul: 'Pilih bentuk karyamu', durasi: 300,
+    soal: 'Tunjukkan pemahamanmu dengan cara yang paling kamu sukai. Kelompok 3 atau 4 santri, cukup setengah halaman buku.',
+    pilihan: [
+      { t: '<b>Grafik x + y = 5 dan x − y = 1</b>. Tandai titik potongnya.', c: 'Garis pertama lewat (0, 5) dan (5, 0). Garis kedua lewat (1, 0) dan (4, 3). Berpotongan di (3, 2).' },
+      { t: '<b>Soal cerita belanja</b> dua barang, lengkap dengan kuncinya.', c: '2 pena dan 1 buku Rp9.000; 1 pena dan 1 buku Rp7.000. Kunci: pena Rp2.000, buku Rp5.000.' },
+      { t: 'Jelaskan <b>kapan memilih substitusi dan kapan eliminasi</b>.', c: 'Substitusi bila satu variabel sudah sendirian, misalnya y = x + 2. Eliminasi bila koefisiennya sama atau mudah disamakan.' }],
+    catatan: 'Nambahi dan diferensiasi produk: kelompok memilih menggambar, menulis, atau berbicara. Kriterianya sama untuk ketiganya: benar, jelas, ada alasan. 5 menit bekerja, 2 menit bertukar karya dengan kelompok sebelah; yang memilih berbicara menyampaikannya saat bertukar. Ketuk Contoh hanya bila kelompok buntu. Karya yang belum selesai diteruskan di asrama.' },
 
   { tipe: 'refleksi', id: 'refleksi', waktu: 3, n: 'Tutup', p: 4, label: 'Refleksi', judul: 'Sekarang, seberapa penuh gelasmu?',
     tujuan: [{ t: 'Aku bisa menentukan penyelesaian PLDV dan menggambar grafiknya.', ulang: 'eks1' }, { t: 'Aku bisa menyelesaikan SPLDV dengan grafik, substitusi, dan eliminasi.', ulang: 'eks3' }, { t: 'Aku bisa mengubah cerita menjadi SPLDV dan menyelesaikannya.', ulang: 'eks4' }],

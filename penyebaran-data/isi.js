@@ -139,13 +139,13 @@ const SLIDES = [
     soal: [{ t: 'Q1 dan Q3 data 1, 3, 4, 6, 8, 9, 11, 14?', j: '3,5 dan 10' }, { t: 'Jangkauan data itu?', j: '13' }, { t: 'Q2 data 5, 8, 9, 12, 15?', j: '9' }, { t: 'Soal lama: modus data 4, 7, 7, 9?', j: '7' }],
     catatan: 'Nomor 1 dan 2 dipakai lagi untuk jangkauan kuartil.' },
 
-  { tipe: 'data', id: 'eks3', waktu: 12, n: 'Niteni', p: 3, label: 'Eksplorasi', judul: 'Jangkauan atau jangkauan kuartil?',
+  { tipe: 'data', id: 'eks3', waktu: 11, n: 'Niteni', p: 3, label: 'Eksplorasi', judul: 'Jangkauan atau jangkauan kuartil?',
     soal: [{ n: 'Data ekstrem', mode: 'semua', ukuran: 'sebar', data: [70, 72, 73, 74, 75, 76, 78], R: [25, 80], t: 'Nilai 7 santri. Ketuk kolom 30 untuk menambah satu nilai yang sangat rendah. Mana yang berubah banyak: jangkauan atau jangkauan kuartil?', a: '' },
            { n: 'Rapatkan tengahnya', mode: 'semua', ukuran: 'sebar', data: [3, 5, 6, 6, 7, 9, 9, 10], R: [1, 10], t: 'Tambah atau hapus data sampai simpangan kuartilnya 1.', a: '' },
            { n: 'Buat sendiri', mode: 'semua', ukuran: 'sebar', data: [], R: [1, 20], t: 'Mulai dari kosong. Buat 8 data dengan jangkauan 15 tetapi simpangan kuartil 1.', a: '' }],
     catatan: 'Soal 1: jangkauan melonjak dari 8 menjadi 48, jangkauan kuartil hanya berubah sedikit. Kotak di bawah diagram adalah 50% data yang di tengah; lebarnya jangkauan kuartil. Contoh jawaban soal 3: 2, 9, 9, 10, 10, 11, 11, 17.' },
 
-  { tipe: 'konsep', id: 'konsep3', waktu: 7, n: 'Niteni', p: 3, label: 'Konsep', judul: 'Jangkauan kuartil dan simpangan kuartil',
+  { tipe: 'konsep', id: 'konsep3', waktu: 6, n: 'Niteni', p: 3, label: 'Konsep', judul: 'Jangkauan kuartil dan simpangan kuartil',
     tab: [{ n: 'Jangkauan kuartil', h: '<p class="lead">Lebar 50% data yang di tengah.</p><p class="formula">jangkauan kuartil = Q3 − Q1</p>' },
           { n: 'Simpangan kuartil', h: '<p class="lead">Setengah dari jangkauan kuartil.</p><p class="formula">simpangan kuartil = ½ (Q3 − Q1)</p>' },
           { n: 'Mengapa perlu?', h: '<p class="lead">Jangkauan kuartil tidak memakai data terbesar dan terkecil, jadi tidak terpengaruh satu data ekstrem.</p><p>Nilai 30 saat sakit membuat jangkauan melonjak, tetapi jangkauan kuartil hampir tidak berubah.</p>' },
@@ -164,10 +164,6 @@ const SLIDES = [
             { n: 'Tinggal dua', kosong: 2, soal: 'Ukuran sepatu 30 siswa: Q1 = 38, Q3 = 40, data terkecil 35, terbesar 42. Tentukan ketiga ukuran penyebaran.', baris: [['jangkauan = 42 − 35 = 7', 'terbesar − terkecil'], ['jangkauan kuartil = 40 − 38 = 2', 'Q3 − Q1'], ['simpangan kuartil = ½ × 2 = 1', 'setengahnya'], ['50% siswa bersepatu 38 sampai 40', 'makna']], tanya: 'mengapa jangkauan jauh lebih besar dari jangkauan kuartil?' },
             { n: 'Sendiri', kosong: 4, soal: 'Data 3, 6, 4, 4, 8, 7, 8, 9, 4, 5, 6, 6. Tentukan jangkauan, jangkauan kuartil, dan simpangan kuartil.', baris: [['Q1 = 4, Q3 = 7,5', 'dari pertemuan lalu'], ['jangkauan = 9 − 3 = 6', 'terbesar − terkecil'], ['jangkauan kuartil = 7,5 − 4 = 3,5', 'Q3 − Q1'], ['simpangan kuartil = 1,75', 'setengahnya']], tanya: 'jangkauan kuartil termasuk kecil atau besar dibanding jangkauannya?' }],
     catatan: 'Tahap 2 dari Soal Latihan 6.2 nomor 2, tahap 3 dari nomor 1a di buku siswa halaman 283.' },
-
-  { tipe: 'tinjau', id: 'tinjau3', waktu: 5, n: 'Nirokke', p: 3, label: 'Buku salah', judul: 'Di baris mana jawabannya mulai salah?',
-    kasus: { soal: 'Seorang murid mencari simpangan kuartil data dengan Q1 = 40, Q2 = 52, Q3 = 58.', s: 'Q1 = 40, Q3 = 58', baris: ['Jangkauan kuartil = Q3 − Q1 = 58 − 40 = 18.', 'Simpangan kuartil = jangkauan kuartil.', 'Jadi simpangan kuartilnya 18.'], salah: 1, sebab: 'Simpangan kuartil adalah <b>setengah</b> jangkauan kuartil: ½ × 18 = <b>9</b>.', singkat: 'lupa membagi 2', benar: '9' },
-    catatan: 'Baris pertama benar; kesalahan mulai di baris kedua.' },
 
   { tipe: 'penentu', id: 'penentu3', waktu: 5, n: 'Nirokke', p: 3, label: 'Penentu', judul: 'Jangkauan kuartil dan simpangan kuartil', tp: ['TP3'], ulang: 'eks3',
     soal: [{ id: 'P-05', tp: 'TP3', soal: 'Q1 = 62 dan Q3 = 78. Simpangan kuartilnya adalah …', kunci: 0, alasan: runtut('½ × (78 − 62) | = ½ × 16 | = 8'),
@@ -188,6 +184,14 @@ const SLIDES = [
              jawab: 'Contoh: 10, 20, 20, 21, 21, 22, 22, 30. Q1 = 20, Q3 = 22, simpangan kuartil 1, jangkauan 30 − 10 = 20. Bisa karena jangkauan memakai data terujung, sedangkan simpangan kuartil hanya memakai bagian tengah.' }],
     catatan: 'J-01 dari Ayo Mencoba nomor 1 di buku siswa halaman 279, J-02 dari Soal Latihan 6.2 nomor 1b. Soal yang tidak terpakai menjadi tugas asrama.' },
 
+  { tipe: 'karya', id: 'karya', waktu: 7, n: 'Nambahi', p: 3, label: 'Karya', judul: 'Pilih bentuk karyamu', durasi: 300,
+    soal: 'Tunjukkan pemahamanmu dengan cara yang paling kamu sukai. Kelompok 3 atau 4 santri, cukup setengah halaman buku.',
+    pilihan: [
+      { t: '<b>Garis bilangan</b> dari tujuh data. Tandai Q₁, Q₂, dan Q₃.', c: 'Data 2, 4, 5, 6, 8, 9, 12. Q₁ = 4, Q₂ = 6, Q₃ = 9.' },
+      { t: '<b>Dua kelompok data</b> yang rata-ratanya sama, tetapi jangkauannya berbeda.', c: 'A: 6, 7, 8 dan B: 3, 7, 11. Rata-ratanya sama-sama 7. Jangkauan A 2 dan B 8.' },
+      { t: 'Dua regu rata-ratanya sama. Jelaskan <b>regu mana yang kamu pilih untuk lomba</b>.', c: 'Pilih yang penyebarannya kecil karena hasilnya lebih ajek. Pilihan lain diterima bila alasannya memakai data.' }],
+    catatan: 'Nambahi dan diferensiasi produk: kelompok memilih menggambar, menulis, atau berbicara. Kriterianya sama untuk ketiganya: benar, jelas, ada alasan. 5 menit bekerja, 2 menit bertukar karya dengan kelompok sebelah; yang memilih berbicara menyampaikannya saat bertukar. Ketuk Contoh hanya bila kelompok buntu. Karya yang belum selesai diteruskan di asrama.' },
+
   { tipe: 'refleksi', id: 'refleksi', waktu: 3, n: 'Tutup', p: 3, label: 'Refleksi', judul: 'Sekarang, seberapa penuh gelasmu?',
     tujuan: [{ t: 'Aku bisa menentukan jangkauan dan menjelaskan artinya.', ulang: 'eks1' }, { t: 'Aku bisa menentukan Q1, Q2, dan Q3.', ulang: 'eks2' }, { t: 'Aku bisa menghitung jangkauan kuartil dan simpangan kuartil, lalu membandingkan dua kelompok data.', ulang: 'eks3' }],
     tiket: 'Jelaskan kepada temanmu: <b>mengapa jangkauan kuartil lebih cocok daripada jangkauan bila ada satu data ekstrem?</b>',
@@ -201,6 +205,10 @@ const SLIDES = [
   { tipe: 'rekap', waktu: 1, n: 'Tutup', p: 3, label: 'Rekap', judul: 'Hasil belajarmu di materi ini', catatan: 'Tutup dengan rekap. Tandai "Materi ini sudah selesai" saat mengakhiri pertemuan.' },
 
   /* ===== TAMBAHAN ===== */
+  { tipe: 'tinjau', id: 'tinjau3', waktu: 0, n: 'Tambahan', p: 0, label: 'Buku salah', judul: 'Di baris mana jawabannya mulai salah?',
+    kasus: { soal: 'Seorang murid mencari simpangan kuartil data dengan Q1 = 40, Q2 = 52, Q3 = 58.', s: 'Q1 = 40, Q3 = 58', baris: ['Jangkauan kuartil = Q3 − Q1 = 58 − 40 = 18.', 'Simpangan kuartil = jangkauan kuartil.', 'Jadi simpangan kuartilnya 18.'], salah: 1, sebab: 'Simpangan kuartil adalah <b>setengah</b> jangkauan kuartil: ½ × 18 = <b>9</b>.', singkat: 'lupa membagi 2', benar: '9' },
+    catatan: 'Baris pertama benar; kesalahan mulai di baris kedua.' },
+
   { tipe: 'kuis', id: 'kuis', waktu: 0, n: 'Tambahan', p: 0, label: 'Kuis', judul: 'Cek pemahamanmu', jumlah: { 1: 2, 2: 2, 3: 1 }, catatan: 'Lima soal acak dari seluruh materi, jadi dipakai sesudah pertemuan 3.' },
   { tipe: 'latihan', id: 'latihan', waktu: 0, n: 'Tambahan', p: 0, label: 'Latihan tambahan', judul: 'Soal selalu baru', levelNama: ['Satu langkah', 'Dua langkah', 'Bernalar'], catatan: 'Soal dibuat acak dengan angka berbeda dari seluruh materi.' }
 ];

@@ -94,7 +94,7 @@ const SLIDES = [
     soal: [{ t: 'ΔABC ≅ ΔDEF, AB = 9 cm. Panjang DE?', j: '9 cm' }, { t: 'ΔABC ≅ ΔDEF, ∠B = 50°, ∠C = 70°. Besar ∠D?', j: '60°' }, { t: 'Apakah bayangan refleksi selalu kongruen dengan bangun asalnya?', j: 'Ya' }, { t: 'Soal lama: bayangan (2, −3) oleh dilatasi pusat O, k = −2?', j: '(−4, 6)' }],
     catatan: 'Nomor 4 mengingatkan bahwa dilatasi mengubah ukuran, jadi tidak menghasilkan bangun kongruen bila k bukan 1 atau −1.' },
 
-  { tipe: 'syarat', id: 'eks2', waktu: 13, n: 'Niteni', p: 2, label: 'Eksplorasi', judul: 'Cukupkah tiga ukuran ini?',
+  { tipe: 'syarat', id: 'eks2', waktu: 12, n: 'Niteni', p: 2, label: 'Eksplorasi', judul: 'Cukupkah tiga ukuran ini?',
     soal: [{ n: 's.s.s', kode: 'sss', data: { AB: 6, BC: 5, AC: 4 }, pasti: true, t: 'Diketahui <b>tiga sisi</b>: AB = 6 cm, BC = 5 cm, AC = 4 cm. Bila temanmu membuat segitiga dengan ukuran ini, apakah pasti kongruen dengan ABC?', a: 'Tiga sisi hanya bisa disusun menjadi satu bentuk. Segitiga PQR sama persis dengan ABC, hanya dibalik.' },
            { n: 's.sd.s', kode: 'sas', data: { AB: 6, A: 50, AC: 4 }, pasti: true, t: 'Diketahui <b>dua sisi dan sudut yang diapitnya</b>: AB = 6 cm, ∠A = 50°, AC = 4 cm. Pasti kongruen?', a: 'Sudut A mengunci arah kedua sisi, sehingga sisi ketiga hanya punya satu kemungkinan.' },
            { n: 'sd.s.sd', kode: 'asa', data: { A: 50, AB: 6, B: 60 }, pasti: true, t: 'Diketahui <b>dua sudut dan sisi yang diapitnya</b>: ∠A = 50°, AB = 6 cm, ∠B = 60°. Pasti kongruen?', a: 'Kedua sinar dari A dan B hanya berpotongan di satu titik C.' },
@@ -103,7 +103,7 @@ const SLIDES = [
            { n: 'sd.sd.sd', kode: 'aaa', data: { A: 50, B: 60 }, pasti: false, t: 'Diketahui <b>tiga sudut</b>: 50°, 60°, dan 70°. Pasti kongruen?', a: 'Segitiga PQR punya sudut yang sama, tetapi lebih besar. Keduanya sebangun, belum tentu kongruen.' }],
     catatan: 'Urutan yang disarankan: s.s.s, lalu dua kasus "belum tentu" (s.s.sd, sd.sd.sd) agar murid kaget, baru syarat lainnya. Bila ada waktu, minta murid membuktikan s.s.s dengan sedotan atau lidi sepanjang 6, 5, dan 4 satuan.' },
 
-  { tipe: 'konsep', id: 'konsep2', waktu: 7, n: 'Niteni', p: 2, label: 'Konsep', judul: 'Syarat dua segitiga kongruen',
+  { tipe: 'konsep', id: 'konsep2', waktu: 6, n: 'Niteni', p: 2, label: 'Konsep', judul: 'Syarat dua segitiga kongruen',
     tab: [{ n: 's.s.s', h: '<p class="formula">sisi, sisi, sisi</p><p>Ketiga pasang sisi yang bersesuaian sama panjang.</p>' },
           { n: 's.sd.s', h: '<p class="formula">sisi, sudut, sisi</p><p>Dua pasang sisi sama panjang dan sudut yang <b>diapit</b> kedua sisi itu sama besar.</p>' },
           { n: 'sd.s.sd', h: '<p class="formula">sudut, sisi, sudut</p><p>Dua pasang sudut sama besar dan sisi yang <b>diapit</b> kedua sudut itu sama panjang.</p>' },
@@ -118,15 +118,11 @@ const SLIDES = [
     gambar: gbrLL,
     catatan: 'Tanda garis kecil pada sisi menunjukkan sisi yang sama panjang. Tekankan sisi bersama AC: sering terlupa padahal menjadi pasangan sisi ketiga.' },
 
-  { tipe: 'lengkapi', id: 'lengkapi2', waktu: 8, n: 'Nirokke', p: 2, label: 'Lengkapi langkah', judul: 'Bantuannya makin sedikit. Langkahmu makin banyak.',
+  { tipe: 'lengkapi', id: 'lengkapi2', waktu: 7, n: 'Nirokke', p: 2, label: 'Lengkapi langkah', judul: 'Bantuannya makin sedikit. Langkahmu makin banyak.',
     tahap: [{ n: 'Tinggal satu', kosong: 1, soal: 'Pada ΔABC dan ΔPQR: AB = PQ = 6 cm, ∠B = ∠Q = 50°, BC = QR = 8 cm. Syarat apa yang dipenuhi?', baris: [['AB = PQ = 6 cm', 'sisi'], ['∠B = ∠Q = 50°', 'sudut yang diapit'], ['BC = QR = 8 cm, jadi s.sd.s', 'sisi']], tanya: 'mengapa sudut B disebut sudut yang diapit?' },
             { n: 'Tinggal dua', kosong: 2, soal: 'Pada ΔABC dan ΔKLM: ∠A = ∠K = 40°, AB = KL = 7 cm, ∠B = ∠L = 65°. Tentukan syaratnya dan besar ∠M.', baris: [['∠A = ∠K, AB = KL, ∠B = ∠L', 'data'], ['ΔABC ≅ ΔKLM (sd.s.sd)', 'syarat'], ['∠M = 180° − 40° − 65° = 75°', 'jumlah sudut 180°']], tanya: 'sudut mana di ΔABC yang sama dengan ∠M?' },
             { n: 'Sendiri', kosong: 3, soal: 'Dua kuda-kuda atap berbentuk ΔPQR dan ΔSTU dengan PQ = ST = 5 m, QR = TU = 12 m, PR = SU = 13 m. Bila ∠Q = 90°, tentukan ∠T.', baris: [['PQ = ST, QR = TU, PR = SU', 'tiga pasang sisi'], ['ΔPQR ≅ ΔSTU (s.s.s)', 'syarat'], ['∠T = ∠Q = 90°', 'sudut bersesuaian']], tanya: 'mengapa tukang cukup memakai satu mal (cetakan) untuk semua kuda-kuda?' }],
     catatan: 'Tahap 3 mengaitkan dengan pekerjaan tukang: kuda-kuda yang kongruen dibuat dari satu mal.' },
-
-  { tipe: 'benar-salah', id: 'bs2', waktu: 4, n: 'Nirokke', p: 2, label: 'Kuis cepat', judul: 'Benar atau salah?',
-    pernyataan: [{ t: 'Dua segitiga yang ketiga pasang sudutnya sama besar pasti kongruen.', j: false, a: 'Bisa berbeda ukuran: sebangun, belum tentu kongruen.' }, { t: 'Bila ketiga pasang sisi sama panjang, dua segitiga pasti kongruen.', j: true, a: 'Itu syarat s.s.s.' }, { t: 'Pada syarat s.sd.s, sudutnya harus diapit kedua sisi itu.', j: true, a: 'Bila tidak diapit, bisa terjadi dua segitiga berbeda.' }, { t: 'Sisi bersama dua segitiga boleh dihitung sebagai sepasang sisi yang sama panjang.', j: true, a: 'Contohnya diagonal AC pada layang-layang.' }],
-    catatan: 'Murid menjawab dulu di buku, baru ketuk jawaban.' },
 
   { tipe: 'penentu', id: 'penentu2', waktu: 5, n: 'Nirokke', p: 2, label: 'Penentu', judul: 'Syarat dua segitiga kongruen', tp: ['TP2', 'TP3'], ulang: 'eks2',
     soal: [{ id: 'P-03', tp: 'TP2', soal: 'Pada ΔABC dan ΔPQR diketahui AB = PQ, ∠A = ∠P, dan AC = PR. Syarat kongruen yang dipenuhi adalah …', kunci: 0, alasan: 'Sudut A diapit sisi AB dan AC: s.sd.s.',
@@ -147,6 +143,14 @@ const SLIDES = [
              jawab: '<b>a.</b> ΔPAB ≅ ΔDCB (sd.s.sd): ∠A = ∠C = 90°, AB = CB = 15 m, ∠PBA = ∠DBC (bertolak belakang). <b>b.</b> AP = CD = 24 m.' }],
     catatan: 'J-03 memakai sudut bertolak belakang dari kelas VII. Gambarkan situasinya di papan bila murid kesulitan membayangkan. Soal yang tidak terpakai menjadi tugas asrama.' },
 
+  { tipe: 'karya', id: 'karya', waktu: 7, n: 'Nambahi', p: 2, label: 'Karya', judul: 'Pilih bentuk karyamu', durasi: 300,
+    soal: 'Tunjukkan pemahamanmu dengan cara yang paling kamu sukai. Kelompok 3 atau 4 santri, cukup setengah halaman buku.',
+    pilihan: [
+      { t: '<b>Dua segitiga kongruen</b> dengan posisi berbeda. Tandai sisi yang sama panjang.', c: 'Keduanya bersisi 3 cm, 4 cm, dan 5 cm, tetapi yang kedua diputar. Syaratnya s.s.s.' },
+      { t: '<b>Satu soal</b> mencari sisi dan sudut dari dua segitiga kongruen, lengkap dengan kuncinya.', c: '△ABC ≅ △PQR, AB = 6 cm, ∠B = 50°. Kunci: PQ = 6 cm dan ∠Q = 50°.' },
+      { t: 'Jelaskan <b>mengapa tiga sudut yang sama belum menjamin kongruen</b>.', c: 'Segitiga sama sisi 3 cm dan 6 cm sama-sama bersudut 60°, tetapi ukurannya berbeda.' }],
+    catatan: 'Nambahi dan diferensiasi produk: kelompok memilih menggambar, menulis, atau berbicara. Kriterianya sama untuk ketiganya: benar, jelas, ada alasan. 5 menit bekerja, 2 menit bertukar karya dengan kelompok sebelah; yang memilih berbicara menyampaikannya saat bertukar. Ketuk Contoh hanya bila kelompok buntu. Karya yang belum selesai diteruskan di asrama.' },
+
   { tipe: 'refleksi', id: 'refleksi', waktu: 3, n: 'Tutup', p: 2, label: 'Refleksi', judul: 'Sekarang, seberapa penuh gelasmu?',
     tujuan: [{ t: 'Aku bisa menentukan sisi dan sudut yang bersesuaian pada dua bangun kongruen.', ulang: 'eks1' }, { t: 'Aku bisa menyebut dan memakai syarat dua segitiga kongruen.', ulang: 'eks2' }, { t: 'Aku bisa menyelesaikan masalah sehari-hari dengan kekongruenan.', ulang: 'lengkapi2' }],
     tiket: 'Jelaskan kepada temanmu: <b>mengapa tiga sudut yang sama besar belum cukup untuk menjamin dua segitiga kongruen?</b>',
@@ -160,6 +164,10 @@ const SLIDES = [
   { tipe: 'rekap', waktu: 1, n: 'Tutup', p: 2, label: 'Rekap', judul: 'Hasil belajarmu di materi ini', catatan: 'Tutup dengan rekap. Tandai "Materi ini sudah selesai" saat mengakhiri pertemuan.' },
 
   /* ===== TAMBAHAN ===== */
+  { tipe: 'benar-salah', id: 'bs2', waktu: 0, n: 'Tambahan', p: 0, label: 'Kuis cepat', judul: 'Benar atau salah?',
+    pernyataan: [{ t: 'Dua segitiga yang ketiga pasang sudutnya sama besar pasti kongruen.', j: false, a: 'Bisa berbeda ukuran: sebangun, belum tentu kongruen.' }, { t: 'Bila ketiga pasang sisi sama panjang, dua segitiga pasti kongruen.', j: true, a: 'Itu syarat s.s.s.' }, { t: 'Pada syarat s.sd.s, sudutnya harus diapit kedua sisi itu.', j: true, a: 'Bila tidak diapit, bisa terjadi dua segitiga berbeda.' }, { t: 'Sisi bersama dua segitiga boleh dihitung sebagai sepasang sisi yang sama panjang.', j: true, a: 'Contohnya diagonal AC pada layang-layang.' }],
+    catatan: 'Murid menjawab dulu di buku, baru ketuk jawaban.' },
+
   { tipe: 'kuis', id: 'kuis', waktu: 0, n: 'Tambahan', p: 0, label: 'Kuis', judul: 'Cek pemahamanmu', jumlah: { 1: 2, 2: 2, 3: 1 }, catatan: 'Lima soal acak dari seluruh materi, jadi dipakai sesudah pertemuan 2.' },
   { tipe: 'latihan', id: 'latihan', waktu: 0, n: 'Tambahan', p: 0, label: 'Latihan tambahan', judul: 'Soal selalu baru', levelNama: ['Satu langkah', 'Dua langkah', 'Bernalar'], catatan: 'Soal dibuat acak dengan angka berbeda dari seluruh materi.' }
 ];

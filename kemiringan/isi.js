@@ -141,13 +141,13 @@ const SLIDES = [
     soal: [{ t: 'Tentukan kemiringan garis melalui (0, 1) dan (2, 7).', j: '3' }, { t: 'Berapa kemiringan garis mendatar?', j: '0' }, { t: 'Ubah 3x + y = 4 menjadi bentuk y = …', j: 'y = −3x + 4' }, { t: 'Soal lama: hitung −2 × ½.', j: '−1' }],
     catatan: 'Nomor 4 menyiapkan syarat tegak lurus.' },
 
-  { tipe: 'grafik', id: 'eks3', waktu: 12, n: 'Niteni', p: 3, label: 'Eksplorasi', judul: 'Sejajar dan tegak lurus',
+  { tipe: 'grafik', id: 'eks3', waktu: 11, n: 'Niteni', p: 3, label: 'Eksplorasi', judul: 'Sejajar dan tegak lurus',
     soal: [{ n: 'Buat sejajar', y: true, bebas: true, acuan: [2, 1], mDaftar: [-3, -2, -1, -1 / 2, -1 / 3, 0, 1 / 3, 1 / 2, 1, 2, 3], mAwal: 1, cAwal: -2, R: [-5, 5, -4, 5], t: 'Garis putus-putus adalah y = 2x + 1. Ubah m dan c sampai garismu sejajar dengannya tetapi tidak berimpit.', a: '' },
            { n: 'Buat tegak lurus', y: true, bebas: true, acuan: [2, 1], mDaftar: [-3, -2, -1, -1 / 2, -1 / 3, 0, 1 / 3, 1 / 2, 1, 2, 3], mAwal: 1, cAwal: 0, R: [-5, 5, -4, 5], t: 'Sekarang cari m yang membuat garismu tegak lurus dengan garis acuan. Perhatikan nilai m × m acuan.', a: '' },
            { n: 'Acuan lain', y: true, bebas: true, acuan: [-1 / 3, 2], mDaftar: [-3, -2, -1, -1 / 2, -1 / 3, 0, 1 / 3, 1 / 2, 1, 2, 3], mAwal: 1, cAwal: 0, R: [-5, 5, -4, 5], t: 'Garis acuan y = −⅓x + 2. Cari garis yang tegak lurus dengannya dan memotong sumbu y di (0, −1).', a: '' }],
     catatan: 'Pilihan m dibatasi pada bilangan bulat dan pecahan ½ serta ⅓. Temuan yang diarahkan: sejajar berarti m sama; tegak lurus berarti m × m acuan = −1. Ayo Berpikir Kritis halaman 230 (Durahman dan Burhan): kedua pendapat benar.' },
 
-  { tipe: 'konsep', id: 'konsep3', waktu: 7, n: 'Niteni', p: 3, label: 'Konsep', judul: 'Gradien dari persamaan',
+  { tipe: 'konsep', id: 'konsep3', waktu: 6, n: 'Niteni', p: 3, label: 'Konsep', judul: 'Gradien dari persamaan',
     tab: [{ n: 'y = mx + c', h: '<p class="lead">Gradien garis y = mx + c adalah <b>m</b>, koefisien x.</p><p>y = 3x + 2 bergradien 3. y = −2x + 4 bergradien −2.</p>' },
           { n: 'ax + by = c', h: '<p class="lead">Ubah dulu ke bentuk y = …</p><p class="formula">' + runtut('2y − 10x = 8 | 2y = 10x + 8 | y = 5x + 4') + '</p><p>Gradiennya 5.</p>' },
           { n: 'Sejajar', h: '<p class="lead">Dua garis sejajar punya gradien yang sama.</p><p class="formula">m₁ = m₂</p><p>y = 2x + 1 sejajar dengan y = 2x − 3.</p>' },
@@ -160,10 +160,6 @@ const SLIDES = [
     langkah: [['Ubah ke y = …', runtut('2y = −3x + 6 | y = −(3/2)x + 3')], ['Gradien', 'm = −3/2'], ['Sejajar', 'm sama, yaitu −3/2'], ['Tegak lurus', runtut('−3/2 × m₂ = −1 | m₂ = 2/3')]],
     gambar: k => `<div style="display:grid;gap:.6em;align-content:center;height:100%;font:800 1.6em/1.3 var(--fd);text-align:center"><p>3x + 2y = 6</p>${k >= 2 ? '<p style="color:var(--acc)">m = −3/2</p>' : ''}${k >= 3 ? '<p>sejajar: m = −3/2</p>' : ''}${k >= 4 ? '<p style="color:var(--ok)">tegak lurus: m = 2/3</p>' : ''}</div>`,
     catatan: 'Cek tegak lurus: −3/2 × 2/3 = −1.' },
-
-  { tipe: 'tinjau', id: 'tinjau3', waktu: 5, n: 'Nirokke', p: 3, label: 'Buku salah', judul: 'Di baris mana jawabannya mulai salah?',
-    kasus: { soal: 'Seorang murid mencari gradien garis yang tegak lurus dengan y = 4x − 1.', s: 'y = 4x − 1', baris: ['Gradien garis y = 4x − 1 adalah 4.', 'Garis yang tegak lurus punya gradien yang berlawanan tanda.', 'Jadi gradiennya −4.'], salah: 1, sebab: 'Syaratnya m₁ × m₂ = −1. Karena 4 × (−4) = −16, gradien yang benar <b>−¼</b>.', singkat: 'tegak lurus dikira cukup berlawanan tanda', benar: '−¼' },
-    catatan: 'Baris 1 benar; kesalahan mulai di baris 2.' },
 
   { tipe: 'lengkapi', id: 'lengkapi3', waktu: 7, n: 'Nirokke', p: 3, label: 'Lengkapi langkah', judul: 'Dari persamaan dan titik ke gradien',
     tahap: [{ n: 'Tinggal satu', kosong: 1, soal: 'Tentukan gradien garis 2y − 10x = 8.', baris: [['2y = 10x + 8', 'pindahkan −10x'], ['y = 5x + 4', 'kedua ruas dibagi 2'], ['m = 5', 'koefisien x']], tanya: 'berapa gradien garis yang tegak lurus dengannya?' },
@@ -190,6 +186,14 @@ const SLIDES = [
              jawab: '<b>a.</b> m_PQ = 2/4 = ½ dan m_PS = 2 : (−1) = −2. Hasil kalinya ½ × (−2) = −1, jadi tegak lurus. <b>b.</b> R(3, 4).' }],
     catatan: 'J-01 dari buku siswa halaman 228. J-02 terinspirasi Ayo Berpikir Kreatif halaman 230. Soal yang tidak terpakai menjadi tugas asrama.' },
 
+  { tipe: 'karya', id: 'karya', waktu: 7, n: 'Nambahi', p: 3, label: 'Karya', judul: 'Pilih bentuk karyamu', durasi: 300,
+    soal: 'Tunjukkan pemahamanmu dengan cara yang paling kamu sukai. Kelompok 3 atau 4 santri, cukup setengah halaman buku.',
+    pilihan: [
+      { t: '<b>Jalur landai</b> dengan kemiringan 1/4 di kertas berpetak.', c: 'Mulai dari (0, 0) sampai (8, 2). Naik 2, mendatar 8, jadi 2 : 8 = 1/4.' },
+      { t: '<b>Satu soal</b> dua titik yang gradiennya −2, lengkap dengan kuncinya.', c: 'A(1, 5) dan B(3, 1). Kunci: (1 − 5) : (3 − 1) = −4 : 2 = −2.' },
+      { t: 'Jelaskan <b>mengapa gradien garis mendatar 0</b>, sedangkan garis tegak tidak mempunyai gradien.', c: 'Pada garis mendatar, perubahan tegaknya 0. Pada garis tegak, perubahan mendatarnya 0, dan pembagian dengan 0 tidak terdefinisi.' }],
+    catatan: 'Nambahi dan diferensiasi produk: kelompok memilih menggambar, menulis, atau berbicara. Kriterianya sama untuk ketiganya: benar, jelas, ada alasan. 5 menit bekerja, 2 menit bertukar karya dengan kelompok sebelah; yang memilih berbicara menyampaikannya saat bertukar. Ketuk Contoh hanya bila kelompok buntu. Karya yang belum selesai diteruskan di asrama.' },
+
   { tipe: 'refleksi', id: 'refleksi', waktu: 3, n: 'Tutup', p: 3, label: 'Refleksi', judul: 'Sekarang, seberapa penuh gelasmu?',
     tujuan: [{ t: 'Aku bisa menghitung kemiringan dari naik dan mendatar.', ulang: 'eks1' }, { t: 'Aku bisa menghitung kemiringan dari dua titik.', ulang: 'eks2' }, { t: 'Aku bisa memakai syarat sejajar dan tegak lurus.', ulang: 'eks3' }],
     tiket: 'Jelaskan kepada temanmu: <b>mengapa garis bergradien 4 tidak tegak lurus dengan garis bergradien −4?</b>',
@@ -203,6 +207,10 @@ const SLIDES = [
   { tipe: 'rekap', waktu: 1, n: 'Tutup', p: 3, label: 'Rekap', judul: 'Hasil belajarmu di materi ini', catatan: 'Tutup dengan rekap. Tandai "Materi ini sudah selesai" saat mengakhiri pertemuan.' },
 
   /* ===== TAMBAHAN ===== */
+  { tipe: 'tinjau', id: 'tinjau3', waktu: 0, n: 'Tambahan', p: 0, label: 'Buku salah', judul: 'Di baris mana jawabannya mulai salah?',
+    kasus: { soal: 'Seorang murid mencari gradien garis yang tegak lurus dengan y = 4x − 1.', s: 'y = 4x − 1', baris: ['Gradien garis y = 4x − 1 adalah 4.', 'Garis yang tegak lurus punya gradien yang berlawanan tanda.', 'Jadi gradiennya −4.'], salah: 1, sebab: 'Syaratnya m₁ × m₂ = −1. Karena 4 × (−4) = −16, gradien yang benar <b>−¼</b>.', singkat: 'tegak lurus dikira cukup berlawanan tanda', benar: '−¼' },
+    catatan: 'Baris 1 benar; kesalahan mulai di baris 2.' },
+
   { tipe: 'kuis', id: 'kuis', waktu: 0, n: 'Tambahan', p: 0, label: 'Kuis', judul: 'Cek pemahamanmu', jumlah: { 1: 2, 2: 2, 3: 1 }, catatan: 'Lima soal acak dari seluruh materi, jadi dipakai sesudah pertemuan 3.' },
   { tipe: 'latihan', id: 'latihan', waktu: 0, n: 'Tambahan', p: 0, label: 'Latihan tambahan', judul: 'Soal selalu baru', levelNama: ['Satu langkah', 'Dua langkah', 'Bernalar'], catatan: 'Soal dibuat acak dengan angka berbeda dari seluruh materi.' }
 ];

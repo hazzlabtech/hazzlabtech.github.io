@@ -194,13 +194,13 @@ const SLIDES = [
     soal: [{ t: 'Data 2, 3, 3, 4, 8: tentukan modus, median, dan rata-ratanya.', j: '3, 3, dan 4' }, { t: 'Rata-rata 5 data adalah 6. Berapa jumlah kelima data itu?', j: '30' }, { t: 'Median data 1, 4, 6, 9?', j: '5' }, { t: 'Nilai 7 (4 siswa), 8 (6 siswa). Rata-ratanya?', j: '7,6' }],
     catatan: 'Nomor 2 menyiapkan soal nilai yang hilang.' },
 
-  { tipe: 'data', id: 'eks4', waktu: 12, n: 'Niteni', p: 4, label: 'Eksplorasi', judul: 'Satu data ekstrem, apa yang berubah?',
+  { tipe: 'data', id: 'eks4', waktu: 11, n: 'Niteni', p: 4, label: 'Eksplorasi', judul: 'Satu data ekstrem, apa yang berubah?',
     soal: [{ n: 'Uang saku', mode: 'semua', data: [5, 5, 6, 6, 6, 7, 8], R: [4, 20], satuan: '', t: 'Uang saku mingguan 7 santri (puluh ribu rupiah). Seorang santri baru membawa 20 (Rp200 ribu). Ketuk kolom 20. Mana yang berubah banyak: modus, median, atau rata-rata?', a: '' },
            { n: 'Buat sama', mode: 'semua', data: [7, 8, 8, 9], R: [1, 10], t: 'Tambah atau hapus data sampai modus, median, dan rata-ratanya sama-sama 8.', a: '' },
            { n: 'Rata-rata 6, median 7', mode: 'semua', data: [], R: [1, 10], t: 'Mulai dari kosong. Buat 5 data dengan rata-rata 6 tetapi median 7.', a: '' }],
     catatan: 'Soal 1: rata-rata naik dari sekitar 6,14 menjadi 7,88, median tetap 6. Jadi bila ada data ekstrem, median lebih mewakili. Soal 2 dan 3 dari Ayo Berpikir Kreatif di buku siswa halaman 273; contoh jawaban soal 3: 2, 5, 7, 8, 8.' },
 
-  { tipe: 'konsep', id: 'konsep4', waktu: 7, n: 'Niteni', p: 4, label: 'Konsep', judul: 'Memilih ukuran yang tepat',
+  { tipe: 'konsep', id: 'konsep4', waktu: 6, n: 'Niteni', p: 4, label: 'Konsep', judul: 'Memilih ukuran yang tepat',
     tab: [{ n: 'Modus', h: '<p class="lead">Pakai modus untuk data yang tidak bisa dirata-rata atau untuk mencari yang paling banyak.</p><p>Ukuran sandal, menu favorit, warna seragam.</p>' },
           { n: 'Median', h: '<p class="lead">Pakai median bila ada data ekstrem (jauh lebih besar atau lebih kecil).</p><p>Uang saku santri: satu santri membawa jauh lebih banyak, median tetap mewakili kebanyakan santri.</p>' },
           { n: 'Rata-rata', h: '<p class="lead">Pakai rata-rata bila data tidak memiliki nilai ekstrem dan semua nilai penting.</p><p>Rata-rata nilai ulangan kelas, rata-rata sampah per kamar.</p>' },
@@ -212,10 +212,6 @@ const SLIDES = [
     langkah: [['Jumlah 9 anak', runtut('9 × 56 = 504 kg')], ['Jumlah 10 anak', runtut('10 × 56,7 = 567 kg')], ['Berat Doni', runtut('567 − 504 = 63 kg')], ['Periksa', 'Doni lebih berat dari rata-rata semula, jadi rata-ratanya naik. Masuk akal.']],
     gambar: k => kartuTeks(['<p>9 anak: rata-rata 56 kg</p><p>10 anak: rata-rata 56,7 kg</p>', k >= 1 ? '<p style="color:var(--acc)">jumlah 9 anak = 504</p>' : '', k >= 2 ? '<p style="color:var(--acc)">jumlah 10 anak = 567</p>' : '', k >= 3 ? '<p style="color:var(--ok)">Doni = 63 kg</p>' : '']),
     catatan: 'Soal Latihan 6.1 nomor 5 di buku siswa halaman 275 (di buku namanya tertulis Domi dan Doni).' },
-
-  { tipe: 'tinjau', id: 'tinjau4', waktu: 5, n: 'Nirokke', p: 4, label: 'Buku salah', judul: 'Di baris mana jawabannya mulai salah?',
-    kasus: { soal: 'Seorang murid mencari median data 9, 2, 7, 4, 6.', s: '9, 2, 7, 4, 6', baris: ['Banyak data 5, jadi median adalah data ke-3.', 'Data ke-3 adalah 7.', 'Jadi mediannya 7.'], salah: 1, sebab: 'Data belum diurutkan. Setelah diurutkan: 2, 4, 6, 7, 9, data ke-3 adalah <b>6</b>.', singkat: 'lupa mengurutkan data', benar: '6' },
-    catatan: 'Baris pertama benar; kesalahan mulai di baris kedua karena data belum diurutkan.' },
 
   { tipe: 'lengkapi', id: 'lengkapi4', waktu: 7, n: 'Nirokke', p: 4, label: 'Lengkapi langkah', judul: 'Bantuannya makin sedikit. Langkahmu makin banyak.',
     tahap: [{ n: 'Tinggal satu', kosong: 1, soal: 'Rata-rata 4 kali kuis Ali adalah 75. Berapa nilai kuis kelima agar rata-ratanya 78?', baris: [['jumlah 4 kuis = 4 × 75 = 300', 'jumlah lama'], ['jumlah 5 kuis = 5 × 78 = 390', 'jumlah baru'], ['kuis kelima = 390 − 300', 'selisih'], ['kuis kelima = 90', 'hasil']], tanya: 'mungkinkah rata-ratanya naik menjadi 98?' },
@@ -242,6 +238,14 @@ const SLIDES = [
              jawab: 'Contoh <b>a.</b> 3, 5, 5, 5, 7: modus, median, dan rata-ratanya 5. <b>b.</b> 3, 3, 4, 10, 10: jumlahnya 30 sehingga rata-ratanya 6, dan data ke-3 setelah diurutkan adalah 4. Banyak jawaban lain yang juga benar.' }],
     catatan: 'J-01 dan J-02 dari Soal Latihan 6.1 nomor 8 dan 10 di buku siswa halaman 276 sampai 277. Soal yang tidak terpakai menjadi tugas asrama.' },
 
+  { tipe: 'karya', id: 'karya', waktu: 7, n: 'Nambahi', p: 4, label: 'Karya', judul: 'Pilih bentuk karyamu', durasi: 300,
+    soal: 'Tunjukkan pemahamanmu dengan cara yang paling kamu sukai. Kelompok 3 atau 4 santri, cukup setengah halaman buku.',
+    pilihan: [
+      { t: '<b>Diagram batang</b> kecil dari data buatanmu. Tandai modusnya.', c: 'Ukuran sandal 38 ada 2, 39 ada 5, 40 ada 3. Modusnya 39 karena paling sering muncul.' },
+      { t: '<b>Lima data</b> yang rata-ratanya 7, lengkap dengan buktinya.', c: '5, 6, 7, 8, 9. Jumlahnya 35, dan 35 : 5 = 7.' },
+      { t: 'Jelaskan <b>kapan median lebih tepat</b> daripada rata-rata.', c: 'Saat ada data yang jauh berbeda. Uang saku 5, 5, 6, 6, 50 (ribu): rata-ratanya 14,4, mediannya 6 dan lebih mewakili.' }],
+    catatan: 'Nambahi dan diferensiasi produk: kelompok memilih menggambar, menulis, atau berbicara. Kriterianya sama untuk ketiganya: benar, jelas, ada alasan. 5 menit bekerja, 2 menit bertukar karya dengan kelompok sebelah; yang memilih berbicara menyampaikannya saat bertukar. Ketuk Contoh hanya bila kelompok buntu. Karya yang belum selesai diteruskan di asrama.' },
+
   { tipe: 'refleksi', id: 'refleksi', waktu: 3, n: 'Tutup', p: 4, label: 'Refleksi', judul: 'Sekarang, seberapa penuh gelasmu?',
     tujuan: [{ t: 'Aku bisa menentukan modus.', ulang: 'eks1' }, { t: 'Aku bisa menentukan median, juga untuk data genap.', ulang: 'eks2' }, { t: 'Aku bisa menghitung rata-rata, juga dari tabel frekuensi.', ulang: 'eks3' }, { t: 'Aku bisa memilih ukuran yang tepat dan memakai jumlah = rata-rata × banyak data.', ulang: 'eks4' }],
     tiket: 'Jelaskan kepada temanmu: <b>mengapa uang saku santri lebih baik diwakili median daripada rata-rata bila ada satu santri yang uang sakunya jauh lebih besar?</b>',
@@ -255,6 +259,10 @@ const SLIDES = [
   { tipe: 'rekap', waktu: 1, n: 'Tutup', p: 4, label: 'Rekap', judul: 'Hasil belajarmu di materi ini', catatan: 'Tutup dengan rekap. Tandai "Materi ini sudah selesai" saat mengakhiri pertemuan.' },
 
   /* ===== TAMBAHAN ===== */
+  { tipe: 'tinjau', id: 'tinjau4', waktu: 0, n: 'Tambahan', p: 0, label: 'Buku salah', judul: 'Di baris mana jawabannya mulai salah?',
+    kasus: { soal: 'Seorang murid mencari median data 9, 2, 7, 4, 6.', s: '9, 2, 7, 4, 6', baris: ['Banyak data 5, jadi median adalah data ke-3.', 'Data ke-3 adalah 7.', 'Jadi mediannya 7.'], salah: 1, sebab: 'Data belum diurutkan. Setelah diurutkan: 2, 4, 6, 7, 9, data ke-3 adalah <b>6</b>.', singkat: 'lupa mengurutkan data', benar: '6' },
+    catatan: 'Baris pertama benar; kesalahan mulai di baris kedua karena data belum diurutkan.' },
+
   { tipe: 'kuis', id: 'kuis', waktu: 0, n: 'Tambahan', p: 0, label: 'Kuis', judul: 'Cek pemahamanmu', jumlah: { 1: 2, 2: 2, 3: 1 }, catatan: 'Lima soal acak dari seluruh materi, jadi dipakai sesudah pertemuan 4.' },
   { tipe: 'latihan', id: 'latihan', waktu: 0, n: 'Tambahan', p: 0, label: 'Latihan tambahan', judul: 'Soal selalu baru', levelNama: ['Satu langkah', 'Dua langkah', 'Bernalar'], catatan: 'Soal dibuat acak dengan angka berbeda dari seluruh materi.' }
 ];

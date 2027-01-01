@@ -210,10 +210,6 @@ const SLIDES = [
     gambar: () => batangSVG([['ya', 18], ['tidak', 2]], '20 anggota klub sepak bola'),
     catatan: 'Mirip Contoh 4.10 buku (membaca kritis). Kaitkan dengan KBC: jujur saat menyampaikan hasil survei.' },
 
-  { tipe: 'benar-salah', id: 'bs4', waktu: 4, n: 'Nirokke', p: 4, label: 'Kuis cepat', judul: 'Benar atau salah?',
-    pernyataan: [{ t: 'Sampel adalah bagian dari populasi.', j: true, a: 'Sampel himpunan bagian dari populasi.' }, { t: 'Bertanya kepada teman sebangku adalah cara memilih sampel acak.', j: false, a: 'Santri lain tidak punya peluang terpilih yang sama.' }, { t: 'Mengundi nomor induk dari kotak yang dikocok menghasilkan sampel acak.', j: true, a: 'Setiap santri punya peluang terpilih yang sama.' }, { t: 'Sampel yang besar pasti representatif.', j: false, a: 'Sampel besar dari satu kelompok tetap berat sebelah.' }],
-    catatan: 'Murid menjawab dulu di buku, baru ketuk jawaban.' },
-
   { tipe: 'penentu', id: 'penentu4', waktu: 5, n: 'Nirokke', p: 4, label: 'Penentu', judul: 'Memilih sampel', tp: ['TP4'], ulang: 'eks4',
     soal: [{ id: 'P-07', tp: 'TP4', soal: 'Pengurus ingin tahu menu sarapan favorit 600 santri. Cara memilih sampel yang paling baik adalah …', kunci: 0, alasan: 'Undian dari seluruh asrama memberi setiap santri peluang terpilih yang sama, dan 60 santri cukup banyak.',
              opsi: [{ t: 'mengundi 60 nomor induk dari seluruh asrama' }, { t: 'bertanya kepada 60 santri dari satu kamar', s: 'Satu kamar belum tentu mewakili seluruh asrama.' }, { t: 'bertanya kepada 60 santri yang antre paling depan', s: 'Yang paling cepat antre mungkin punya kebiasaan tertentu.' }, { t: 'mengundi 5 nomor induk dari seluruh asrama', s: 'Acak sudah baik, tetapi 5 dari 600 terlalu sedikit.' }] },
@@ -221,10 +217,10 @@ const SLIDES = [
              opsi: [{ t: '60 santri yang ditanya' }, { t: '600 santri', s: 'Itu populasinya.' }, { t: 'jam tidur santri', s: 'Itu data yang diteliti.' }, { t: '540 santri yang tidak ditanya', s: 'Sampel adalah yang diambil datanya.' }] }],
     catatan: PENENTU_CAT },
 
-  { tipe: 'jalur', id: 'jalur4', waktu: 10, n: 'Nirokke', p: 4, label: 'Latihan bertingkat', judul: 'Lanjutkan isi gelasmu', durasi: 480, banyak: [2, 2, 1], tag: 'sampel', soal: 'Kerjakan soal di tingkatmu. <b>Sebutkan dulu populasi dan sampelnya.</b>', tugas: JALUR_TUGAS, catatan: '8 menit kerja, 2 menit mencocokkan. ' + JALUR_CAT },
+  { tipe: 'jalur', id: 'jalur4', waktu: 8, n: 'Nirokke', p: 4, label: 'Latihan bertingkat', judul: 'Lanjutkan isi gelasmu', durasi: 360, banyak: [2, 2, 1], tag: 'sampel', soal: 'Kerjakan soal di tingkatmu. <b>Sebutkan dulu populasi dan sampelnya.</b>', tugas: JALUR_TUGAS, catatan: '6 menit kerja, 2 menit mencocokkan. ' + JALUR_CAT },
 
-  { tipe: 'juara', id: 'juara', waktu: 7, n: 'Nambahi', p: 4, label: 'Soal juara', judul: 'Pilih satu soal, pikirkan sampai tuntas', durasi: 360,
-    aturan: 'Enam menit. Tiga menit pertama tanpa petunjuk. Tulis yang sudah dicoba, termasuk yang gagal.',
+  { tipe: 'juara', id: 'juara', waktu: 6, n: 'Nambahi', p: 4, label: 'Soal juara', judul: 'Pilih satu soal, pikirkan sampai tuntas', durasi: 300,
+    aturan: 'Lima menit. Tiga menit pertama tanpa petunjuk. Tulis yang sudah dicoba, termasuk yang gagal.',
     soal: [{ id: 'J-01', tp: 'TP1', judul: 'Aturan dua dadu', t: 'Dalam lomba asrama, dua dadu dilempar bersamaan.<br><br><b>a.</b> Berapa banyak titik sampelnya?<br><b>b.</b> Jumlah mata dadu berapa yang paling mungkin muncul? Berapa peluangnya?<br><b>c.</b> Ali memilih aturan "jumlah 2 atau 12", Budi memilih "jumlah 7". Siapa yang lebih untung?', petunjuk: ['Buat tabel 6 × 6.', 'Hitung titik sampel pada setiap diagonal jumlah.'],
              jawab: '<b>a.</b> 36. <b>b.</b> Jumlah 7: 6 titik, P = 6/36 = 1/6. <b>c.</b> Budi: P(jumlah 7) = 6/36, sedangkan P(jumlah 2 atau 12) = 2/36.' },
            { id: 'J-02', tp: 'TP3', judul: 'Hadiah kuis koperasi', t: 'Roda kuis dibagi 8 juring sama besar: 1 juring KITAB, 2 juring PULPEN, sisanya COBA LAGI. Roda diputar 160 kali.<br><br><b>a.</b> Berapa frekuensi harapan KITAB?<br><b>b.</b> Berapa frekuensi harapan PULPEN?<br><b>c.</b> Koperasi hanya punya 30 pulpen. Cukupkah? Jelaskan.', petunjuk: ['P(KITAB) = 1/8, P(PULPEN) = 2/8.', 'Bandingkan frekuensi harapan dengan persediaan.'],
@@ -232,6 +228,14 @@ const SLIDES = [
            { id: 'J-03', tp: 'TP4', judul: 'Survei olahraga sore', t: 'OSIM bertanya kepada 40 anggota klub sepak bola, 38 menjawab suka olahraga sore. Lalu OSIM menulis "95% santri suka olahraga sore."<br><br><b>a.</b> Apa populasi dan sampelnya?<br><b>b.</b> Apakah kesimpulan itu dapat dipercaya? Jelaskan.<br><b>c.</b> Usulkan cara memilih sampel yang lebih baik.', petunjuk: ['Siapa yang ingin diketahui pendapatnya, dan siapa yang benar-benar ditanya?', 'Apakah setiap santri punya peluang yang sama untuk ditanya?'],
              jawab: '<b>a.</b> Populasi: seluruh santri. Sampel: 40 anggota klub sepak bola. <b>b.</b> Tidak; sampelnya tidak acak dan hanya dari kelompok yang suka olahraga. <b>c.</b> Misalnya mengundi 40 nomor induk dari seluruh kamar.' }],
     catatan: 'J-03 mengaitkan dengan KBC: jujur saat menyampaikan hasil survei. Soal yang tidak terpakai menjadi tugas asrama.' },
+
+  { tipe: 'karya', id: 'karya', waktu: 7, n: 'Nambahi', p: 4, label: 'Karya', judul: 'Pilih bentuk karyamu', durasi: 300,
+    soal: 'Tunjukkan pemahamanmu dengan cara yang paling kamu sukai. Kelompok 3 atau 4 santri, cukup setengah halaman buku.',
+    pilihan: [
+      { t: '<b>Diagram pohon</b> atau tabel ruang sampel dua keping uang logam.', c: 'AA, AG, GA, GG: ada 4 hasil. Peluang muncul dua angka adalah ¼.' },
+      { t: '<b>Satu soal</b> frekuensi harapan yang jawabannya 20, lengkap dengan kuncinya.', c: 'Dadu dilempar 120 kali. Berapa kali mata 5 diharapkan muncul? Kunci: 1/6 × 120 = 20 kali.' },
+      { t: 'Jelaskan <b>mengapa bertanya hanya kepada teman sekamar</b> belum mewakili seluruh santri.', c: 'Kebiasaan teman sekamar sering mirip, dan santri lain tidak terwakili. Pilih acak dari semua kelas dan kamar.' }],
+    catatan: 'Nambahi dan diferensiasi produk: kelompok memilih menggambar, menulis, atau berbicara. Kriterianya sama untuk ketiganya: benar, jelas, ada alasan. 5 menit bekerja, 2 menit bertukar karya dengan kelompok sebelah; yang memilih berbicara menyampaikannya saat bertukar. Ketuk Contoh hanya bila kelompok buntu. Karya yang belum selesai diteruskan di asrama.' },
 
   { tipe: 'refleksi', id: 'refleksi', waktu: 3, n: 'Tutup', p: 4, label: 'Refleksi', judul: 'Sekarang, seberapa penuh gelasmu?',
     tujuan: [{ t: 'Aku bisa menentukan ruang sampel dan peluang teoretis suatu kejadian.', ulang: 'eks1' }, { t: 'Aku bisa menghitung frekuensi relatif dan menjelaskan hubungannya dengan peluang teoretis.', ulang: 'eks2' }, { t: 'Aku bisa menghitung frekuensi harapan.', ulang: 'eks3' }, { t: 'Aku bisa menilai apakah sebuah sampel acak dan representatif.', ulang: 'eks4' }],
@@ -246,6 +250,10 @@ const SLIDES = [
   { tipe: 'rekap', waktu: 1, n: 'Tutup', p: 4, label: 'Rekap', judul: 'Hasil belajarmu di materi ini', catatan: 'Tutup dengan rekap. Tandai "Materi ini sudah selesai" saat mengakhiri pertemuan.' },
 
   /* ===== TAMBAHAN ===== */
+  { tipe: 'benar-salah', id: 'bs4', waktu: 0, n: 'Tambahan', p: 0, label: 'Kuis cepat', judul: 'Benar atau salah?',
+    pernyataan: [{ t: 'Sampel adalah bagian dari populasi.', j: true, a: 'Sampel himpunan bagian dari populasi.' }, { t: 'Bertanya kepada teman sebangku adalah cara memilih sampel acak.', j: false, a: 'Santri lain tidak punya peluang terpilih yang sama.' }, { t: 'Mengundi nomor induk dari kotak yang dikocok menghasilkan sampel acak.', j: true, a: 'Setiap santri punya peluang terpilih yang sama.' }, { t: 'Sampel yang besar pasti representatif.', j: false, a: 'Sampel besar dari satu kelompok tetap berat sebelah.' }],
+    catatan: 'Murid menjawab dulu di buku, baru ketuk jawaban.' },
+
   { tipe: 'kuis', id: 'kuis', waktu: 0, n: 'Tambahan', p: 0, label: 'Kuis', judul: 'Cek pemahamanmu', jumlah: { 1: 2, 2: 2, 3: 1 }, catatan: 'Lima soal acak dari seluruh materi, jadi dipakai sesudah pertemuan 4.' },
   { tipe: 'latihan', id: 'latihan', waktu: 0, n: 'Tambahan', p: 0, label: 'Latihan tambahan', judul: 'Soal selalu baru', levelNama: ['Satu langkah', 'Dua langkah', 'Bernalar'], catatan: 'Soal dibuat acak dengan angka berbeda dari seluruh materi.' }
 ];

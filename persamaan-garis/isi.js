@@ -194,13 +194,13 @@ const SLIDES = [
     soal: [{ t: 'Persamaan garis melalui (2, 1) yang sejajar y = 3x?', j: 'y = 3x − 5' }, { t: 'Ubah y = ½x + 2 ke bentuk ax + by = c.', j: 'x − 2y = −4' }, { t: 'Persamaan garis melalui (1, 4) dan (3, 8)?', j: 'y = 2x + 2' }, { t: 'Pada y = 3x + 6, di mana garis memotong sumbu y?', j: '(0, 6)' }],
     catatan: 'Nomor 4 menyiapkan arti c sebagai nilai awal.' },
 
-  { tipe: 'grafik', id: 'eks4', waktu: 11, n: 'Niteni', p: 4, label: 'Eksplorasi', judul: 'Dua data, satu garis',
+  { tipe: 'grafik', id: 'eks4', waktu: 10, n: 'Niteni', p: 4, label: 'Eksplorasi', judul: 'Dua data, satu garis',
     soal: [{ n: 'Lilin', y: true, cari: [[1, 7], [3, 3]], R: [-1, 6, -1, 10], t: 'Lilin menyala. Setelah 1 jam tingginya 7 cm, setelah 3 jam tingginya 3 cm. Cari garisnya. Berapa tinggi mula-mula? Kapan lilin habis?', a: 'Tinggi mula-mula 9 cm (titik potong sumbu y). Lilin memendek 2 cm tiap jam dan habis setelah 4,5 jam.' },
            { n: 'Pegas', y: true, cari: [[1, 7], [3, 11]], R: [-1, 6, -1, 14], t: 'Pegas diberi beban 1 kg panjangnya 7 cm, beban 3 kg panjangnya 11 cm. Berapa panjang pegas tanpa beban?', a: 'Panjang tanpa beban 5 cm. Setiap 1 kg menambah panjang 2 cm.' },
            { n: 'Ember bocor', y: true, cari: [[1, 8], [4, 2]], R: [-1, 6, -1, 11], t: 'Ember bocor berisi 8 liter setelah 1 jam dan 2 liter setelah 4 jam. Berapa isi mula-mula? Kapan kosong?', a: 'Isi mula-mula 10 liter, berkurang 2 liter tiap jam, dan kosong setelah 5 jam.' }],
     catatan: 'Tanyakan arti m dan c dalam setiap cerita, dan mengapa garisnya hanya berlaku sampai lilin habis atau ember kosong.' },
 
-  { tipe: 'konsep', id: 'konsep4', waktu: 7, n: 'Niteni', p: 4, label: 'Konsep', judul: 'Dari cerita ke persamaan',
+  { tipe: 'konsep', id: 'konsep4', waktu: 6, n: 'Niteni', p: 4, label: 'Konsep', judul: 'Dari cerita ke persamaan',
     tab: [{ n: 'Langkah', h: '<ol><li>Tentukan x dan y beserta satuannya.</li><li>Ubah dua data menjadi dua titik.</li><li>Hitung m, lalu c.</li><li>Tulis persamaan, lalu jawab pertanyaannya.</li></ol>' },
           { n: 'Arti m', h: '<p class="lead">m adalah perubahan y untuk setiap satu satuan x.</p><p>Lilin: m = −2 berarti tingginya berkurang 2 cm setiap jam.</p>' },
           { n: 'Arti c', h: '<p class="lead">c adalah nilai y saat x = 0, biasanya keadaan awal.</p><p>Lilin: c = 9 berarti tinggi mula-mula 9 cm.</p>' },
@@ -213,11 +213,7 @@ const SLIDES = [
     gambar: k => kartuTeks(['<p>(1990, 430) → (0, 430)</p><p>(2025, 654) → (35, 654)</p>', k >= 2 ? '<p style="color:var(--acc)">m = 6,4 ribu per tahun</p>' : '', k >= 3 ? '<p>y = 6,4x + 430</p>' : '', k >= 4 ? '<p style="color:var(--ok)">2030: sekitar 686 ribu</p>' : '']),
     catatan: 'Diolah dari Soal Latihan 5.3 nomor 4 di buku siswa halaman 244 sampai 245. Tekankan bahwa perkiraan 2030 hanya berlaku bila kenaikan tetap linear.' },
 
-  { tipe: 'benar-salah', id: 'bs4', waktu: 4, n: 'Nirokke', p: 4, label: 'Kuis cepat', judul: 'Benar atau salah?',
-    pernyataan: [{ t: 'Pada tinggi lilin y = −2x + 9, angka 9 adalah tinggi mula-mula.', j: true, a: 'Saat x = 0, y = 9.' }, { t: 'Pada y = −2x + 9, lilin bertambah tinggi 2 cm setiap jam.', j: false, a: 'Gradien −2 berarti berkurang 2 cm setiap jam.' }, { t: 'Bila tabungan bertambah Rp10 ribu setiap minggu, gradien garisnya 10 (dalam ribu rupiah).', j: true, a: 'Gradien adalah perubahan setiap satu minggu.' }, { t: 'Persamaan y = −2x + 9 untuk lilin tetap berlaku saat x = 10 jam.', j: false, a: 'Lilin habis setelah 4,5 jam. Tinggi −11 cm tidak masuk akal.' }],
-    catatan: 'Murid menjawab dulu di buku, baru ketuk jawaban.' },
-
-  { tipe: 'lengkapi', id: 'lengkapi4', waktu: 8, n: 'Nirokke', p: 4, label: 'Lengkapi langkah', judul: 'Bantuannya makin sedikit. Langkahmu makin banyak.',
+  { tipe: 'lengkapi', id: 'lengkapi4', waktu: 7, n: 'Nirokke', p: 4, label: 'Lengkapi langkah', judul: 'Bantuannya makin sedikit. Langkahmu makin banyak.',
     tahap: [{ n: 'Tinggal satu', kosong: 1, soal: 'Pegas: beban 2 kg panjangnya 12 cm, beban 4 kg panjangnya 18 cm. Berapa panjang tanpa beban?', baris: [['(2, 12) dan (4, 18)', 'x beban (kg), y panjang (cm)'], ['m = 6 : 2 = 3', 'bertambah 3 cm tiap kg'], ['y − 12 = 3(x − 2), jadi y = 3x + 6', 'persamaan'], ['Panjang tanpa beban 6 cm', 'x = 0']], tanya: 'beban berapa agar panjangnya 27 cm?' },
             { n: 'Tinggal dua', kosong: 2, soal: 'Air tandon dikuras: setelah 2 jam tersisa 600 liter, setelah 5 jam tersisa 300 liter. Kapan habis?', baris: [['m = (300 − 600) : (5 − 2) = −100', 'berkurang 100 liter tiap jam'], ['y − 600 = −100(x − 2), jadi y = −100x + 800', 'persamaan'], ['0 = −100x + 800', 'habis berarti y = 0'], ['x = 8, habis setelah 8 jam', 'selesaikan']], tanya: 'berapa isi tandon mula-mula?' },
             { n: 'Sendiri', kosong: 4, soal: 'Lilin: setelah 2 jam tingginya 16 cm, setelah 5 jam tingginya 10 cm. Tentukan tinggi mula-mula dan kapan habis.', baris: [['m = (10 − 16) : (5 − 2) = −2', 'gradien'], ['y − 16 = −2(x − 2), jadi y = −2x + 20', 'persamaan'], ['Tinggi mula-mula 20 cm', 'x = 0'], ['0 = −2x + 20, habis setelah 10 jam', 'y = 0']], tanya: 'pada rentang x berapa persamaan ini berlaku?' }],
@@ -242,6 +238,14 @@ const SLIDES = [
              jawab: '<b>a.</b> m = 2, y = 2x + 3. <b>b.</b> k = 2(5) + 3 = 13. <b>c.</b> 2(10) + 3 = 23, bukan 22. D tidak terletak pada garis AB.' }],
     catatan: 'J-02 diolah dari Soal Latihan 5.3 nomor 2 (koordinat C mengikuti teks soal, (3, 4)). Soal yang tidak terpakai menjadi tugas asrama.' },
 
+  { tipe: 'karya', id: 'karya', waktu: 7, n: 'Nambahi', p: 4, label: 'Karya', judul: 'Pilih bentuk karyamu', durasi: 300,
+    soal: 'Tunjukkan pemahamanmu dengan cara yang paling kamu sukai. Kelompok 3 atau 4 santri, cukup setengah halaman buku.',
+    pilihan: [
+      { t: '<b>Garis melalui (1, 2) dengan gradien 3</b>, lalu tulis persamaannya.', c: 'Dari (1, 2) ke kanan 1 dan naik 3, sampai di (2, 5). Persamaannya y = 3x − 1.' },
+      { t: '<b>Satu soal</b> persamaan garis dari dua titik, lengkap dengan kuncinya.', c: 'Titik (2, 3) dan (4, 7). Kunci: m = 4 : 2 = 2, lalu c = 3 − 4 = −1, jadi y = 2x − 1.' },
+      { t: 'Jelaskan <b>cara mengetahui dua garis sejajar</b> tanpa menggambarnya.', c: 'Bandingkan gradiennya. y = 2x + 1 dan y = 2x − 5 sama-sama bergradien 2 dengan c berbeda, jadi sejajar.' }],
+    catatan: 'Nambahi dan diferensiasi produk: kelompok memilih menggambar, menulis, atau berbicara. Kriterianya sama untuk ketiganya: benar, jelas, ada alasan. 5 menit bekerja, 2 menit bertukar karya dengan kelompok sebelah; yang memilih berbicara menyampaikannya saat bertukar. Ketuk Contoh hanya bila kelompok buntu. Karya yang belum selesai diteruskan di asrama.' },
+
   { tipe: 'refleksi', id: 'refleksi', waktu: 3, n: 'Tutup', p: 4, label: 'Refleksi', judul: 'Sekarang, seberapa penuh gelasmu?',
     tujuan: [{ t: 'Aku bisa menyusun persamaan garis dari satu titik dan gradien.', ulang: 'eks1' }, { t: 'Aku bisa menyusun persamaan garis dari dua titik.', ulang: 'eks2' }, { t: 'Aku bisa menyusun persamaan garis sejajar atau tegak lurus, dan mengubah bentuknya.', ulang: 'eks3' }, { t: 'Aku bisa mengubah cerita menjadi persamaan garis.', ulang: 'eks4' }],
     tiket: 'Jelaskan kepada temanmu: <b>pada cerita lilin, apa arti m dan apa arti c?</b>',
@@ -255,6 +259,10 @@ const SLIDES = [
   { tipe: 'rekap', waktu: 1, n: 'Tutup', p: 4, label: 'Rekap', judul: 'Hasil belajarmu di materi ini', catatan: 'Tutup dengan rekap. Tandai "Materi ini sudah selesai" saat mengakhiri pertemuan.' },
 
   /* ===== TAMBAHAN ===== */
+  { tipe: 'benar-salah', id: 'bs4', waktu: 0, n: 'Tambahan', p: 0, label: 'Kuis cepat', judul: 'Benar atau salah?',
+    pernyataan: [{ t: 'Pada tinggi lilin y = −2x + 9, angka 9 adalah tinggi mula-mula.', j: true, a: 'Saat x = 0, y = 9.' }, { t: 'Pada y = −2x + 9, lilin bertambah tinggi 2 cm setiap jam.', j: false, a: 'Gradien −2 berarti berkurang 2 cm setiap jam.' }, { t: 'Bila tabungan bertambah Rp10 ribu setiap minggu, gradien garisnya 10 (dalam ribu rupiah).', j: true, a: 'Gradien adalah perubahan setiap satu minggu.' }, { t: 'Persamaan y = −2x + 9 untuk lilin tetap berlaku saat x = 10 jam.', j: false, a: 'Lilin habis setelah 4,5 jam. Tinggi −11 cm tidak masuk akal.' }],
+    catatan: 'Murid menjawab dulu di buku, baru ketuk jawaban.' },
+
   { tipe: 'kuis', id: 'kuis', waktu: 0, n: 'Tambahan', p: 0, label: 'Kuis', judul: 'Cek pemahamanmu', jumlah: { 1: 2, 2: 2, 3: 1 }, catatan: 'Lima soal acak dari seluruh materi, jadi dipakai sesudah pertemuan 4.' },
   { tipe: 'latihan', id: 'latihan', waktu: 0, n: 'Tambahan', p: 0, label: 'Latihan tambahan', judul: 'Soal selalu baru', levelNama: ['Satu langkah', 'Dua langkah', 'Bernalar'], catatan: 'Soal dibuat acak dengan angka berbeda dari seluruh materi.' }
 ];

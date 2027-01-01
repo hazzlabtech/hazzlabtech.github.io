@@ -185,7 +185,7 @@ const SLIDES = [
     soal: [{ t: 'Sederhanakan √18.', j: '3√2' }, { t: 'Hitung √2 × √8.', j: '√16 = 4' }, { t: 'Sederhanakan 3√5 + 2√5.', j: '5√5' }, { t: 'Soal lama: nilai 10³?', j: '1.000' }],
     catatan: 'Nomor 2 dipakai untuk merasionalkan: √m × √m = m. Nomor 4 dipakai untuk bentuk baku.' },
 
-  { tipe: 'konsep', id: 'konsep4a', waktu: 6, n: 'Niteni', p: 4, label: 'Konsep', judul: 'Merasionalkan penyebut',
+  { tipe: 'konsep', id: 'konsep4a', waktu: 5, n: 'Niteni', p: 4, label: 'Konsep', judul: 'Merasionalkan penyebut',
     tab: [{ n: 'Arti', h: '<p>Merasionalkan penyebut berarti menjadikan penyebut pecahan bilangan rasional (tanpa tanda akar), tanpa mengubah nilainya.</p>' },
           { n: 'Penyebut √b', h: '<p class="formula">a/√b × √b/√b = a√b/b</p><p>√b/√b = 1, jadi nilainya tidak berubah.</p>' },
           { n: 'Sekawan', h: '<p class="formula">a/(b − √c) × (b + √c)/(b + √c)</p><p>Penyebutnya menjadi b² − c.</p>' },
@@ -203,7 +203,7 @@ const SLIDES = [
     tanya: '<b>Bagaimana menulis 150.000.000 dengan lebih singkat?</b>',
     catatan: 'Hubungkan dengan KBC: QS. Ali \'Imran: 190, penciptaan langit dan bumi adalah tanda kebesaran Allah bagi orang yang berpikir.' },
 
-  { tipe: 'baku', id: 'eks4', waktu: 11, n: 'Niteni', p: 4, label: 'Eksplorasi', judul: 'Menggeser koma ke bentuk baku',
+  { tipe: 'baku', id: 'eks4', waktu: 10, n: 'Niteni', p: 4, label: 'Eksplorasi', judul: 'Menggeser koma ke bentuk baku',
     soal: [{ n: '1. Jarak Matahari', angka: '150.000.000', satuan: 'km', konteks: 'Jarak Bumi ke Matahari sekitar', tanya: 'Geser koma sampai tinggal satu angka bukan nol di depan koma. Perhatikan pangkat 10-nya.', a: '150.000.000 km = 1,5 × 10⁸ km. Koma bergeser 8 tempat ke kiri, jadi pangkatnya 8.' },
            { n: '2. Berat Bumi', angka: '6.000.000.000.000.000.000.000', satuan: 'ton', konteks: 'Berat Bumi sekitar', tanya: 'Bilangan ini ada di buku. Geser komanya dan hitung pangkatnya.', a: '6 × 10²¹ ton, karena ada 21 angka nol.' },
            { n: '3. Sel darah merah', angka: '0,000007', satuan: 'm', konteks: 'Diameter sel darah merah sekitar', tanya: 'Bilangan sangat kecil. Ke mana koma harus digeser?', a: '0,000007 m = 7 × 10⁻⁶ m. Koma bergeser 6 tempat ke kanan, jadi pangkatnya −6.' },
@@ -223,10 +223,6 @@ const SLIDES = [
     gambar: () => rumusSVG(['300.000 km/detik', '= 3 × 10⁵ km/detik', '1 menit: 1,8 × 10⁷ km'], 'Kecepatan cahaya'),
     catatan: 'Tantang: berapa detik cahaya Matahari sampai ke Bumi? 1,5 × 10⁸ : (3 × 10⁵) = 500 detik (soal juara J-03).' },
 
-  { tipe: 'benar-salah', id: 'bs4', waktu: 3, n: 'Nirokke', p: 4, label: 'Kuis cepat', judul: 'Benar atau salah?',
-    pernyataan: [{ t: '3,7 × 10⁶ adalah bentuk baku.', j: true, a: '1 ≤ 3,7 < 10.' }, { t: '0,00052 = 5,2 × 10⁴', j: false, a: 'Bilangan kecil berpangkat negatif: 5,2 × 10⁻⁴.' }, { t: 'Bentuk rasional dari 1/√2 adalah √2/2.', j: true, a: '1/√2 × √2/√2 = √2/2.' }, { t: '42 × 10⁵ adalah bentuk baku.', j: false, a: 'Angka di depan harus kurang dari 10: 4,2 × 10⁶.' }],
-    catatan: 'Murid menjawab dulu di buku, baru ketuk jawaban.' },
-
   { tipe: 'penentu', id: 'penentu4', waktu: 5, n: 'Nirokke', p: 4, label: 'Penentu', judul: 'Merasionalkan dan bentuk baku', tp: ['TP4'], ulang: 'eks4',
     soal: [{ id: 'P-07', tp: 'TP4', soal: 'Bentuk rasional dari 4/√2 adalah …', kunci: 0, alasan: '4/√2 × √2/√2 = 4√2/2 = 2√2.',
              opsi: [{ t: '2√2' }, { t: '4√2', s: 'Penyebutnya menjadi 2, jadi dibagi 2.' }, { t: '√2/4', s: 'Pembilang dan penyebut tertukar.' }, { t: '8√2', s: 'Penyebut 2 membagi, bukan mengalikan.' }] },
@@ -234,10 +230,10 @@ const SLIDES = [
              opsi: [{ t: '3,75 × 10⁷' }, { t: '37,5 × 10⁶', s: 'Angka di depan harus kurang dari 10.' }, { t: '3,75 × 10⁶', s: 'Koma bergeser 7 tempat, bukan 6.' }, { t: '3,75 × 10⁻⁷', s: 'Bilangan besar berpangkat positif.' }] }],
     catatan: PENENTU_CAT },
 
-  { tipe: 'jalur', id: 'jalur4', waktu: 7, n: 'Nirokke', p: 4, label: 'Latihan bertingkat', judul: 'Lanjutkan isi gelasmu', durasi: 300, banyak: [2, 2, 1], tag: 'baku-rasional', soal: 'Kerjakan soal di tingkatmu. <b>Hitung lompatan koma satu per satu.</b>', tugas: JALUR_TUGAS, catatan: '5 menit kerja, 2 menit mencocokkan. ' + JALUR_CAT },
+  { tipe: 'jalur', id: 'jalur4', waktu: 6, n: 'Nirokke', p: 4, label: 'Latihan bertingkat', judul: 'Lanjutkan isi gelasmu', durasi: 240, banyak: [2, 2, 1], tag: 'baku-rasional', soal: 'Kerjakan soal di tingkatmu. <b>Hitung lompatan koma satu per satu.</b>', tugas: JALUR_TUGAS, catatan: '4 menit kerja, 2 menit mencocokkan. ' + JALUR_CAT },
 
-  { tipe: 'juara', id: 'juara', waktu: 6, n: 'Nambahi', p: 4, label: 'Soal juara', judul: 'Pilih satu soal, pikirkan sampai tuntas', durasi: 300,
-    aturan: 'Lima menit. Dua menit pertama tanpa petunjuk. Tulis yang sudah dicoba, termasuk yang gagal.',
+  { tipe: 'juara', id: 'juara', waktu: 5, n: 'Nambahi', p: 4, label: 'Soal juara', judul: 'Pilih satu soal, pikirkan sampai tuntas', durasi: 240,
+    aturan: 'Empat menit. Dua menit pertama tanpa petunjuk. Tulis yang sudah dicoba, termasuk yang gagal.',
     soal: [{ id: 'J-01', tp: 'TP1', judul: 'Kabar berantai bertiga', t: 'Mulai dari 1 santri, setiap 10 menit setiap orang yang baru tahu memberi tahu 3 santri baru.<br><br><b>a.</b> Berapa santri yang baru tahu pada putaran ke-4?<br><b>b.</b> Setelah berapa menit yang baru tahu sebanyak 729 santri?<br><b>c.</b> Ali menulis 3⁴ × 3² = 9⁶. Benarkah? Jelaskan.', petunjuk: ['Putaran ke-n: 3ⁿ santri.', '729 = 3 × 3 × … ; hitung berapa faktor 3.'],
              jawab: '<b>a.</b> 3⁴ = 81. <b>b.</b> 729 = 3⁶, putaran ke-6, jadi 60 menit. <b>c.</b> Salah; basisnya tetap 3: 3⁴ × 3² = 3⁶ = 729, sedangkan 9⁶ = 531.441.' },
            { id: 'J-02', tp: 'TP3', judul: 'Dua sajadah', t: 'Sajadah kecil berbentuk persegi seluas 2 m², sajadah besar seluas 8 m².<br><br><b>a.</b> Tentukan panjang sisi masing-masing dalam bentuk akar paling sederhana.<br><b>b.</b> Berapa kali sisi sajadah besar dibanding sisi sajadah kecil?<br><b>c.</b> Tentukan keliling sajadah besar.', petunjuk: ['Sisi persegi = √luas.', '√8 = √(4 × 2).'],
@@ -245,6 +241,14 @@ const SLIDES = [
            { id: 'J-03', tp: 'TP4', judul: 'Cahaya Matahari', t: 'Jarak Bumi ke Matahari sekitar 1,5 × 10⁸ km. Kecepatan cahaya sekitar 3 × 10⁵ km per detik.<br><br><b>a.</b> Tulis jarak itu dalam bentuk biasa.<br><b>b.</b> Berapa detik cahaya Matahari sampai ke Bumi?<br><b>c.</b> Nyatakan waktu itu dalam menit dan detik.', petunjuk: ['Waktu = jarak : kecepatan.', '(1,5 : 3) × 10⁸⁻⁵.'],
              jawab: '<b>a.</b> 150.000.000 km. <b>b.</b> 0,5 × 10³ = 500 detik. <b>c.</b> 8 menit 20 detik.' }],
     catatan: 'Soal yang tidak terpakai menjadi tugas asrama.' },
+
+  { tipe: 'karya', id: 'karya', waktu: 7, n: 'Nambahi', p: 4, label: 'Karya', judul: 'Pilih bentuk karyamu', durasi: 300,
+    soal: 'Tunjukkan pemahamanmu dengan cara yang paling kamu sukai. Kelompok 3 atau 4 santri, cukup setengah halaman buku.',
+    pilihan: [
+      { t: 'Poster kecil <b>"Jangan tertukar"</b>: bedakan 2³ × 2² dengan (2³)².', c: '2³ × 2² = 2⁵ = 32, sedangkan (2³)² = 2⁶ = 64. Saat dikali, pangkat dijumlah. Saat dipangkatkan, pangkat dikali.' },
+      { t: '<b>Satu soal</b> bentuk akar yang jawabannya 5√2, lengkap dengan kuncinya.', c: 'Sederhanakan √50. Kunci: √50 = √(25 × 2) = 5√2.' },
+      { t: 'Jelaskan kepada teman <b>mengapa 5⁰ = 1</b>.', c: '5³ : 5³ = 5⁰. Bilangan yang dibagi dirinya sendiri hasilnya 1, jadi 5⁰ = 1.' }],
+    catatan: 'Nambahi dan diferensiasi produk: kelompok memilih menggambar, menulis, atau berbicara. Kriterianya sama untuk ketiganya: benar, jelas, ada alasan. 5 menit bekerja, 2 menit bertukar karya dengan kelompok sebelah; yang memilih berbicara menyampaikannya saat bertukar. Ketuk Contoh hanya bila kelompok buntu. Karya yang belum selesai diteruskan di asrama.' },
 
   { tipe: 'refleksi', id: 'refleksi', waktu: 3, n: 'Tutup', p: 4, label: 'Refleksi', judul: 'Sekarang, seberapa penuh gelasmu?',
     tujuan: [{ t: 'Aku bisa memakai sifat perkalian, pembagian, dan perpangkatan bilangan berpangkat.', ulang: 'eks1b' }, { t: 'Aku bisa menghitung bilangan berpangkat nol dan negatif.', ulang: 'eks2' }, { t: 'Aku bisa menyederhanakan dan mengoperasikan bentuk akar.', ulang: 'eks3' }, { t: 'Aku bisa merasionalkan penyebut dan menulis bentuk baku.', ulang: 'eks4' }],
@@ -259,6 +263,10 @@ const SLIDES = [
   { tipe: 'rekap', waktu: 1, n: 'Tutup', p: 4, label: 'Rekap', judul: 'Hasil belajarmu di materi ini', catatan: 'Tutup dengan rekap. Tandai "Materi ini sudah selesai" saat mengakhiri pertemuan.' },
 
   /* ===== TAMBAHAN ===== */
+  { tipe: 'benar-salah', id: 'bs4', waktu: 0, n: 'Tambahan', p: 0, label: 'Kuis cepat', judul: 'Benar atau salah?',
+    pernyataan: [{ t: '3,7 × 10⁶ adalah bentuk baku.', j: true, a: '1 ≤ 3,7 < 10.' }, { t: '0,00052 = 5,2 × 10⁴', j: false, a: 'Bilangan kecil berpangkat negatif: 5,2 × 10⁻⁴.' }, { t: 'Bentuk rasional dari 1/√2 adalah √2/2.', j: true, a: '1/√2 × √2/√2 = √2/2.' }, { t: '42 × 10⁵ adalah bentuk baku.', j: false, a: 'Angka di depan harus kurang dari 10: 4,2 × 10⁶.' }],
+    catatan: 'Murid menjawab dulu di buku, baru ketuk jawaban.' },
+
   { tipe: 'kuis', id: 'kuis', waktu: 0, n: 'Tambahan', p: 0, label: 'Kuis', judul: 'Cek pemahamanmu', jumlah: { 1: 2, 2: 2, 3: 1 }, catatan: 'Lima soal acak dari seluruh materi, jadi dipakai sesudah pertemuan 4.' },
   { tipe: 'latihan', id: 'latihan', waktu: 0, n: 'Tambahan', p: 0, label: 'Latihan tambahan', judul: 'Soal selalu baru', levelNama: ['Satu langkah', 'Dua langkah', 'Bernalar'], catatan: 'Soal dibuat acak dengan angka berbeda dari seluruh materi.' }
 ];

@@ -174,14 +174,14 @@ const SLIDES = [
     soal: [{ t: 'Simbol flowchart untuk keputusan?', j: 'Belah ketupat' }, { t: 'Luas permukaan kubus bersisi 20?', j: '2400' }, { t: 'Perintah Python untuk menerima masukan?', j: 'input()' }, { t: 'Soal lama: apa yang dimaksud library?', j: 'Kumpulan modul siap pakai' }],
     catatan: 'Nomor 1 sampai 3 mengulang pertemuan 2. Nomor 4 mengulang materi modul dan library.' },
 
-  { tipe: 'konsep', id: 'konsep3', waktu: 6, n: 'Niteni', p: 3, label: 'Konsep', judul: 'Pseudocode',
+  { tipe: 'konsep', id: 'konsep3', waktu: 5, n: 'Niteni', p: 3, label: 'Konsep', judul: 'Pseudocode',
     tab: [{ n: 'Pengertian', h: '<p><b>Pseudocode</b> adalah algoritma yang ditulis mirip kode program tetapi disederhanakan agar mudah dibaca manusia. Pseudocode belum bisa dijalankan komputer; ia menjadi kerangka sebelum kode sungguhan ditulis.</p>' },
           { n: 'Ciri', h: '<ul><li>Kata kunci ditulis huruf kapital: BACA, CETAK, IF, THEN, FOR, RETURN.</li><li>Sisanya bahasa sehari-hari.</li><li>Tanda <b>←</b> berarti mengisi variabel.</li></ul>' },
           { n: 'Ke Python', h: '<ul><li>BACA r → <b>r = int(input())</b></li><li>x ← … → <b>x = …</b></li><li>CETAK x → <b>print(x)</b></li><li>Koma desimal 3,14 → <b>3.14</b></li></ul>' },
           { n: 'Tiga bentuk', h: '<p>Satu algoritma bisa ditulis sebagai <b>deskripsi naratif</b> (kalimat), <b>flowchart</b> (simbol), atau <b>pseudocode</b> (setengah kode). Ketiganya lalu bisa diterjemahkan ke blok atau kode tekstual.</p>' }],
     catatan: 'Sesuai uraian buku bagian B.2 Analisis Pseudocode. int(input()) mengubah jawaban menjadi bilangan bulat; untuk bilangan desimal pakai float(input()).' },
 
-  { tipe: 'terjemah', id: 'eks3', waktu: 7, n: 'Nirokke', p: 3, label: 'Simulasi', judul: 'Dari pseudocode ke Python',
+  { tipe: 'terjemah', id: 'eks3', waktu: 6, n: 'Nirokke', p: 3, label: 'Simulasi', judul: 'Dari pseudocode ke Python',
     soal: [{ n: 'Luas lingkaran', pseudo: ['Algoritma Menghitung Luas Lingkaran', 'BACA r', 'luasLingkaran ← 3,14 * r * r', 'CETAK luasLingkaran'], python: ['r = int(input("Jari-jari: "))', 'luasLingkaran = 3.14 * r * r', 'print(luasLingkaran)'], param: [{ n: 'r', v: 4, min: 1, max: 20 }],
              langkah: [{ ps: [0], py: [], t: 'Judul algoritma bukan perintah. Di Python boleh ditulis sebagai komentar dengan tanda #.' }, { ps: [1], py: [0], t: '<b>BACA</b> menjadi <b>input()</b>; int(…) mengubah jawaban menjadi bilangan bulat.' }, { ps: [2], py: [1], t: 'Tanda <b>←</b> menjadi <b>=</b>, dan 3,14 ditulis <b>3.14</b>.' }, { ps: [3], py: [2], t: '<b>CETAK</b> menjadi <b>print()</b>.' }],
              keluar: v => `Jari-jari: ${v[0]}\n${fTitik(3.14 * v[0] * v[0])}`, tanya: 'Cocokkan pseudocode B05 dengan Python baris demi baris. Ubah r dan jalankan lagi.', a: 'Setiap baris pseudocode punya pasangan baris Python. Yang berubah hanya cara menulis: ← menjadi =, BACA menjadi input, CETAK menjadi print.' },
@@ -190,7 +190,7 @@ const SLIDES = [
              keluar: v => `Sisi: ${v[0]}\n${v[0] * v[0] * 6}`, tanya: 'Pseudocode B06 memakai modul luas. Perhatikan bagian Python yang tidak ada di pseudocode.', a: 'Pseudocode tidak menuliskan isi modul luas; di Python modul itu harus ditulis lengkap sebelum dipanggil.' }],
     catatan: 'Sesuai Aktivitas B05 dan B06 serta Tabel 2.28 dan 2.29 buku.' },
 
-  { tipe: 'praktik', id: 'lab3', waktu: 13, n: 'Nirokke', p: 3, label: 'Praktik B05', judul: 'Pseudocode luas lingkaran ke Blockly',
+  { tipe: 'praktik', id: 'lab3', waktu: 12, n: 'Nirokke', p: 3, label: 'Praktik B05', judul: 'Pseudocode luas lingkaran ke Blockly',
     soal: [{ n: 'B05 Luas lingkaran', tanya: 'Kali ini program meminta masukan r dari pengguna.',
              langkah: [{ t: 'Baca pseudocode ini dan tulis deskripsi naratifnya di buku.', layar: preKode(['Algoritma Menghitung Luas Lingkaran', 'BACA r', 'luasLingkaran ← 3,14 * r * r', 'CETAK luasLingkaran'], [], 'ps', 'Pseudocode') },
                { t: 'Susun bloknya. Untuk BACA r, pakai blok <b>prompt for number with message</b> dari kategori Text.', tumpukan: [{ nama: 'u', label: 'program', x: 20, y: 60, baris: ['set:set r to {prompt for number: "Jari-jari"}', 'set:set luasLingkaran to {3.14 × r × r}', 'say:print {luasLingkaran}'] }] },
@@ -207,7 +207,7 @@ const SLIDES = [
              opsi: [{ t: '96' }, { t: '16', s: 'Itu baru luas(sisi), belum dikali 6.' }, { t: '24', s: 'Itu 4 × 6; luas(sisi) dihitung dulu.' }, { t: '64', s: 'Itu 4 × 4 × 4, volume kubus.' }] }],
     catatan: PENENTU_CAT },
 
-  { tipe: 'praktik', id: 'lab4', waktu: 13, n: 'Nirokke', p: 3, label: 'Praktik B06', judul: 'Pseudocode persegi dan kubus, tanpa panduan blok',
+  { tipe: 'praktik', id: 'lab4', waktu: 12, n: 'Nirokke', p: 3, label: 'Praktik B06', judul: 'Pseudocode persegi dan kubus, tanpa panduan blok',
     soal: [{ n: 'B06 Persegi dan kubus', tanya: 'Terjemahkan sendiri dua pseudocode ini ke blok dan Python.',
              langkah: [{ t: 'Pseudocode 1: luas persegi bersisi 3.', layar: preKode(['Algoritma Menghitung Luas Persegi', 'BACA sisi', 'luas ← sisi * sisi', 'CETAK luas'], [], 'ps', 'Pseudocode') },
                { t: 'Pseudocode 2: luas permukaan kubus bersisi 20.', layar: preKode(['Algoritma Menghitung Luas Permukaan Kubus', 'BACA sisi', 'luas_permukaan ← luas(sisi) * 6', 'CETAK luas_permukaan'], [], 'ps', 'Pseudocode') },
@@ -217,7 +217,7 @@ const SLIDES = [
              a: 'Sisi 3 menghasilkan luas persegi 9; kubus bersisi 20 menghasilkan luas permukaan 2400.' }],
     catatan: LAB_CAT + ' Sesuai Aktivitas B06 buku. Murid yang selesai cepat mendampingi teman sebelah.' + LINK_CAT },
 
-  { tipe: 'jalur', id: 'jalur3', waktu: 8, n: 'Nirokke', p: 3, label: 'Latihan bertingkat', judul: 'Lanjutkan isi gelasmu', durasi: 360, banyak: [2, 2, 1], tag: 'telusur', soal: 'Kerjakan soal di tingkatmu. <b>Telusuri seperti lembar kerja: masukan, nilai variabel, keluaran.</b>', tugas: JALUR_TUGAS, catatan: '6 menit kerja, 2 menit mencocokkan. Murid mengerjakan di buku setelah komputer dimatikan. ' + JALUR_CAT },
+  { tipe: 'jalur', id: 'jalur3', waktu: 6, n: 'Nirokke', p: 3, label: 'Latihan bertingkat', judul: 'Lanjutkan isi gelasmu', durasi: 240, banyak: [2, 2, 1], tag: 'telusur', soal: 'Kerjakan soal di tingkatmu. <b>Telusuri seperti lembar kerja: masukan, nilai variabel, keluaran.</b>', tugas: JALUR_TUGAS, catatan: '4 menit kerja, 2 menit mencocokkan. Murid mengerjakan di buku setelah komputer dimatikan. ' + JALUR_CAT },
 
   { tipe: 'juara', id: 'juara', waktu: 5, n: 'Nambahi', p: 3, label: 'Soal juara', judul: 'Pilih satu soal, pikirkan sampai tuntas', durasi: 240,
     aturan: 'Empat menit. Dua menit pertama tanpa petunjuk. Tulis yang sudah dicoba, termasuk yang gagal.',
@@ -229,13 +229,21 @@ const SLIDES = [
              jawab: 'BACA r; keliling ← 2 * 3,14 * r; CETAK keliling. Python: r = int(input()); keliling = 2 * 3.14 * r; print(keliling). Untuk r = 10: 62.8.' }],
     catatan: 'J-01 memakai kesalahan yang memang tercetak di buku (printf pada contoh Python); bisa dipakai untuk melatih ketelitian. J-02 memakai Gambar 2.10.' },
 
+  { tipe: 'karya', id: 'karya', waktu: 7, n: 'Nambahi', p: 3, label: 'Karya', judul: 'Pilih bentuk karyamu', durasi: 300,
+    soal: 'Tunjukkan pemahamanmu dengan cara yang paling kamu sukai. Kelompok 3 atau 4 santri, cukup setengah halaman buku.',
+    pilihan: [
+      { t: '<b>Flowchart</b> program yang menghitung luas persegi dari panjang sisinya.', c: 'Mulai → input s → luas = s × s → tampilkan luas → Selesai.' },
+      { t: '<b>Program Python pendek</b> dengan satu kesalahan. Teman mencari kesalahannya.', c: 's = input("Sisi: ") lalu print(s * s). Kesalahannya: s masih berupa teks, seharusnya int(input("Sisi: ")).' },
+      { t: 'Jelaskan <b>kapan memilih blok dan kapan memilih Python</b>, masing-masing satu alasan.', c: 'Blok cocok untuk pemula karena tidak perlu hafal aturan penulisan. Python cocok untuk program panjang karena lebih ringkas ditulis.' }],
+    catatan: 'Nambahi dan diferensiasi produk: kelompok memilih menggambar, menulis, atau berbicara. Kriterianya sama untuk ketiganya: benar, jelas, ada alasan. 5 menit bekerja, 2 menit bertukar karya dengan kelompok sebelah; yang memilih berbicara menyampaikannya saat bertukar. Ketuk Contoh hanya bila kelompok buntu. Karya yang belum selesai diteruskan di asrama.' },
+
   { tipe: 'refleksi', id: 'refleksi', waktu: 3, n: 'Tutup', p: 3, label: 'Refleksi', judul: 'Sekarang, seberapa penuh gelasmu?',
     tujuan: [{ t: 'Aku bisa membandingkan pemrograman visual blok dan tekstual.', ulang: 'konsep1' }, { t: 'Aku bisa menerjemahkan blok ke kode Python.', ulang: 'eks1' }, { t: 'Aku bisa menelusuri flowchart dan pseudocode, lalu menerjemahkannya.', ulang: 'eks2' }],
     tiket: 'Jelaskan kepada temanmu: <b>mana yang paling mudah untukmu, pemrograman blok atau tekstual? Mengapa?</b>',
     contoh: 'Blok lebih mudah karena tidak perlu menghafal sintaks. Tekstual lebih leluasa, dan logikanya sama dengan blok yang sudah kupelajari.',
     catatan: 'Sesuai Ayo, Refleksi buku setelah Aktivitas B06. Penilaian diri 1 menit, penjelasan berpasangan 2 menit.' },
 
-  { tipe: 'ingat', id: 'tiket3', waktu: 5, n: 'Tutup', p: 3, label: 'Tiket keluar', judul: 'Tiga soal penutup', hitung: true, tp: 'TP2', durasi: 180, ajakan: 'Kerjakan sendiri di selembar kertas. Hasilnya menentukan bagian yang diulang sebelum materi berikutnya.',
+  { tipe: 'ingat', id: 'tiket3', waktu: 4, n: 'Tutup', p: 3, label: 'Tiket keluar', judul: 'Tiga soal penutup', hitung: true, tp: 'TP2', durasi: 180, ajakan: 'Kerjakan sendiri di selembar kertas. Hasilnya menentukan bagian yang diulang sebelum materi berikutnya.',
     soal: [{ t: 'Apa yang dimaksud pseudocode?', j: 'Algoritma yang ditulis mirip kode tetapi disederhanakan agar mudah dibaca manusia' }, { t: 'Tulis kode Python untuk CETAK luas.', j: 'print(luas)' }, { t: 'Luas permukaan kubus bersisi 3?', j: '54' }],
     catatan: TIKET_CAT },
 

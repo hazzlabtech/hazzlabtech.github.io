@@ -86,13 +86,13 @@ const SLIDES = [
     soal: [{ t: 'Bayangan (4, −1) oleh dilatasi pusat O, k = 2?', j: '(8, −2)' }, { t: 'Bayangan (−10, 6) oleh dilatasi pusat O, k = ½?', j: '(−5, 3)' }, { t: '(2, 3) menjadi (8, 12). Faktor skalanya?', j: '4' }, { t: 'Soal lama: bayangan (3, 1) oleh rotasi 90° berlawanan arah jarum jam, pusat O?', j: '(−1, 3)' }],
     catatan: 'Nomor 4 mengingatkan bahwa rotasi tidak mengubah ukuran, sedangkan dilatasi mengubahnya.' },
 
-  { tipe: 'skala', id: 'eks2', waktu: 13, n: 'Niteni', p: 2, label: 'Eksplorasi', judul: 'Faktor skala negatif, panjang, dan luas',
+  { tipe: 'skala', id: 'eks2', waktu: 12, n: 'Niteni', p: 2, label: 'Eksplorasi', judul: 'Faktor skala negatif, panjang, dan luas',
     soal: [{ n: 'k = −1', k: -1, titik: [[3, 2]], nama: ['P'], R: [-6, 6, -6, 6], gerak: true, tebak: true, rumus: true, t: 'Faktor skala <b>k = −1</b>. Bayangan berada di seberang O. Tebak dulu, cek, lalu geser P. Hasil ini sama dengan transformasi apa yang sudah kamu pelajari?', a: 'Sama jauh di seberang O: sama dengan rotasi 180° atau refleksi terhadap titik asal.' },
            { n: 'k = −2', k: -2, titik: [[2, 1]], nama: ['P'], R: [-6, 6, -6, 6], gerak: true, tebak: true, rumus: true, t: 'Faktor skala <b>k = −2</b>. Di sisi mana bayangannya, dan seberapa jauh dari O? Tebak dulu.', a: 'Di seberang O, dua kali lebih jauh. Kedua koordinat dikali −2.' },
            { n: 'Luas segitiga', k: 2, titik: [[1, 1], [3, 1], [1, 3]], nama: ['A', 'B', 'C'], R: [-6, 6, -6, 6], t: 'Segitiga ABC didilatasi dengan k = 2. Hitung luas ABC dengan petak. Perkirakan dulu: luas bayangannya 2 kali atau berapa kali?', a: 'Luas ABC = ½ × 2 × 2 = 2 satuan luas. Luas A′B′C′ = ½ × 4 × 4 = 8, yaitu 4 kali. Panjang dikali k, luas dikali k².' }],
     catatan: 'Soal 1 menghubungkan dengan rotasi 180°. Soal 3: minta murid menghitung petak di dalam kedua segitiga sebelum tombol ditekan. Banyak murid menebak "2 kali"; biarkan, lalu buktikan dengan petak.' },
 
-  { tipe: 'konsep', id: 'konsep2', waktu: 7, n: 'Niteni', p: 2, label: 'Konsep', judul: 'Faktor skala negatif dan sifat dilatasi',
+  { tipe: 'konsep', id: 'konsep2', waktu: 6, n: 'Niteni', p: 2, label: 'Konsep', judul: 'Faktor skala negatif dan sifat dilatasi',
     tab: [{ n: 'k negatif', h: '<p class="formula">(x, y) → (kx, ky), k &lt; 0</p><p>Bayangan berada di seberang pusat dan terbalik. Contoh k = −2: (2, 1) → (−4, −2).</p>' },
           { n: 'Sifat', h: '<ul><li>Bentuk bangun tetap; ukurannya berubah bila k ≠ 1 dan k ≠ −1.</li><li>Panjang sisi bayangan = |k| × panjang sisi asal.</li><li>Luas bayangan = k² × luas asal.</li><li>Pusat dilatasi tidak berpindah.</li></ul>' },
           { n: 'Ringkasan', h: RINGKAS },
@@ -106,15 +106,11 @@ const SLIDES = [
     gambar: k => gbr(-0.5, [[2, 2], [4, 2], [2, 4]], ['P', 'Q', 'R'], k >= 4),
     catatan: 'Hitung pelan: bagi 2, lalu ganti tanda. Segitiga di kuadran I berpindah ke kuadran III dan menjadi lebih kecil.' },
 
-  { tipe: 'lengkapi', id: 'lengkapi2', waktu: 8, n: 'Nirokke', p: 2, label: 'Lengkapi langkah', judul: 'Bantuannya makin sedikit. Langkahmu makin banyak.',
+  { tipe: 'lengkapi', id: 'lengkapi2', waktu: 7, n: 'Nirokke', p: 2, label: 'Lengkapi langkah', judul: 'Bantuannya makin sedikit. Langkahmu makin banyak.',
     tahap: [{ n: 'Tinggal satu', kosong: 1, soal: 'Tentukan bayangan B(−3, 5) oleh dilatasi dengan pusat O dan k = 3.', baris: [['(x, y) → (3x, 3y)', 'aturan'], ['3 × (−3) = −9, 3 × 5 = 15', 'kalikan'], ['B′(−9, 15)', 'tulis bayangan']], tanya: 'berapa kali jarak B′ ke O dibanding jarak B ke O?' },
             { n: 'Tinggal dua', kosong: 2, soal: 'Tentukan bayangan C(6, −4) oleh dilatasi dengan pusat O dan k = −½.', baris: [['(x, y) → (−½x, −½y)', 'aturan'], ['−½ × 6 = −3, −½ × (−4) = 2', 'kalikan'], ['C′(−3, 2)', 'tulis bayangan']], tanya: 'apa jadinya bila tanda negatif dilupakan?' },
             { n: 'Sendiri', kosong: 3, soal: 'Titik D(4, −2) didilatasi dengan pusat O dan bayangannya D′(−12, 6). Tentukan faktor skalanya.', baris: [['k = x′ : x', 'rumus'], ['k = −12 : 4 = −3', 'hitung'], ['cek: 6 : (−2) = −3', 'periksa ordinat']], tanya: 'di sisi mana D′ terhadap O, dan mengapa?' }],
     catatan: 'Tahap 3 membalik arah soal: dari titik dan bayangan ke faktor skala. D′ di seberang O karena k negatif.' },
-
-  { tipe: 'benar-salah', id: 'bs2', waktu: 4, n: 'Nirokke', p: 2, label: 'Kuis cepat', judul: 'Benar atau salah?',
-    pernyataan: [{ t: 'Dilatasi dengan k = −1 sama dengan rotasi 180° dengan pusat O.', j: true, a: 'Keduanya (x, y) → (−x, −y).' }, { t: 'Segitiga dengan luas 4 cm² didilatasi dengan k = 3. Luas bayangannya 12 cm².', j: false, a: 'Luas dikali k² = 9, jadi 36 cm².' }, { t: 'Dilatasi tidak mengubah bentuk bangun.', j: true, a: 'Sudut-sudutnya tetap; hanya ukurannya yang berubah.' }, { t: 'Dilatasi dengan k = −2 menghasilkan bayangan yang lebih kecil.', j: false, a: 'Panjangnya dikali |−2| = 2, jadi lebih besar dan terbalik.' }],
-    catatan: 'Murid menjawab dulu di buku, baru ketuk jawaban.' },
 
   { tipe: 'penentu', id: 'penentu2', waktu: 5, n: 'Nirokke', p: 2, label: 'Penentu', judul: 'Luas dan mencari faktor skala', tp: ['TP2', 'TP3'], ulang: 'eks2',
     soal: [{ id: 'P-03', tp: 'TP2', soal: 'Segitiga dengan luas 5 cm² didilatasi dengan faktor skala 3. Luas bayangannya adalah …', kunci: 0, alasan: 'Luas dikali k² = 9: 5 × 9 = 45 cm².',
@@ -135,6 +131,14 @@ const SLIDES = [
              jawab: '<b>a.</b> P′ = (1 + 2 × 4, 1 + 2 × 2) = (9, 5). <b>b.</b> Dari pusat, Q berjarak (2, −3); dikali −1 menjadi (−2, 3); Q′ = (2 − 2, 1 + 3) = (0, 4).' }],
     catatan: 'J-03 adalah pengayaan pusat selain O. Slide Tambahan "Pengayaan: pusat bukan O" bisa dipakai untuk membahasnya. Soal yang tidak terpakai menjadi tugas asrama.' },
 
+  { tipe: 'karya', id: 'karya', waktu: 7, n: 'Nambahi', p: 2, label: 'Karya', judul: 'Pilih bentuk karyamu', durasi: 300,
+    soal: 'Tunjukkan pemahamanmu dengan cara yang paling kamu sukai. Kelompok 3 atau 4 santri, cukup setengah halaman buku.',
+    pilihan: [
+      { t: '<b>Segitiga dan bayangannya</b> oleh dilatasi berpusat di O dengan faktor skala 2.', c: 'A(1, 1), B(3, 1), C(1, 2) menjadi A′(2, 2), B′(6, 2), C′(2, 4).' },
+      { t: '<b>Satu soal</b> mencari faktor skala yang jawabannya −2, lengkap dengan kuncinya.', c: 'P(2, −3) bayangannya P′(−4, 6). Kunci: −4 : 2 = −2 dan 6 : (−3) = −2.' },
+      { t: 'Jelaskan <b>mengapa luasnya menjadi 9 kali</b> bila faktor skalanya 3.', c: 'Panjang dan lebarnya masing-masing menjadi 3 kali, jadi luasnya 3 × 3 = 9 kali.' }],
+    catatan: 'Nambahi dan diferensiasi produk: kelompok memilih menggambar, menulis, atau berbicara. Kriterianya sama untuk ketiganya: benar, jelas, ada alasan. 5 menit bekerja, 2 menit bertukar karya dengan kelompok sebelah; yang memilih berbicara menyampaikannya saat bertukar. Ketuk Contoh hanya bila kelompok buntu. Karya yang belum selesai diteruskan di asrama.' },
+
   { tipe: 'refleksi', id: 'refleksi', waktu: 3, n: 'Tutup', p: 2, label: 'Refleksi', judul: 'Sekarang, seberapa penuh gelasmu?',
     tujuan: [{ t: 'Aku bisa menentukan bayangan dilatasi dengan pusat O dan faktor skala positif.', ulang: 'eks1' }, { t: 'Aku bisa memakai faktor skala negatif dan menjelaskan perubahan panjang dan luas.', ulang: 'eks2' }, { t: 'Aku bisa menentukan faktor skala bila titik dan bayangannya diketahui.', ulang: 'penentu2' }],
     tiket: 'Jelaskan kepada temanmu: <b>apa beda dilatasi dengan k = 2 dan dengan k = −2?</b>',
@@ -148,6 +152,10 @@ const SLIDES = [
   { tipe: 'rekap', waktu: 1, n: 'Tutup', p: 2, label: 'Rekap', judul: 'Hasil belajarmu di materi ini', catatan: 'Tutup dengan rekap. Tandai "Materi ini sudah selesai" saat mengakhiri pertemuan.' },
 
   /* ===== TAMBAHAN ===== */
+  { tipe: 'benar-salah', id: 'bs2', waktu: 0, n: 'Tambahan', p: 0, label: 'Kuis cepat', judul: 'Benar atau salah?',
+    pernyataan: [{ t: 'Dilatasi dengan k = −1 sama dengan rotasi 180° dengan pusat O.', j: true, a: 'Keduanya (x, y) → (−x, −y).' }, { t: 'Segitiga dengan luas 4 cm² didilatasi dengan k = 3. Luas bayangannya 12 cm².', j: false, a: 'Luas dikali k² = 9, jadi 36 cm².' }, { t: 'Dilatasi tidak mengubah bentuk bangun.', j: true, a: 'Sudut-sudutnya tetap; hanya ukurannya yang berubah.' }, { t: 'Dilatasi dengan k = −2 menghasilkan bayangan yang lebih kecil.', j: false, a: 'Panjangnya dikali |−2| = 2, jadi lebih besar dan terbalik.' }],
+    catatan: 'Murid menjawab dulu di buku, baru ketuk jawaban.' },
+
   { tipe: 'skala', id: 'pengayaan', waktu: 0, n: 'Tambahan', p: 0, label: 'Pengayaan', judul: 'Pengayaan: pusat bukan O',
     soal: [{ n: 'Pusat (1, 1), k = 2', k: 2, pusat: [1, 1], titik: [[3, 2]], nama: ['P'], R: [-6, 6, -6, 6], gerak: true, tebak: true, rumus: true, t: 'Pusatnya titik emas (1, 1). Dilatasi P dengan k = 2. Hitung dulu letak P dari pusat, lalu tebak.', a: 'Dari pusat, P berjarak (2, 1). Dikali 2 menjadi (4, 2), jadi P′ = (1 + 4, 1 + 2).' },
            { n: 'Pusat (2, 1), k = −1', k: -1, pusat: [2, 1], titik: [[4, -2]], nama: ['P'], R: [-6, 6, -6, 6], gerak: true, tebak: true, rumus: true, t: 'Pusatnya (2, 1) dan k = −1. Bayangan berada di seberang pusat dengan jarak yang sama.', a: 'Dengan k = −1, pusat tepat di tengah P dan P′.' }],

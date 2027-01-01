@@ -150,12 +150,6 @@ const SLIDES = [
           { n: 'Sejajar', h: '<p class="lead">Garis dengan m yang sama <b>sejajar</b>, misalnya y = 2x + 2, y = 2x − 3.</p><p class="soft">Kemiringan dibahas lebih dalam di materi berikutnya.</p>' }],
     catatan: 'Tab Sejajar menyiapkan materi Pengertian Kemiringan (gradien).' },
 
-  { tipe: 'variasi', id: 'variasi3', waktu: 6, n: 'Nirokke', p: 3, label: 'Satu soal diubah-ubah', judul: 'Garisnya berubah sedikit. Apa yang terjadi?',
-    soal: 'Mulai dari <b>y = 2x + 2</b>. Setiap kali hanya satu bagian yang diubah. Tebak perubahan grafiknya.',
-    butir: [{ q: 'y = 2x + 2', u: 'Soal awal', j: 'melalui (0, 2), naik 2 setiap x naik 1' }, { q: 'y = <mark>4</mark>x + 2', u: 'm diperbesar', j: 'lebih curam, tetap melalui (0, 2)' }, { q: 'y = <mark>x</mark> + 2', u: 'm diperkecil', j: 'lebih landai, tetap melalui (0, 2)' }, { q: 'y = 2x <mark>− 3</mark>', u: 'c diubah', j: 'sejajar, bergeser ke bawah, melalui (0, −3)' }, { q: 'y = <mark>−2</mark>x + 2', u: 'tanda m dibalik', j: 'turun dari kiri ke kanan' }],
-    tetap: 'titik potong dengan sumbu y selalu (0, c), dan kemiringan garis ditentukan oleh m.',
-    catatan: 'Bila perlu, kembali ke slide Eksplorasi untuk memeriksa setiap tebakan.' },
-
   { tipe: 'grafik', id: 'eks3b', waktu: 9, n: 'Nirokke', p: 3, label: 'Dunia nyata', judul: 'Menjawab cerita dengan grafik',
     soal: [{ n: 'Nilai motor', y: true, batas: true, label: 'y = 12 − 2x', f: [-2, 12], real: [0, 6], contoh: [0, 2, 4, 6], R: [-1, 7, -1, 13], t: 'Nilai motor pondok y = 12 − 2x (juta rupiah), x umur dalam tahun. Ketuk titik-titiknya, lalu tampilkan grafiknya.', a: 'Garis memotong sumbu y di (0, 12): harga baru. Memotong sumbu x di (6, 0): nilainya habis setelah 6 tahun.' },
            { n: 'Lilin', y: true, batas: true, label: 'y = 8 − 2x', f: [-2, 8], real: [0, 4], contoh: [0, 1, 2, 3, 4], R: [-1, 5, -1, 9], t: 'Lilin setinggi 8 cm memendek 2 cm setiap jam: y = 8 − 2x. Gambar grafiknya.', a: 'Titik potong (0, 8) berarti tinggi awal, dan (4, 0) berarti lilin habis setelah 4 jam. Domainnya 0 ≤ x ≤ 4.' }],
@@ -174,7 +168,7 @@ const SLIDES = [
              opsi: [{ t: 'y = −2x' }, { t: 'y = x − 2', s: 'Memotong sumbu y di (0, −2).' }, { t: 'y = 2', s: 'Garis mendatar melalui (0, 2).' }, { t: 'x + y = 2', s: 'x = 0 memberi y = 2.' }] }],
     catatan: PENENTU_CAT },
 
-  { tipe: 'jalur', id: 'jalur3', waktu: 8, n: 'Nirokke', p: 3, label: 'Latihan bertingkat', judul: 'Lanjutkan isi gelasmu', durasi: 360, banyak: [2, 2, 1], tag: 'mc', soal: 'Kerjakan soal di tingkatmu. <b>Tulis langkahnya ke bawah.</b>', tugas: JALUR_TUGAS, catatan: '6 menit kerja, 2 menit mencocokkan. ' + JALUR_CAT },
+  { tipe: 'jalur', id: 'jalur3', waktu: 7, n: 'Nirokke', p: 3, label: 'Latihan bertingkat', judul: 'Lanjutkan isi gelasmu', durasi: 300, banyak: [2, 2, 1], tag: 'mc', soal: 'Kerjakan soal di tingkatmu. <b>Tulis langkahnya ke bawah.</b>', tugas: JALUR_TUGAS, catatan: '5 menit kerja, 2 menit mencocokkan. ' + JALUR_CAT },
 
   { tipe: 'juara', id: 'juara', waktu: 5, n: 'Nambahi', p: 3, label: 'Soal juara', judul: 'Pilih satu soal, pikirkan sampai tuntas', durasi: 240,
     aturan: 'Empat menit. Dua menit pertama tanpa petunjuk. Tulis yang sudah dicoba, termasuk yang gagal.',
@@ -185,6 +179,14 @@ const SLIDES = [
            { id: 'J-03', tp: 'TP2', judul: 'Segitiga dari garis', t: 'Garis 3x + 4y = 24 memotong sumbu x dan sumbu y.<br><br><b>a.</b> Tentukan kedua titik potongnya.<br><b>b.</b> Hitung luas segitiga yang dibentuk garis itu dengan kedua sumbu.<br><b>c.</b> Hitung panjang sisi miringnya.', petunjuk: ['Sumbu x: y = 0. Sumbu y: x = 0.', 'Untuk sisi miring, ingat teorema Pythagoras.'],
              jawab: '<b>a.</b> (8, 0) dan (0, 6). <b>b.</b> ½ × 8 × 6 = 24 satuan luas. <b>c.</b> √(8² + 6²) = √100 = 10 satuan.' }],
     catatan: 'J-01 dari Soal Latihan 5.1 nomor 4, J-02 dari nomor 9. J-03 menghubungkan dengan teorema Pythagoras di Bab 2. Soal yang tidak terpakai menjadi tugas asrama.' },
+
+  { tipe: 'karya', id: 'karya', waktu: 7, n: 'Nambahi', p: 3, label: 'Karya', judul: 'Pilih bentuk karyamu', durasi: 300,
+    soal: 'Tunjukkan pemahamanmu dengan cara yang paling kamu sukai. Kelompok 3 atau 4 santri, cukup setengah halaman buku.',
+    pilihan: [
+      { t: '<b>Grafik y = 2x − 4</b> lengkap dengan kedua titik potongnya.', c: 'Memotong sumbu x di (2, 0) dan sumbu y di (0, −4). Hubungkan kedua titik itu.' },
+      { t: '<b>Soal cerita tabungan</b> yang rumusnya y = 2.000x + 5.000, lengkap dengan kuncinya.', c: 'Tabungan awal Rp5.000, lalu ditambah Rp2.000 tiap hari. Berapa sesudah 7 hari? Kunci: Rp19.000.' },
+      { t: 'Jelaskan <b>apa yang berubah pada garis</b> bila m diperbesar, lalu bila c diperbesar.', c: 'Untuk m positif, m lebih besar membuat garis lebih curam. Bila c lebih besar, garis bergeser ke atas dan kecuramannya tetap.' }],
+    catatan: 'Nambahi dan diferensiasi produk: kelompok memilih menggambar, menulis, atau berbicara. Kriterianya sama untuk ketiganya: benar, jelas, ada alasan. 5 menit bekerja, 2 menit bertukar karya dengan kelompok sebelah; yang memilih berbicara menyampaikannya saat bertukar. Ketuk Contoh hanya bila kelompok buntu. Karya yang belum selesai diteruskan di asrama.' },
 
   { tipe: 'refleksi', id: 'refleksi', waktu: 3, n: 'Tutup', p: 3, label: 'Refleksi', judul: 'Sekarang, seberapa penuh gelasmu?',
     tujuan: [{ t: 'Aku bisa mengenali persamaan garis lurus dan titik-titiknya.', ulang: 'eks1' }, { t: 'Aku bisa menggambar garis dengan dua titik potong sumbu.', ulang: 'eks2' }, { t: 'Aku tahu pengaruh m dan c pada grafik.', ulang: 'eks3' }],
@@ -199,6 +201,12 @@ const SLIDES = [
   { tipe: 'rekap', waktu: 1, n: 'Tutup', p: 3, label: 'Rekap', judul: 'Hasil belajarmu di materi ini', catatan: 'Tutup dengan rekap. Tandai "Materi ini sudah selesai" saat mengakhiri pertemuan.' },
 
   /* ===== TAMBAHAN ===== */
+  { tipe: 'variasi', id: 'variasi3', waktu: 0, n: 'Tambahan', p: 0, label: 'Satu soal diubah-ubah', judul: 'Garisnya berubah sedikit. Apa yang terjadi?',
+    soal: 'Mulai dari <b>y = 2x + 2</b>. Setiap kali hanya satu bagian yang diubah. Tebak perubahan grafiknya.',
+    butir: [{ q: 'y = 2x + 2', u: 'Soal awal', j: 'melalui (0, 2), naik 2 setiap x naik 1' }, { q: 'y = <mark>4</mark>x + 2', u: 'm diperbesar', j: 'lebih curam, tetap melalui (0, 2)' }, { q: 'y = <mark>x</mark> + 2', u: 'm diperkecil', j: 'lebih landai, tetap melalui (0, 2)' }, { q: 'y = 2x <mark>− 3</mark>', u: 'c diubah', j: 'sejajar, bergeser ke bawah, melalui (0, −3)' }, { q: 'y = <mark>−2</mark>x + 2', u: 'tanda m dibalik', j: 'turun dari kiri ke kanan' }],
+    tetap: 'titik potong dengan sumbu y selalu (0, c), dan kemiringan garis ditentukan oleh m.',
+    catatan: 'Bila perlu, kembali ke slide Eksplorasi untuk memeriksa setiap tebakan.' },
+
   { tipe: 'kuis', id: 'kuis', waktu: 0, n: 'Tambahan', p: 0, label: 'Kuis', judul: 'Cek pemahamanmu', jumlah: { 1: 2, 2: 2, 3: 1 }, catatan: 'Lima soal acak dari seluruh materi, jadi dipakai sesudah pertemuan 3.' },
   { tipe: 'latihan', id: 'latihan', waktu: 0, n: 'Tambahan', p: 0, label: 'Latihan tambahan', judul: 'Soal selalu baru', levelNama: ['Satu langkah', 'Dua langkah', 'Bernalar'], catatan: 'Soal dibuat acak dengan angka berbeda dari seluruh materi.' }
 ];

@@ -170,14 +170,7 @@ const SLIDES = [
           { n: 'Salah kaprah', h: '<ul><li><b>Mengetik hasil hitungan sendiri.</b> Bila data berubah, hasilnya tidak ikut berubah. Pakai rumus.</li><li><b>Rumus =5*3000.</b> Benar hasilnya, tetapi tidak bisa disalin ke baris lain. Pakai alamat sel.</li><li><b>Data di buku cetak pasti benar.</b> Tetap periksa: hitung ulang satu atau dua baris.</li></ul>' }],
     catatan: 'Sesuai Aktivitas IX-LD-B02-I dan B03-I. Fungsi SUMIF dan AVERAGEIF tidak disebut di buku; dipakai di sini untuk menghasilkan dua informasi yang diminta buku (rata-rata tiap jenis sampah dan saldo tiap siswa). Periksa pemisah argumen di komputer lab.' },
 
-  { tipe: 'benar-salah', id: 'bs3', waktu: 4, n: 'Nirokke', p: 3, label: 'Periksa catatan', judul: 'Catatan bendahara: benar atau salah?',
-    pernyataan: [{ t: 'Rumus di lembar kerja diawali tanda =.', j: true, a: 'Tanpa tanda =, isi sel dianggap teks biasa.' },
-                 { t: 'Saldo Anto (koran 5 kg) dihitung dengan rumus =F2+G2.', j: false, a: 'Saldo = berat × harga, jadi =F2*G2, bukan dijumlah.' },
-                 { t: 'Baris 8 tabel buku: Cintia, koran 3 kg, saldo Rp3.000.', j: false, a: '3 kg × Rp3.000 = Rp9.000. Angka di buku tercetak keliru; inilah gunanya rumus dan pemeriksaan.' },
-                 { t: 'Rumus =F2*G2 yang disalin ke baris 3 berubah menjadi =F3*G3.', j: true, a: 'Alamat sel relatif ikut bergeser saat rumus disalin.' }],
-    catatan: 'Pernyataan 3 memakai Tabel 3.3 buku, yang mencetak saldo Cintia Rp3.000 untuk koran 3 kg. Ajak murid menyadari bahwa catatan bisa keliru dan rumus membantu mencegahnya.' },
-
-  { tipe: 'praktik', id: 'lab3', waktu: 31, n: 'Nirokke', p: 3, label: 'Praktik B02 dan B03', judul: 'Laporan bank sampah dan presentasinya',
+  { tipe: 'praktik', id: 'lab3', waktu: 29, n: 'Nirokke', p: 3, label: 'Praktik B02 dan B03', judul: 'Laporan bank sampah dan presentasinya',
     soal: [{ n: 'Bank sampah', tanya: 'Nyalakan komputer, buka <b>Microsoft Excel</b>. Simpan sebagai <b>BankSampah_NamaKamu.xlsx</b>.',
              langkah: [{ t: 'Buat judul kolom di baris 1, lalu ketik 10 data setoran dari buku. Kolom G adalah <b>tambahan</b>: harga per kg.', layar: '<table><tr><th></th><th>C</th><th>E</th><th>F</th><th>G</th><th>H</th></tr><tr><th>1</th><td>Nama</td><td>Jenis</td><td>Berat (kg)</td><td>Harga/kg</td><td>Saldo</td></tr><tr><th>2</th><td>Anto</td><td>Koran Bekas</td><td>5</td><td>3000</td><td></td></tr><tr><th>3</th><td>Budi</td><td>Botol Plastik</td><td>3</td><td>2000</td><td></td></tr></table>Kolom A: No, B: Tanggal, D: Kelas.' },
                { t: 'Klik H2, ketik <b>=F2*G2</b>, tekan Enter. Tarik fill handle H2 sampai H11.', layar: '<table><tr><th></th><th>F</th><th>G</th><th>H</th></tr><tr><th>2</th><td>5</td><td>3000</td><td><b>15000</b></td></tr><tr><th>3</th><td>3</td><td>2000</td><td><b>6000</b></td></tr><tr><th>8</th><td>3</td><td>3000</td><td><b>9000</b></td></tr></table>Cocokkan baris 8 dengan buku. Mana yang benar?' },
@@ -194,7 +187,15 @@ const SLIDES = [
              opsi: [{ t: '=SUM(H2:H11)' }, { t: '=AVERAGE(H2:H11)', s: 'AVERAGE menghitung rata-rata, bukan total.' }, { t: '=COUNT(H2:H11)', s: 'COUNT menghitung banyak sel berisi angka.' }, { t: '=MAX(H2:H11)', s: 'MAX mencari saldo terbesar.' }] }],
     catatan: PENENTU_CAT + ' Jalankan setelah komputer dimatikan.' },
 
-  { tipe: 'jalur', id: 'jalur3', waktu: 8, n: 'Nirokke', p: 3, label: 'Latihan bertingkat', judul: 'Isi gelasmu dari tempatmu sekarang', durasi: 420, banyak: [2, 2, 1], tag: 'olah', soal: 'Kerjakan soal di tingkatmu. Koran bekas Rp3.000/kg, botol plastik Rp2.000/kg.', tugas: JALUR_TUGAS, catatan: '7 menit kerja, 1 menit mencocokkan. ' + JALUR_CAT },
+  { tipe: 'jalur', id: 'jalur3', waktu: 7, n: 'Nirokke', p: 3, label: 'Latihan bertingkat', judul: 'Isi gelasmu dari tempatmu sekarang', durasi: 360, banyak: [2, 2, 1], tag: 'olah', soal: 'Kerjakan soal di tingkatmu. Koran bekas Rp3.000/kg, botol plastik Rp2.000/kg.', tugas: JALUR_TUGAS, catatan: '6 menit kerja, 1 menit mencocokkan. ' + JALUR_CAT },
+
+  { tipe: 'karya', id: 'karya', waktu: 7, n: 'Nambahi', p: 3, label: 'Karya', judul: 'Pilih bentuk karyamu', durasi: 300,
+    soal: 'Tunjukkan pemahamanmu dengan cara yang paling kamu sukai. Kelompok 3 atau 4 santri, cukup setengah halaman buku.',
+    pilihan: [
+      { t: '<b>Sketsa satu slide</b> laporan bank sampah: judul, grafik, dan satu kalimat kesimpulan.', c: 'Judul "Koran paling banyak disetor", grafik batang di tengah, kesimpulan satu kalimat di bawahnya.' },
+      { t: '<b>Satu soal lembar kerja</b>: tabel kecil, teman menulis rumusnya.', c: 'B2 berisi 4 (kg) dan C2 berisi 3.000. Kunci untuk D2: =B2*C2, hasilnya 12.000.' },
+      { t: 'Jelaskan <b>mengapa laporan akhir dikirim sebagai PDF</b>, bukan Word.', c: 'Tampilan PDF tetap sama di komputer lain. Word dipakai selama dokumennya masih disunting.' }],
+    catatan: 'Nambahi dan diferensiasi produk: kelompok memilih menggambar, menulis, atau berbicara. Kriterianya sama untuk ketiganya: benar, jelas, ada alasan. 5 menit bekerja, 2 menit bertukar karya dengan kelompok sebelah; yang memilih berbicara menyampaikannya saat bertukar. Ketuk Contoh hanya bila kelompok buntu. Karya yang belum selesai diteruskan di asrama.' },
 
   { tipe: 'refleksi', id: 'refleksi', waktu: 3, n: 'Tutup', p: 3, label: 'Refleksi', judul: 'Sekarang, seberapa penuh gelasmu?',
     tujuan: [{ t: 'Aku bisa membedakan jenis dan format data.', ulang: 'eks1' }, { t: 'Aku bisa memilih perangkat lunak yang tepat untuk sebuah pekerjaan.', ulang: 'eks2' }, { t: 'Aku bisa mengolah data dengan rumus, lalu menyajikannya dalam dokumen atau presentasi.', ulang: 'lab3' }],
@@ -209,6 +210,13 @@ const SLIDES = [
   { tipe: 'rekap', waktu: 1, n: 'Tutup', p: 3, label: 'Rekap', judul: 'Hasil belajarmu di materi ini', catatan: 'Tutup dengan rekap. Tandai "Materi ini sudah selesai" saat mengakhiri pertemuan. Materi berikutnya di buku: Bab III bagian C, Perancangan Konten.' },
 
   /* ===== TAMBAHAN ===== */
+  { tipe: 'benar-salah', id: 'bs3', waktu: 0, n: 'Tambahan', p: 0, label: 'Periksa catatan', judul: 'Catatan bendahara: benar atau salah?',
+    pernyataan: [{ t: 'Rumus di lembar kerja diawali tanda =.', j: true, a: 'Tanpa tanda =, isi sel dianggap teks biasa.' },
+                 { t: 'Saldo Anto (koran 5 kg) dihitung dengan rumus =F2+G2.', j: false, a: 'Saldo = berat × harga, jadi =F2*G2, bukan dijumlah.' },
+                 { t: 'Baris 8 tabel buku: Cintia, koran 3 kg, saldo Rp3.000.', j: false, a: '3 kg × Rp3.000 = Rp9.000. Angka di buku tercetak keliru; inilah gunanya rumus dan pemeriksaan.' },
+                 { t: 'Rumus =F2*G2 yang disalin ke baris 3 berubah menjadi =F3*G3.', j: true, a: 'Alamat sel relatif ikut bergeser saat rumus disalin.' }],
+    catatan: 'Pernyataan 3 memakai Tabel 3.3 buku, yang mencetak saldo Cintia Rp3.000 untuk koran 3 kg. Ajak murid menyadari bahwa catatan bisa keliru dan rumus membantu mencegahnya.' },
+
   { tipe: 'kuis', id: 'kuis', waktu: 0, n: 'Tambahan', p: 0, label: 'Kuis', judul: 'Cek pemahamanmu', jumlah: { 1: 2, 2: 2, 3: 1 }, catatan: 'Lima soal acak dari seluruh materi, jadi dipakai sesudah pertemuan 3.' },
   { tipe: 'latihan', id: 'latihan', waktu: 0, n: 'Tambahan', p: 0, label: 'Latihan tambahan', judul: 'Soal selalu baru', levelNama: ['Satu langkah', 'Dua langkah', 'Bernalar'], catatan: 'Soal dibuat acak dengan angka berbeda dari seluruh materi.' }
 ];

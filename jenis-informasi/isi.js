@@ -45,7 +45,7 @@ const SLIDES = [
     tanya: '<b>Data apa saja di foto itu yang dipakai penipu?</b> Apa yang seharusnya dilakukan sebelum mengunggah?',
     catatan: 'Kisah rekaan, sejalan dengan contoh buku tentang biodata dan data keluarga. Bila waktu cukup, pakai lempar bola kertas (Aktivitas 1 buku) untuk 2 atau 3 murid berbagi pengalaman; jangan memaksa murid bercerita tentang kejadian yang memalukan.' },
 
-  { tipe: 'konsep', id: 'konsep1', waktu: 9, n: 'Niteni', p: 1, label: 'Konsep', judul: 'Informasi publik, privat, dan data pribadi',
+  { tipe: 'konsep', id: 'konsep1', waktu: 8, n: 'Niteni', p: 1, label: 'Konsep', judul: 'Informasi publik, privat, dan data pribadi',
     tab: [{ n: 'Data dan informasi', h: '<p>Data ibarat <b>potongan puzzle</b>: angka, teks, gambar, atau fakta kecil. <b>Informasi</b> adalah puzzle yang sudah tersusun sehingga bermakna. Potongan yang tampak sepele, bila digabungkan, bisa mengenali seseorang.</p>' },
           { n: 'Publik dan privat', h: '<ul><li><b>Informasi publik</b>: aman dibagikan kepada umum. Contoh: alamat madrasah, jadwal pengajian umum, prestasi lomba.</li><li><b>Informasi privat</b>: rahasia dan berisiko bila diketahui umum. Contoh: alamat rumah, tanggal lahir lengkap, nomor HP, kata sandi, nomor kartu keluarga.</li></ul>' },
           { n: 'Data pribadi umum', h: '<p>Menurut <b>UU Nomor 27 Tahun 2022 tentang Pelindungan Data Pribadi</b>, Pasal 4:</p><ul><li>nama lengkap, jenis kelamin, kewarganegaraan, agama, status perkawinan;</li><li>data pribadi yang <b>digabungkan</b> sehingga dapat mengenali seseorang.</li></ul>' },
@@ -53,7 +53,7 @@ const SLIDES = [
           { n: 'Salah kaprah', h: '<ul><li><b>Data teman sendiri boleh disebar.</b> Tetap butuh izin pemiliknya.</li><li><b>Satu data saja tidak berbahaya.</b> Gabungan nama, tanggal lahir, dan alamat cukup untuk menipu.</li><li><b>Menjaga data hanya tugas pemiliknya.</b> Sekolah, panitia, dan teman juga wajib menjaga data orang lain. Pemilik data berhak tahu datanya dipakai untuk apa, dan berhak meminta dihapus.</li></ul>' }],
     catatan: 'Sesuai buku bagian A. Buku menulis "data keterangan pribadi" pada daftar data spesifik; teks Pasal 4 ayat (2) huruf f UU 27/2022 menyebut "data keuangan pribadi", jadi slide mengikuti undang-undang. Nama resmi undang-undangnya memakai kata "Pelindungan".' },
 
-  { tipe: 'pilah', id: 'eks1', waktu: 7, n: 'Nirokke', p: 1, label: 'Aktivitas', judul: 'Publik atau privat?',
+  { tipe: 'pilah', id: 'eks1', waktu: 6, n: 'Nirokke', p: 1, label: 'Aktivitas', judul: 'Publik atau privat?',
     soal: [{ n: 'Delapan informasi', salah: 'Bayangkan informasi itu ditempel di mading pondok. Amankah bila dibaca orang asing?', tanya: 'Ketuk kartu, lalu pilih <b>publik</b> atau <b>privat</b>.', a: 'Informasi privat bisa dipakai orang lain untuk menipu, menebak kata sandi, atau mendatangi rumah. Informasi publik memang dibuat untuk diketahui banyak orang.',
              pilihan: [['publik', 'Publik'], ['privat', 'Privat']],
              kartu: [{ t: 'Alamat madrasah', jawab: 'publik', alasan: 'Alamat lembaga memang untuk diketahui umum.' },
@@ -79,13 +79,6 @@ const SLIDES = [
                      { t: 'Agama', jawab: 'umum', alasan: 'UU 27/2022 menyebut agama sebagai data pribadi umum.', salah: 'Menurut Pasal 4 ayat (3), agama termasuk data pribadi umum.' }] }],
     catatan: 'Kartu agama dan saldo tabungan sering keliru; tunjukkan lagi tab Data pribadi umum dan spesifik.' },
 
-  { tipe: 'benar-salah', id: 'bs1', waktu: 4, n: 'Nirokke', p: 1, label: 'Kuis cepat', judul: 'Menjaga data: benar atau salah?',
-    pernyataan: [{ t: 'Foto kartu keluarga teman boleh dikirim ke grup karena ia teman sendiri.', j: false, a: 'Data orang lain tetap butuh izin pemiliknya, siapa pun dia.' },
-                 { t: 'Sidik jari yang bocor bisa diganti seperti kata sandi.', j: false, a: 'Biometrik melekat pada tubuh dan tidak bisa diganti.' },
-                 { t: 'Pemilik data berhak meminta datanya dihapus.', j: true, a: 'Setiap orang berhak tahu datanya dipakai untuk apa dan meminta penghapusan.' },
-                 { t: 'Menyalahgunakan data pribadi orang lain bisa dikenai sanksi hukum.', j: true, a: 'UU 27/2022 mengatur sanksi denda dan pidana.' }],
-    catatan: 'Murid menjawab dulu di buku, baru ketuk jawaban.' },
-
   { tipe: 'konsep', id: 'kasus', waktu: 8, n: 'Nirokke', p: 1, label: 'Analisis kasus', judul: 'Tiga kasus kebocoran data',
     tab: [{ n: 'Kasus 1', h: '<p><b>Foto kartu santri.</b> Foto kartu diunggah ke status. Terlihat nama lengkap, tanggal lahir, alamat, dan nomor kamar. Sepekan kemudian wali santri ditelepon orang yang mengaku pihak pondok dan meminta transfer.</p>' },
           { n: 'Kasus 2', h: '<p><b>File panitia.</b> Panitia tidak sengaja mengirim file berisi nama santri, nomor HP wali, dan nilai ke grup umum berisi ratusan anggota. File itu sempat diunduh banyak orang.</p>' },
@@ -100,7 +93,15 @@ const SLIDES = [
              opsi: [{ t: 'menghubungi pondok lewat nomor resmi untuk memastikan' }, { t: 'langsung mentransfer karena mendesak', s: 'Desakan adalah ciri penipuan.' }, { t: 'memberikan kode OTP agar cepat selesai', s: 'Kode OTP tidak boleh diberikan kepada siapa pun.' }, { t: 'membagikan nomor penelepon ke semua grup', s: 'Laporkan ke pihak resmi, jangan menyebar tanpa kepastian.' }] }],
     catatan: PENENTU_CAT },
 
-  { tipe: 'jalur', id: 'jalur1', waktu: 8, n: 'Nirokke', p: 1, label: 'Latihan bertingkat', judul: 'Isi gelasmu dari tempatmu sekarang', durasi: 420, banyak: [2, 2, 1], tag: 'privasi', soal: '<b>Tandai setiap data dulu, baru hitung.</b>', tugas: JALUR_TUGAS, catatan: '7 menit kerja, 1 menit mencocokkan. Soal menghitung banyak informasi privat, data pribadi spesifik, dan data yang tidak perlu diminta formulir. ' + JALUR_CAT },
+  { tipe: 'jalur', id: 'jalur1', waktu: 7, n: 'Nirokke', p: 1, label: 'Latihan bertingkat', judul: 'Isi gelasmu dari tempatmu sekarang', durasi: 360, banyak: [2, 2, 1], tag: 'privasi', soal: '<b>Tandai setiap data dulu, baru hitung.</b>', tugas: JALUR_TUGAS, catatan: '6 menit kerja, 1 menit mencocokkan. Soal menghitung banyak informasi privat, data pribadi spesifik, dan data yang tidak perlu diminta formulir. ' + JALUR_CAT },
+
+  { tipe: 'karya', id: 'karya', waktu: 7, n: 'Nambahi', p: 1, label: 'Karya', judul: 'Pilih bentuk karyamu', durasi: 300,
+    soal: 'Tunjukkan pemahamanmu dengan cara yang paling kamu sukai. Kelompok 3 atau 4 santri, cukup setengah halaman buku.',
+    pilihan: [
+      { t: '<b>Poster dua kolom</b>: boleh dibagikan dan harus dijaga.', c: 'Boleh: nama madrasah, jadwal pengajian umum. Dijaga: kata sandi, NIK, alamat rumah.' },
+      { t: '<b>Kartu kasus</b> kebocoran data. Teman menyebut data yang bocor dan penanganannya.', c: '"Foto kartu keluarga terkirim ke grup besar." Data: NIK dan tanggal lahir. Penanganan: hapus fotonya dan beri tahu keluarga.' },
+      { t: 'Sampaikan dalam satu menit <b>jalan keluar untuk kasus "Foto kartu santri"</b>.', c: 'Hapus unggahannya, minta teman ikut menghapus, beri tahu wali agar waspada penipuan, lalu tutup data sebelum memotret.' }],
+    catatan: 'Nambahi dan diferensiasi produk: kelompok memilih menggambar, menulis, atau berbicara. Kriterianya sama untuk ketiganya: benar, jelas, ada alasan. 5 menit bekerja, 2 menit bertukar karya dengan kelompok sebelah; yang memilih berbicara menyampaikannya saat bertukar. Ketuk Contoh hanya bila kelompok buntu. Karya yang belum selesai diteruskan di asrama.' },
 
   { tipe: 'refleksi', id: 'refleksi', waktu: 3, n: 'Tutup', p: 1, label: 'Refleksi', judul: 'Sekarang, seberapa penuh gelasmu?',
     tujuan: [{ t: 'Aku bisa membedakan informasi publik dan privat.', ulang: 'eks1' }, { t: 'Aku bisa menggolongkan data pribadi umum dan spesifik.', ulang: 'eks2' }, { t: 'Aku bisa menganalisis kasus kebocoran data dan cara mencegahnya.', ulang: 'kasus' }],
@@ -115,6 +116,13 @@ const SLIDES = [
   { tipe: 'rekap', waktu: 1, n: 'Tutup', p: 1, label: 'Rekap', judul: 'Hasil belajarmu hari ini', catatan: 'Tutup dengan rekap. Tandai "Materi ini sudah selesai" saat mengakhiri pertemuan. Materi berikutnya: Bab IV bagian B, Serangan Siber.' },
 
   /* ===== TAMBAHAN ===== */
+  { tipe: 'benar-salah', id: 'bs1', waktu: 0, n: 'Tambahan', p: 0, label: 'Kuis cepat', judul: 'Menjaga data: benar atau salah?',
+    pernyataan: [{ t: 'Foto kartu keluarga teman boleh dikirim ke grup karena ia teman sendiri.', j: false, a: 'Data orang lain tetap butuh izin pemiliknya, siapa pun dia.' },
+                 { t: 'Sidik jari yang bocor bisa diganti seperti kata sandi.', j: false, a: 'Biometrik melekat pada tubuh dan tidak bisa diganti.' },
+                 { t: 'Pemilik data berhak meminta datanya dihapus.', j: true, a: 'Setiap orang berhak tahu datanya dipakai untuk apa dan meminta penghapusan.' },
+                 { t: 'Menyalahgunakan data pribadi orang lain bisa dikenai sanksi hukum.', j: true, a: 'UU 27/2022 mengatur sanksi denda dan pidana.' }],
+    catatan: 'Murid menjawab dulu di buku, baru ketuk jawaban.' },
+
   { tipe: 'kuis', id: 'kuis', waktu: 0, n: 'Tambahan', p: 0, label: 'Kuis', judul: 'Cek pemahamanmu', jumlah: { 1: 2, 2: 2, 3: 1 }, catatan: 'Lima soal acak dari seluruh materi.' },
   { tipe: 'latihan', id: 'latihan', waktu: 0, n: 'Tambahan', p: 0, label: 'Latihan tambahan', judul: 'Soal selalu baru', levelNama: ['Satu langkah', 'Dua langkah', 'Bernalar'], catatan: 'Soal dibuat acak dengan daftar data yang berbeda.' }
 ];

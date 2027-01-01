@@ -196,12 +196,12 @@ const SLIDES = [
     tanya: '<b>Berapa luas kubah yang dicat, dan berapa kaleng cat yang perlu dibeli?</b>',
     catatan: 'Ceritakan percobaan kulit jeruk: kulit jeruk yang dikupas dapat menutup tepat 4 lingkaran berjari-jari sama dengan jeruk. Jadi luas bola = 4πr².' },
 
-  { tipe: 'tuang', id: 'eks4', waktu: 10, n: 'Niteni', p: 4, label: 'Eksplorasi', judul: 'Bola dan tabung',
+  { tipe: 'tuang', id: 'eks4', waktu: 9, n: 'Niteni', p: 4, label: 'Eksplorasi', judul: 'Bola dan tabung',
     soal: [{ n: 'Setengah bola', dari: { bangun: 'setengah-bola', r: 3 }, ke: { bangun: 'tabung', r: 3, t: 3 }, isi: 2 / 3, tuang: 1, opsi: ['⅓ bagian', '½ bagian', '⅔ bagian'], kunci: 2, tanya: 'Mangkuk setengah bola berjari-jari 3 dituang ke tabung berjari-jari 3 dan tinggi 3. <b>Berapa bagian tabung yang terisi?</b>', a: '⅔ bagian. Volume setengah bola = ⅔πr³, sedangkan tabung = πr³.' },
            { n: 'Bola utuh', dari: { bangun: 'bola', r: 3 }, ke: { bangun: 'tabung', r: 3, t: 6 }, isi: 2 / 3, tuang: 1, opsi: ['⅓ bagian', '½ bagian', '⅔ bagian'], kunci: 2, tanya: 'Bola berjari-jari 3 masuk tepat ke dalam tabung berjari-jari 3 dan tinggi 6. Berapa bagian tabung yang terisi?', a: '⅔ bagian, temuan Archimedes. Volume bola = ⅔ × πr² × 2r = ⁴⁄₃πr³.' }],
     catatan: 'Dari percobaan 2 turunkan rumus volume bola di papan: ⅔ × πr² × 2r = ⁴⁄₃πr³.' },
 
-  { tipe: 'konsep', id: 'konsep4', waktu: 7, n: 'Niteni', p: 4, label: 'Konsep', judul: 'Luas dan volume bola',
+  { tipe: 'konsep', id: 'konsep4', waktu: 6, n: 'Niteni', p: 4, label: 'Konsep', judul: 'Luas dan volume bola',
     tab: [{ n: 'Luas', h: '<p class="formula">L = 4πr²</p><p>Setengah bola (kubah tanpa alas): 2πr². Setengah bola padat: 3πr².</p>' },
           { n: 'Volume', h: '<p class="formula">V = ⁴⁄₃πr³</p><p>Setengah bola: ⅔πr³.</p>' },
           { n: 'Ringkasan', h: RUMUS },
@@ -209,13 +209,13 @@ const SLIDES = [
           { n: 'Salah kaprah', h: '<ul><li><b>Luas dan volume tertukar.</b> Luas memakai r², volume memakai r³.</li><li><b>Kubah dihitung dengan 4πr².</b> Kubah hanya setengah bola: 2πr².</li><li><b>Bagian yang menempel ikut dihitung.</b> Pada gabungan, tutup tabung yang tertutup setengah bola tidak dicat.</li></ul>' }],
     catatan: 'Tabel ringkasan boleh disalin ke buku sebagai kartu rumus.' },
 
-  { tipe: 'langkah', id: 'contoh4', waktu: 8, n: 'Nirokke', p: 4, label: 'Contoh', judul: 'Mengecat kubah',
+  { tipe: 'langkah', id: 'contoh4', waktu: 7, n: 'Nirokke', p: 4, label: 'Contoh', judul: 'Mengecat kubah',
     soal: 'Kubah setengah bola berjari-jari 7 m dicat bagian luarnya. Satu kaleng cat cukup untuk 10 m². Berapa luas yang dicat dan berapa kaleng yang perlu dibeli? (π = 22/7)',
     langkah: [['Rumus', 'L = ½ × 4πr² = 2πr²'], ['Luas', runtut('L = 2 × 22/7 × 7 × 7 | = 308 m²')], ['Kaleng', runtut('308 : 10 = 30,8 | ≈ 31 kaleng (dibulatkan ke atas)')]],
     gambar: () => ruangSVG([{ bangun: 'setengah-bola', r: 7 }], 560, 420, 'Kubah setengah bola berjari-jari 7 m'),
     catatan: 'Pembulatan ke atas: 30 kaleng tidak cukup. Bandingkan dengan 4πr² = 616 m², jawaban yang salah.' },
 
-  { tipe: 'langkah', id: 'contoh5', waktu: 8, n: 'Nirokke', p: 4, label: 'Contoh', judul: 'Bangun gabungan',
+  { tipe: 'langkah', id: 'contoh5', waktu: 7, n: 'Nirokke', p: 4, label: 'Contoh', judul: 'Bangun gabungan',
     soal: 'Tempat sampah berbentuk tabung berjari-jari 3 dm dan tinggi 10 dm, dengan tutup berbentuk setengah bola berjari-jari 3 dm. Tentukan volumenya dalam π.',
     langkah: [['Tabung', runtut('πr²t = π × 9 × 10 | = 90π dm³')], ['Setengah bola', runtut('⅔πr³ = ⅔ × π × 27 | = 18π dm³')], ['Jumlah', runtut('90π + 18π | = 108π dm³')]],
     gambar: () => ruangSVG([{ bangun: 'tabung', r: 3, t: 10 }, { bangun: 'setengah-bola', r: 3 }], 600, 420, 'Bangun gabungan dipisah: tabung dan setengah bola'),
@@ -228,10 +228,10 @@ const SLIDES = [
              opsi: [{ t: '308 m²' }, { t: '616 m²', s: 'Itu luas bola penuh.' }, { t: '462 m²', s: 'Alas kubah tidak dicat.' }, { t: '154 m²', s: 'Itu luas lingkaran alas.' }] }],
     catatan: PENENTU_CAT },
 
-  { tipe: 'jalur', id: 'jalur4', waktu: 8, n: 'Nirokke', p: 4, label: 'Latihan bertingkat', judul: 'Lanjutkan isi gelasmu', durasi: 360, banyak: [2, 2, 1], tag: 'bola', soal: 'Kerjakan soal di tingkatmu. <b>Luas memakai r², volume memakai r³.</b>', tugas: JALUR_TUGAS, catatan: '6 menit kerja, 2 menit mencocokkan. ' + JALUR_CAT },
+  { tipe: 'jalur', id: 'jalur4', waktu: 6, n: 'Nirokke', p: 4, label: 'Latihan bertingkat', judul: 'Lanjutkan isi gelasmu', durasi: 240, banyak: [2, 2, 1], tag: 'bola', soal: 'Kerjakan soal di tingkatmu. <b>Luas memakai r², volume memakai r³.</b>', tugas: JALUR_TUGAS, catatan: '4 menit kerja, 2 menit mencocokkan. ' + JALUR_CAT },
 
-  { tipe: 'juara', id: 'juara', waktu: 7, n: 'Nambahi', p: 4, label: 'Soal juara', judul: 'Pilih satu soal, pikirkan sampai tuntas', durasi: 360,
-    aturan: 'Enam menit. Tiga menit pertama tanpa petunjuk. Tulis yang sudah dicoba, termasuk yang gagal.',
+  { tipe: 'juara', id: 'juara', waktu: 6, n: 'Nambahi', p: 4, label: 'Soal juara', judul: 'Pilih satu soal, pikirkan sampai tuntas', durasi: 300,
+    aturan: 'Lima menit. Tiga menit pertama tanpa petunjuk. Tulis yang sudah dicoba, termasuk yang gagal.',
     soal: [{ id: 'J-01', tp: 'TP1', judul: 'Cukupkah air tandon?', t: 'Tandon asrama berbentuk tabung berjari-jari 70 cm dan tinggi 100 cm. Setiap wudu memakai sekitar 2 liter air.<br><br><b>a.</b> Berapa liter isi tandon penuh? (π = 22/7)<br><b>b.</b> Apakah satu tandon penuh cukup untuk wudu 200 santri lima kali sehari? Jelaskan.', petunjuk: ['V = 22/7 × 70 × 70 × 100 cm³, lalu bagi 1.000.', 'Kebutuhan sehari = 200 × 5 × 2 liter.'],
              jawab: '<b>a.</b> 1.540.000 cm³ = 1.540 liter. <b>b.</b> Kebutuhan 2.000 liter, jadi tidak cukup; kurang 460 liter. Tandon perlu diisi ulang atau santri lebih hemat air.' },
            { id: 'J-02', tp: 'TP2', judul: 'Caping', t: 'Caping berbentuk kerucut tanpa alas dengan jari-jari 21 cm dan tinggi 28 cm.<br><br><b>a.</b> Tentukan garis pelukisnya.<br><b>b.</b> Berapa luas anyaman bambu untuk satu caping? (π = 22/7)', petunjuk: ['s² = 21² + 28².', 'Caping tanpa alas: hanya selimut, πrs.'],
@@ -239,6 +239,14 @@ const SLIDES = [
            { id: 'J-03', tp: 'TP3', judul: 'Bola dalam tabung', t: 'Tabung berjari-jari 6 cm dan tinggi 12 cm berisi air penuh. Sebuah bola berjari-jari 6 cm dimasukkan sehingga pas di dalamnya.<br><br><b>a.</b> Tentukan volume tabung dan volume bola dalam π.<br><b>b.</b> Berapa volume air yang tersisa di tabung?', petunjuk: ['V tabung = πr²t, V bola = ⁴⁄₃πr³.', 'Air yang tumpah sama dengan volume bola.'],
              jawab: '<b>a.</b> Tabung 432π cm³, bola 288π cm³. <b>b.</b> 432π − 288π = 144π cm³, yaitu ⅓ isi tabung.' }],
     catatan: 'J-01 mengaitkan dengan integrasi KBC tentang hemat air wudu. Soal yang tidak terpakai menjadi tugas asrama.' },
+
+  { tipe: 'karya', id: 'karya', waktu: 7, n: 'Nambahi', p: 4, label: 'Karya', judul: 'Pilih bentuk karyamu', durasi: 300,
+    soal: 'Tunjukkan pemahamanmu dengan cara yang paling kamu sukai. Kelompok 3 atau 4 santri, cukup setengah halaman buku.',
+    pilihan: [
+      { t: '<b>Jaring-jaring tabung</b> lengkap dengan keterangan ukurannya.', c: 'Dua lingkaran dan satu persegi panjang. Panjangnya sama dengan keliling alas, lebarnya sama dengan tinggi tabung.' },
+      { t: '<b>Soal cerita tumpeng</b> berbentuk kerucut, lengkap dengan kuncinya.', c: 'r = 7 cm, t = 12 cm, π = 22/7. Kunci: ⅓ × 22/7 × 49 × 12 = 616 cm³.' },
+      { t: 'Jelaskan <b>mengapa volume kerucut sepertiga volume tabung</b>.', c: 'Isi kerucut dengan beras, lalu tuang ke tabung yang alas dan tingginya sama. Tabung penuh setelah tiga kali tuang.' }],
+    catatan: 'Nambahi dan diferensiasi produk: kelompok memilih menggambar, menulis, atau berbicara. Kriterianya sama untuk ketiganya: benar, jelas, ada alasan. 5 menit bekerja, 2 menit bertukar karya dengan kelompok sebelah; yang memilih berbicara menyampaikannya saat bertukar. Ketuk Contoh hanya bila kelompok buntu. Karya yang belum selesai diteruskan di asrama.' },
 
   { tipe: 'refleksi', id: 'refleksi', waktu: 3, n: 'Tutup', p: 4, label: 'Refleksi', judul: 'Sekarang, seberapa penuh gelasmu?',
     tujuan: [{ t: 'Aku bisa menghitung luas permukaan dan volume tabung.', ulang: 'eks1' }, { t: 'Aku bisa menghitung garis pelukis, luas, dan volume kerucut.', ulang: 'eks3' }, { t: 'Aku bisa menghitung luas dan volume bola serta bangun gabungan.', ulang: 'eks4' }],

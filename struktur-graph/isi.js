@@ -100,12 +100,12 @@ const SLIDES = [
     tanya: '<b>Tong mana yang tidak bisa dijangkau truk lewat jalan mana pun?</b>',
     catatan: 'Versi sederhana Aktivitas IX-BK-AD-B01-I (truk sampah, batas 18 km). Jawaban: hanya U (paling dekat 14 km). S terjangkau lewat R: 5 + 6 = 11 km.' },
 
-  { tipe: 'rutegraph', id: 'eks2', waktu: 13, n: 'Niteni', p: 2, label: 'Eksplorasi', judul: 'Menelusuri graph berbobot',
+  { tipe: 'rutegraph', id: 'eks2', waktu: 11, n: 'Niteni', p: 2, label: 'Eksplorasi', judul: 'Menelusuri graph berbobot',
     soal: [{ n: '1. Truk sampah', graf: G_TRUK, mode: 'jangkau', dari: 'TPA', batas: 18, tanya: 'Truk dari TPA hanya sanggup menempuh 18 km. Ketuk setiap shelter yang <b>tidak terjangkau</b> lewat jalur mana pun, lalu Periksa.', a: 'Yang menentukan adalah rute terpendek dari TPA ke setiap shelter. H tampak jauh lewat A (19 km), tetapi lewat B hanya 17 km. F dan I paling dekat 20 km, jadi tidak terjangkau.' },
            { n: '2. Rute terpendek', graf: G_DESA, mode: 'rute', dari: 'Pondok', ke: 'Stasiun', tanya: 'Susun rute dari Pondok ke Stasiun dengan mengetuk tempat satu per satu. Temukan rute terpendek.', a: 'Rute dengan ruas paling sedikit (Pondok → Balai Desa → Stasiun, 12 km) belum tentu terpendek. Jumlahkan bobotnya: Pondok → Pasar → Puskesmas → Stasiun hanya 11 km.' }],
     catatan: 'Soal 1 mengikuti petunjuk aktivitas buku: telusuri dari TPA ke shelter terdekat, hentikan bila lebih dari 18 km. Tombol Tunjukkan jarak menampilkan jarak terpendek; pakai sesudah murid mencoba.' },
 
-  { tipe: 'konsep', id: 'konsep2', waktu: 7, n: 'Niteni', p: 2, label: 'Konsep', judul: 'Menelusuri graph',
+  { tipe: 'konsep', id: 'konsep2', waktu: 6, n: 'Niteni', p: 2, label: 'Konsep', judul: 'Menelusuri graph',
     tab: [{ n: 'Menelusuri', h: '<p>Bergerak dari satu simpul ke tetangganya mengikuti ruas. Pada graph berarah, hanya boleh mengikuti arah panah.</p>' },
           { n: 'Panjang rute', h: '<p>Jumlah bobot semua ruas yang dilewati. Pondok → Pasar → Puskesmas: 4 + 3 = 7 km.</p>' },
           { n: 'Rute terpendek', h: '<p>Rute dengan jumlah bobot paling kecil. Bandingkan semua rute yang mungkin, jangan hanya yang ruasnya paling sedikit.</p>' },
@@ -113,7 +113,7 @@ const SLIDES = [
           { n: 'Salah kaprah', h: '<ul><li><b>Ruas paling sedikit pasti terpendek.</b> Jumlahkan bobotnya dulu.</li><li><b>Jalan langsung terlalu jauh, berarti tak terjangkau.</b> Mungkin ada jalan memutar yang lebih pendek.</li><li><b>Panah boleh dilawan.</b> Pada graph berarah, ikuti arah panah.</li></ul>' }],
     catatan: 'Sambungkan dengan Ayo, Berpikir Kritis di buku: apa untungnya menyimpan jalur transportasi sebagai graph?' },
 
-  { tipe: 'susungraph', id: 'eks2b', waktu: 12, n: 'Nirokke', p: 2, label: 'Aktivitas', judul: 'Menyusun graph dari aturan',
+  { tipe: 'susungraph', id: 'eks2b', waktu: 10, n: 'Nirokke', p: 2, label: 'Aktivitas', judul: 'Menyusun graph dari aturan',
     soal: [{ n: '1. Gedung ajaib', otomatis: true, telusur: { dari: 'kucing', ke: 'kelinci' }, graf: { arah: true, simpul: { kucing: [75, 210], kodok: [175, 60], anjing: [360, 50], semut: [300, 215], burung: [490, 165], kelinci: [550, 300], 'kura-kura': [420, 370], ikan: [170, 365] } },
              kartu: KAMAR_AJAIB.map(([k, r]) => ({ t: `Kamar ${k}: ${r.map(([a, b]) => a + ' → ' + b).join(', ')}`, ruas: r.map(([a, b]) => [a, b, k]) })),
              tanya: 'Ketuk kartu kamar untuk memasang panahnya, lalu bantu Amir mengubah kucing menjadi kelinci.', a: 'Binatang menjadi simpul, kamar menjadi ruas berarah. Satu-satunya jalan: kucing → semut (D) → burung (G) → kelinci (E).' },
@@ -129,10 +129,10 @@ const SLIDES = [
              opsi: [{ t: 'S' }, { t: 'P', s: 'Q → R → P bisa.' }, { t: 'R', s: 'Ada panah Q → R.' }, { t: 'semua bisa dicapai', s: 'S hanya punya panah keluar.' }] }],
     catatan: PENENTU_CAT },
 
-  { tipe: 'jalur', id: 'jalur2', waktu: 8, n: 'Nirokke', p: 2, label: 'Latihan bertingkat', judul: 'Lanjutkan isi gelasmu', durasi: 360, banyak: [2, 2, 1], tag: 'telusur', soal: 'Kerjakan soal di tingkatmu. <b>Bandingkan semua rute, jumlahkan bobotnya.</b>', tugas: JALUR_TUGAS, catatan: '6 menit kerja, 2 menit mencocokkan. ' + JALUR_CAT },
+  { tipe: 'jalur', id: 'jalur2', waktu: 7, n: 'Nirokke', p: 2, label: 'Latihan bertingkat', judul: 'Lanjutkan isi gelasmu', durasi: 300, banyak: [2, 2, 1], tag: 'telusur', soal: 'Kerjakan soal di tingkatmu. <b>Bandingkan semua rute, jumlahkan bobotnya.</b>', tugas: JALUR_TUGAS, catatan: '5 menit kerja, 2 menit mencocokkan. ' + JALUR_CAT },
 
-  { tipe: 'juara', id: 'juara', waktu: 6, n: 'Nambahi', p: 2, label: 'Soal juara', judul: 'Pilih satu soal, pikirkan sampai tuntas', durasi: 300,
-    aturan: 'Lima menit. Dua menit pertama tanpa petunjuk. Tulis yang sudah dicoba, termasuk yang gagal.',
+  { tipe: 'juara', id: 'juara', waktu: 5, n: 'Nambahi', p: 2, label: 'Soal juara', judul: 'Pilih satu soal, pikirkan sampai tuntas', durasi: 240,
+    aturan: 'Empat menit. Dua menit pertama tanpa petunjuk. Tulis yang sudah dicoba, termasuk yang gagal.',
     soal: [{ id: 'J-01', tp: 'TP2', judul: 'Kandang ajaib', t: 'Kamar A: kambing → sapi. Kamar B: sapi → kuda atau ayam → bebek. Kamar C: kambing → ayam. Kamar D: bebek → kuda. Kamar E: kuda → kambing.<br><br><b>a.</b> Gambar graph berarahnya.<br><b>b.</b> Kamar mana saja yang dilewati untuk mengubah ayam menjadi kuda?<br><b>c.</b> Bisakah kuda diubah menjadi ayam? Bila bisa, lewat kamar mana?', petunjuk: ['Binatang menjadi simpul, kamar menjadi panah.', 'Ikuti arah panah dari ayam.'],
              jawab: '<b>b.</b> B (ayam → bebek), lalu D (bebek → kuda). <b>c.</b> Bisa: E (kuda → kambing), lalu C (kambing → ayam).' },
            { id: 'J-02', tp: 'TP1', judul: 'Graph silaturahmi', t: 'Ali kenal Budi dan Candra. Budi kenal Dani. Candra kenal Dani dan Eko. Fajar santri baru, belum kenal siapa pun.<br><br><b>a.</b> Gambar graph saling kenalnya.<br><b>b.</b> Siapa yang paling banyak dikenal?<br><b>c.</b> Paling sedikit berapa ruas perlu ditambah agar Fajar tersambung (lewat rute) ke semua santri?', petunjuk: ['Saling kenal berarti graph tak berarah.', 'Lima santri lain sudah saling tersambung lewat rute.'],
@@ -140,6 +140,14 @@ const SLIDES = [
            { id: 'J-03', tp: 'TP2', judul: 'Jalan ditutup', t: 'Jalan: Pondok–Pasar 4 km, Pondok–Sawah 2 km, Sawah–Pasar 1 km, Pasar–Sekolah 5 km, Sawah–Sekolah 7 km.<br><br><b>a.</b> Tentukan rute terpendek Pondok ke Sekolah dan panjangnya.<br><b>b.</b> Bila jalan Sawah–Pasar ditutup, berapa panjang rute terpendek sekarang?<br><b>c.</b> Adakah satu jalan yang bila ditutup membuat Sekolah tidak bisa dicapai? Jelaskan.', petunjuk: ['Tulis semua rute dari Pondok ke Sekolah, lalu jumlahkan.', 'Ada tiga rute yang tidak mengulang simpul.'],
              jawab: '<b>a.</b> Pondok → Sawah → Pasar → Sekolah, 8 km. <b>b.</b> 9 km (lewat Pasar langsung atau lewat Sawah). <b>c.</b> Tidak ada; setiap jalan yang ditutup masih menyisakan rute lain.' }],
     catatan: 'J-02 menyambung nilai KBC tentang silaturahmi. Nilai cara berpikirnya, bukan kerapian gambar.' },
+
+  { tipe: 'karya', id: 'karya', waktu: 7, n: 'Nambahi', p: 2, label: 'Karya', judul: 'Pilih bentuk karyamu', durasi: 300,
+    soal: 'Tunjukkan pemahamanmu dengan cara yang paling kamu sukai. Kelompok 3 atau 4 santri, cukup setengah halaman buku.',
+    pilihan: [
+      { t: '<b>Graph lima tempat</b> di madrasah, lengkap dengan bobotnya.', c: 'Simpul: asrama, masjid, kelas, kantin, lapangan. Setiap ruas diberi angka menit berjalan kaki.' },
+      { t: '<b>Satu soal rute terpendek</b>, lengkap dengan kuncinya.', c: 'A ke B 3, B ke C 4, A ke C 9. Dari A ke C paling pendek lewat B: 3 + 4 = 7.' },
+      { t: 'Jelaskan <b>beda graph dan tree</b> dengan contoh di pondok.', c: 'Bagan pengurus adalah tree: ada satu akar dan tidak berputar. Jalan setapak adalah graph: boleh berputar kembali.' }],
+    catatan: 'Nambahi dan diferensiasi produk: kelompok memilih menggambar, menulis, atau berbicara. Kriterianya sama untuk ketiganya: benar, jelas, ada alasan. 5 menit bekerja, 2 menit bertukar karya dengan kelompok sebelah; yang memilih berbicara menyampaikannya saat bertukar. Ketuk Contoh hanya bila kelompok buntu. Karya yang belum selesai diteruskan di asrama.' },
 
   { tipe: 'refleksi', id: 'refleksi', waktu: 3, n: 'Tutup', p: 2, label: 'Refleksi', judul: 'Sekarang, seberapa penuh gelasmu?',
     tujuan: [{ t: 'Aku bisa menyebut simpul, ruas, graph berarah, dan graph berbobot.', ulang: 'eks1' }, { t: 'Aku bisa membedakan graph dan tree.', ulang: 'konsep1' }, { t: 'Aku bisa menelusuri graph untuk mencari rute terpendek dan jangkauan.', ulang: 'eks2' }],

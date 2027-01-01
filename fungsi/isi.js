@@ -204,12 +204,6 @@ const SLIDES = [
     gambar: k => `<div style="display:grid;gap:.8em;align-content:center;height:100%;text-align:center">${tabelF([1, 2, 3, 8], ['7.000', '9.000', '11.000', '21.000'], k >= 4 ? 4 : k >= 1 ? 3 : 0)}<p style="font:800 1.7em/1.3 var(--fd);color:var(--acc);min-height:1.3em">${k >= 2 ? '+2.000 setiap 1 km' : ''}</p><p class="formula" style="min-height:1.4em">${k >= 3 ? 'f(x) = 2.000x + 5.000' : ''}</p></div>`,
     catatan: 'Tarif hanya ilustrasi; buku siswa memakai tarif taksi (halaman 175). Minta murid menghitung 1 km dan 2 km sendiri sebelum langkah 1 dibuka.' },
 
-  { tipe: 'lengkapi', id: 'lengkapi4', waktu: 8, n: 'Nirokke', p: 4, label: 'Lengkapi langkah', judul: 'Satu fungsi, beberapa cara',
-    tahap: [{ n: 'Tinggal satu', kosong: 1, soal: 'f(x) = 3x + 1 dengan x ∈ {1, 2, 3}. Sajikan sebagai himpunan pasangan.', baris: [['f(1) = 3 × 1 + 1 = 4', 'ganti x dengan 1'], ['f(2) = 7', '3 × 2 + 1'], ['f(3) = 10', '3 × 3 + 1'], ['{(1, 4), (2, 7), (3, 10)}', 'pasangan (x, f(x))']], tanya: 'bagaimana grafik dari pasangan-pasangan ini?' },
-            { n: 'Tinggal dua', kosong: 2, soal: 'Tabel: x = 1, 2, 3, 4 dan f(x) = 5, 7, 9, 11. Tentukan rumusnya.', baris: [['naik 2 setiap x naik 1', 'jadi ada 2x'], ['2x: 2, 4, 6, 8', 'bandingkan dengan f(x)'], ['f(x) selalu 3 lebihnya', '5 − 2 = 3'], ['f(x) = 2x + 3', 'periksa: f(4) = 11']], tanya: 'apa yang terjadi kalau tabelnya tidak naik dengan jumlah yang sama?' },
-            { n: 'Sendiri', kosong: 3, soal: 'f = {(1, 3), (2, 6), (3, 9), (4, 12)}. Tentukan rumusnya, lalu f(10).', baris: [['angka kedua tiga kali angka pertama', 'cek semua pasangan'], ['f(x) = 3x', 'rumus fungsinya'], ['f(10) = 30', 'ganti x dengan 10']], tanya: 'apakah (5, 14) pasangan fungsi ini?' }],
-    catatan: 'Murid menulis dulu di buku, baru baris dibuka. Tahap 2 sama dengan langkah "Rumus dari tabel" di slide Konsep.' },
-
   { tipe: 'penentu', id: 'penentu4', waktu: 5, n: 'Nirokke', p: 4, label: 'Penentu', judul: 'Rumus dan nilainya', tp: ['TP3'], ulang: 'mesin',
     soal: [{ id: 'P-07', tp: 'TP3', soal: 'f(x) = 3x − 2. Nilai f(4) adalah …', kunci: 0, alasan: runtut('f(4) = 3 × 4 − 2 = 12 − 2 = 10'),
              opsi: [{ t: '10' }, { t: '14', s: 'Tanda − dibaca +.' }, { t: '6', s: 'Dihitung 3 × (4 − 2). Kalikan dulu, baru kurangi.' }, { t: '32', s: '3x dibaca 34. Artinya 3 kali x.' }] },
@@ -229,6 +223,14 @@ const SLIDES = [
              jawab: '<b>a.</b> {3, 5, 7, 9}. <b>b.</b> 10, satu untuk tiap anggota B. <b>c.</b> 10<sup>4</sup> = 10.000.' }],
     catatan: 'Soal bernalar setingkat seleksi. Tarif hanya ilustrasi. Semua murid mencoba; yang belum selesai menuliskan langkah pertama yang masuk akal. Soal yang tidak terpakai menjadi tugas asrama.' },
 
+  { tipe: 'karya', id: 'karya', waktu: 8, n: 'Nambahi', p: 4, label: 'Karya', judul: 'Pilih bentuk karyamu', durasi: 360,
+    soal: 'Tunjukkan pemahamanmu dengan cara yang paling kamu sukai. Kelompok 3 atau 4 santri, cukup setengah halaman buku.',
+    pilihan: [
+      { t: 'Dua <b>diagram panah</b>: satu fungsi dan satu bukan fungsi.', c: 'Fungsi: 1→a, 2→a, 3→b. Bukan fungsi: 1→a dan 1→b, karena 1 mempunyai dua panah.' },
+      { t: '<b>Teka-teki mesin fungsi</b>: tulis tiga pasang masukan dan keluaran, teman menebak rumusnya.', c: '1 menjadi 5, 2 menjadi 7, 3 menjadi 9. Rumusnya f(x) = 2x + 3.' },
+      { t: 'Jelaskan <b>mengapa "santri ke nomor kamarnya" termasuk fungsi</b>.', c: 'Setiap santri menempati tepat satu kamar. Dua santri boleh sekamar, tetapi satu santri tidak mempunyai dua kamar.' }],
+    catatan: 'Nambahi dan diferensiasi produk: kelompok memilih menggambar, menulis, atau berbicara. Kriterianya sama untuk ketiganya: benar, jelas, ada alasan. 6 menit bekerja, 2 menit bertukar karya dengan kelompok sebelah; yang memilih berbicara menyampaikannya saat bertukar. Ketuk Contoh hanya bila kelompok buntu. Karya yang belum selesai diteruskan di asrama.' },
+
   { tipe: 'refleksi', id: 'refleksi', waktu: 4, n: 'Tutup', p: 4, label: 'Refleksi', judul: 'Sekarang, seberapa penuh gelasmu?',
     tujuan: [{ t: 'Aku bisa membedakan fungsi dan bukan fungsi.', ulang: 'eks1' }, { t: 'Aku bisa menentukan range dan banyak fungsi yang mungkin.', ulang: 'eks3' }, { t: 'Aku bisa menyajikan fungsi dengan rumus, tabel, dan grafik.', ulang: 'lengkapi4' }],
     tiket: 'Jelaskan kepada temanmu: <b>mengapa relasi kamar ke santri bukan fungsi, padahal santri ke kamar fungsi?</b>',
@@ -242,6 +244,12 @@ const SLIDES = [
   { tipe: 'rekap', waktu: 1, n: 'Tutup', p: 4, label: 'Rekap', judul: 'Hasil belajarmu di materi ini', catatan: 'Tutup dengan rekap. Tandai "Materi ini sudah selesai" saat mengakhiri pertemuan.' },
 
   /* ===== TAMBAHAN ===== */
+  { tipe: 'lengkapi', id: 'lengkapi4', waktu: 0, n: 'Tambahan', p: 0, label: 'Lengkapi langkah', judul: 'Satu fungsi, beberapa cara',
+    tahap: [{ n: 'Tinggal satu', kosong: 1, soal: 'f(x) = 3x + 1 dengan x ∈ {1, 2, 3}. Sajikan sebagai himpunan pasangan.', baris: [['f(1) = 3 × 1 + 1 = 4', 'ganti x dengan 1'], ['f(2) = 7', '3 × 2 + 1'], ['f(3) = 10', '3 × 3 + 1'], ['{(1, 4), (2, 7), (3, 10)}', 'pasangan (x, f(x))']], tanya: 'bagaimana grafik dari pasangan-pasangan ini?' },
+            { n: 'Tinggal dua', kosong: 2, soal: 'Tabel: x = 1, 2, 3, 4 dan f(x) = 5, 7, 9, 11. Tentukan rumusnya.', baris: [['naik 2 setiap x naik 1', 'jadi ada 2x'], ['2x: 2, 4, 6, 8', 'bandingkan dengan f(x)'], ['f(x) selalu 3 lebihnya', '5 − 2 = 3'], ['f(x) = 2x + 3', 'periksa: f(4) = 11']], tanya: 'apa yang terjadi kalau tabelnya tidak naik dengan jumlah yang sama?' },
+            { n: 'Sendiri', kosong: 3, soal: 'f = {(1, 3), (2, 6), (3, 9), (4, 12)}. Tentukan rumusnya, lalu f(10).', baris: [['angka kedua tiga kali angka pertama', 'cek semua pasangan'], ['f(x) = 3x', 'rumus fungsinya'], ['f(10) = 30', 'ganti x dengan 10']], tanya: 'apakah (5, 14) pasangan fungsi ini?' }],
+    catatan: 'Murid menulis dulu di buku, baru baris dibuka. Tahap 2 sama dengan langkah "Rumus dari tabel" di slide Konsep.' },
+
   { tipe: 'kuis', id: 'kuis', waktu: 0, n: 'Tambahan', p: 0, label: 'Kuis', judul: 'Cek pemahamanmu', jumlah: { 1: 2, 2: 2, 3: 1 }, catatan: 'Lima soal acak dari seluruh materi, jadi dipakai sesudah pertemuan 3.' },
   { tipe: 'latihan', id: 'latihan', waktu: 0, n: 'Tambahan', p: 0, label: 'Latihan tambahan', judul: 'Soal selalu baru', levelNama: ['Satu langkah', 'Dua langkah', 'Bernalar'], catatan: 'Soal dibuat acak dengan angka berbeda dari seluruh materi.' }
 ];

@@ -192,15 +192,7 @@ const SLIDES = [
                      { t: 'aku adalah anak gembala', jawab: 'plain', alasan: 'Hasil dekripsi teka-teki buku.', salah: 'Kalimat ini bisa dibaca, jadi bukan hasil acakan.' }] }],
     catatan: 'Murid menjawab dulu di buku dengan huruf P, C, atau K.' },
 
-  { tipe: 'praktik', id: 'lab2', waktu: 6, n: 'Nirokke', p: 2, label: 'Praktik lab', judul: 'Simulasi enkripsi di komputer',
-    soal: [{ n: 'Simulasi Caesar', tanya: 'Nyalakan komputer dan buka Chrome. Ikuti langkahnya.',
-             langkah: [{ t: 'Ketik alamat simulasi dari buku yang ditulis guru di papan.', layar: '<b>studio.code.org/s/hoc-encryption/lessons/1/levels/1</b><br>Bila situs tidak terbuka, kerjakan dengan pita abjad di kertas.' },
-                       { t: 'Enkripsikan satu kata dengan tiga kunci berbeda. Catat hasilnya di buku.', layar: '<table><tr><th>Kunci</th><th>Ciphertext</th></tr><tr><td>maju …</td><td>…</td></tr><tr><td>maju …</td><td>…</td></tr><tr><td>maju …</td><td>…</td></tr></table>' },
-                       { t: 'Tulis satu ciphertext di kertas. Teman sebelah menebak kuncinya dengan mencoba satu per satu.', layar: 'Berapa kali paling banyak ia harus mencoba? Kunci Caesar hanya 25 kemungkinan.' }],
-             a: 'Caesar\'s Cipher mudah dipecahkan karena kuncinya hanya 25 kemungkinan. Data penting di internet memakai enkripsi yang jauh lebih kuat, seperti AES.' }],
-    catatan: 'Tautan simulasi diambil dari buku; coba buka dulu sebelum pelajaran [VERIFIKASI SUMBER]. Bila internet lab lambat atau situs berubah, lewati langkah 1 dan pakai pita abjad kertas.' },
-
-  { tipe: 'diskusi', id: 'lomba', waktu: 15, n: 'Nambahi', p: 2, label: 'Aktivitas D01', judul: 'Lomba pesan rahasia', durasi: 780,
+  { tipe: 'diskusi', id: 'lomba', waktu: 14, n: 'Nambahi', p: 2, label: 'Aktivitas D01', judul: 'Lomba pesan rahasia', durasi: 720,
     soal: 'Kelompok 4 sampai 5 orang. Setiap kelompok bergiliran menjadi <b>pembuat kata</b>, <b>pengirim pesan</b>, dan <b>pemecah kode</b>.',
     langkah: ['Tulis kata rahasia yang banyak hurufnya sama dengan banyak anggota.', 'Tukar kertas dengan kelompok sebelah. Enkripsikan kata yang diterima dengan kunci undian guru.', 'Kirim ciphertext ke kelompok ketiga. Mereka berlomba mendekripsinya, lalu menulis hasilnya di papan.', 'Kelompok pembuat kata dan guru memeriksa ketepatannya.'],
     jawab: 'Contoh: guru mengundi maju 4. Kata <b>SALAM</b> menjadi <b>WEPEQ</b>. Pemecah kode menggeser mundur 4, dan kata itu kembali menjadi SALAM.',
@@ -216,6 +208,14 @@ const SLIDES = [
 
   { tipe: 'jalur', id: 'jalur2', waktu: 7, n: 'Nirokke', p: 2, label: 'Latihan bertingkat', judul: 'Isi gelasmu dari tempatmu sekarang', durasi: 360, banyak: [2, 2, 1], tag: 'caesar', soal: '<b>Pakai pita abjad atau tulis urutan hurufnya dulu.</b>', tugas: JALUR_TUGAS, catatan: '6 menit kerja, 1 menit mencocokkan. Mengisi: mencari kunci tanpa putaran abjad. Menambah: mencari kunci yang melewati z. Berbagi: dekripsi setelah dua kali enkripsi. ' + JALUR_CAT },
 
+  { tipe: 'karya', id: 'karya', waktu: 7, n: 'Nambahi', p: 2, label: 'Karya', judul: 'Pilih bentuk karyamu', durasi: 300,
+    soal: 'Tunjukkan pemahamanmu dengan cara yang paling kamu sukai. Kelompok 3 atau 4 santri, cukup setengah halaman buku.',
+    pilihan: [
+      { t: '<b>Poster kata sandi kuat</b> berisi tiga ciri.', c: 'Minimal 12 karakter. Campuran huruf besar, huruf kecil, angka, dan simbol. Berbeda di setiap akun.' },
+      { t: '<b>Pesan rahasia</b> satu kata dengan Caesar\'s Cipher. Tulis kuncinya, teman membukanya.', c: 'PDVMLG dengan kunci maju 3. Geser mundur 3, terbaca MASJID.' },
+      { t: 'Jelaskan <b>autentikasi dua faktor</b> kepada orang tua.', c: 'Seperti pintu dengan dua kunci: kata sandi dan kode yang dikirim ke HP. Kode itu jangan diberikan kepada siapa pun.' }],
+    catatan: 'Nambahi dan diferensiasi produk: kelompok memilih menggambar, menulis, atau berbicara. Kriterianya sama untuk ketiganya: benar, jelas, ada alasan. 5 menit bekerja, 2 menit bertukar karya dengan kelompok sebelah; yang memilih berbicara menyampaikannya saat bertukar. Ketuk Contoh hanya bila kelompok buntu. Karya yang belum selesai diteruskan di asrama.' },
+
   { tipe: 'refleksi', id: 'refleksi', waktu: 3, n: 'Tutup', p: 2, label: 'Refleksi', judul: 'Sekarang, seberapa penuh gelasmu?',
     tujuan: [{ t: 'Aku bisa membuat kata sandi yang kuat dan tahu gunanya 2FA.', ulang: 'eks1' }, { t: 'Aku bisa menjelaskan enkripsi dan dekripsi.', ulang: 'konsep2' }, { t: 'Aku bisa mengenkripsi dan mendekripsi dengan Caesar\'s Cipher.', ulang: 'pita' }],
     tiket: 'Ceritakan kepada temanmu: <b>mengapa enkripsi penting dalam kehidupan sehari-hari, dan bagaimana kamu bisa menerapkannya?</b>',
@@ -229,6 +229,14 @@ const SLIDES = [
   { tipe: 'rekap', waktu: 1, n: 'Tutup', p: 2, label: 'Rekap', judul: 'Hasil belajarmu hari ini', catatan: 'Tutup dengan rekap. Tandai "Materi ini sudah selesai" saat mengakhiri pertemuan 2. Materi berikutnya: Bab IV bagian E, Perilaku dan Kesadaran Penuh (Mindfulness) pada Dunia Digital.' },
 
   /* ===== TAMBAHAN ===== */
+  { tipe: 'praktik', id: 'lab2', waktu: 0, n: 'Tambahan', p: 0, label: 'Praktik lab', judul: 'Simulasi enkripsi di komputer',
+    soal: [{ n: 'Simulasi Caesar', tanya: 'Nyalakan komputer dan buka Chrome. Ikuti langkahnya.',
+             langkah: [{ t: 'Ketik alamat simulasi dari buku yang ditulis guru di papan.', layar: '<b>studio.code.org/s/hoc-encryption/lessons/1/levels/1</b><br>Bila situs tidak terbuka, kerjakan dengan pita abjad di kertas.' },
+                       { t: 'Enkripsikan satu kata dengan tiga kunci berbeda. Catat hasilnya di buku.', layar: '<table><tr><th>Kunci</th><th>Ciphertext</th></tr><tr><td>maju …</td><td>…</td></tr><tr><td>maju …</td><td>…</td></tr><tr><td>maju …</td><td>…</td></tr></table>' },
+                       { t: 'Tulis satu ciphertext di kertas. Teman sebelah menebak kuncinya dengan mencoba satu per satu.', layar: 'Berapa kali paling banyak ia harus mencoba? Kunci Caesar hanya 25 kemungkinan.' }],
+             a: 'Caesar\'s Cipher mudah dipecahkan karena kuncinya hanya 25 kemungkinan. Data penting di internet memakai enkripsi yang jauh lebih kuat, seperti AES.' }],
+    catatan: 'Tautan simulasi diambil dari buku; coba buka dulu sebelum pelajaran [VERIFIKASI SUMBER]. Bila internet lab lambat atau situs berubah, lewati langkah 1 dan pakai pita abjad kertas.' },
+
   { tipe: 'kuis', id: 'kuis', waktu: 0, n: 'Tambahan', p: 0, label: 'Kuis', judul: 'Cek pemahamanmu', jumlah: { 1: 2, 2: 2, 3: 1 }, catatan: 'Lima soal acak dari seluruh materi.' },
   { tipe: 'latihan', id: 'latihan', waktu: 0, n: 'Tambahan', p: 0, label: 'Latihan tambahan', judul: 'Soal selalu baru', levelNama: ['Satu langkah', 'Dua langkah', 'Bernalar'], catatan: 'Soal dibuat acak dengan kata dan angka yang berbeda.' }
 ];

@@ -166,10 +166,6 @@ const SLIDES = [
     pasangan: [{ k: 'Tongkat 1 m, bayangan 2 m; bayangan pohon 10 m. Tinggi pohon?', r: '5 m' }, { k: 'Tongkat 2 m, bayangan 1 m; bayangan tiang 4 m. Tinggi tiang?', r: '8 m' }, { k: 'Foto 3 × 4 diperbesar, lebar menjadi 9. Tingginya?', r: '12' }, { k: 'DE ∥ BC, AD = 2, AB = 6, BC = 18. Panjang DE?', r: '6' }],
     catatan: 'Pengecoh paling sering: membalik perbandingan tinggi dan bayangan pada dua soal pertama.' },
 
-  { tipe: 'benar-salah', id: 'bs3', waktu: 4, n: 'Nirokke', p: 3, label: 'Kuis cepat', judul: 'Benar atau salah?',
-    pernyataan: [{ t: 'Pada saat yang sama, benda yang lebih tinggi mempunyai bayangan yang lebih panjang.', j: true, a: 'Perbandingan tinggi dan bayangan semua benda sama.' }, { t: 'Tinggi benda dapat dicari dengan menambahkan selisih panjang bayangan.', j: false, a: 'Yang dipakai perbandingan, bukan selisih.' }, { t: 'Pada denah berskala, perbandingan semua jarak sama dengan skalanya.', j: true, a: 'Denah sebangun dengan keadaan sebenarnya.' }, { t: 'Bila keliling dua segitiga sebangun berbanding 1 : 3, sisinya berbanding 1 : 9.', j: false, a: 'Keliling dan sisi berbanding sama, 1 : 3. Luaslah yang berbanding 1 : 9.' }],
-    catatan: 'Pernyataan 4 adalah pengayaan tentang perbandingan keliling dan luas.' },
-
   { tipe: 'penentu', id: 'penentu3', waktu: 5, n: 'Nirokke', p: 3, label: 'Penentu', judul: 'Masalah kesebangunan', tp: ['TP3'], ulang: 'contoh3',
     soal: [{ id: 'P-05', tp: 'TP3', soal: 'Tongkat setinggi 1,5 m mempunyai bayangan 2 m. Pada saat yang sama, bayangan pohon 12 m. Tinggi pohon adalah …', kunci: 0, alasan: 't : 1,5 = 12 : 2, jadi t = 9 m.',
              opsi: [{ t: '9 m' }, { t: '16 m', s: 'Perbandingannya terbalik: tinggi dipasangkan dengan bayangan.' }, { t: '11,5 m', s: 'Itu menambah selisih bayangan (10 m).' }, { t: '12 m', s: 'Itu panjang bayangan pohon.' }] },
@@ -177,10 +173,10 @@ const SLIDES = [
              opsi: [{ t: '30 m' }, { t: '10 m', s: 'AP = CD hanya bila AB = CB (kongruen).' }, { t: '26 m', s: 'Itu menambah selisih 16 m.' }, { t: '3⅓ m', s: 'Perbandingannya terbalik.' }] }],
     catatan: PENENTU_CAT },
 
-  { tipe: 'jalur', id: 'jalur3', waktu: 10, n: 'Nirokke', p: 3, label: 'Latihan bertingkat', judul: 'Isi gelasmu dengan masalah nyata', durasi: 480, banyak: [2, 2, 1], tag: 'masalah', soal: 'Kerjakan soal di tingkatmu. <b>Gambar sketsanya, lalu pasangkan sisi yang bersesuaian.</b>', tugas: JALUR_TUGAS, catatan: '8 menit kerja, 2 menit mencocokkan. ' + JALUR_CAT },
+  { tipe: 'jalur', id: 'jalur3', waktu: 8, n: 'Nirokke', p: 3, label: 'Latihan bertingkat', judul: 'Isi gelasmu dengan masalah nyata', durasi: 360, banyak: [2, 2, 1], tag: 'masalah', soal: 'Kerjakan soal di tingkatmu. <b>Gambar sketsanya, lalu pasangkan sisi yang bersesuaian.</b>', tugas: JALUR_TUGAS, catatan: '6 menit kerja, 2 menit mencocokkan. ' + JALUR_CAT },
 
-  { tipe: 'juara', id: 'juara', waktu: 8, n: 'Nambahi', p: 3, label: 'Soal juara', judul: 'Pilih satu soal, pikirkan sampai tuntas', durasi: 420,
-    aturan: 'Tujuh menit. Empat menit pertama tanpa petunjuk. Tulis yang sudah dicoba, termasuk yang gagal.',
+  { tipe: 'juara', id: 'juara', waktu: 7, n: 'Nambahi', p: 3, label: 'Soal juara', judul: 'Pilih satu soal, pikirkan sampai tuntas', durasi: 360,
+    aturan: 'Enam menit. Empat menit pertama tanpa petunjuk. Tulis yang sudah dicoba, termasuk yang gagal.',
     soal: [{ id: 'J-01', tp: 'TP1', judul: 'Bingkai foto', t: 'Foto berukuran 12 cm × 18 cm diberi bingkai selebar 3 cm di setiap sisi.<br><br><b>a.</b> Tentukan ukuran luar bingkai.<br><b>b.</b> Apakah foto dan bingkai luar sebangun? Jelaskan.', petunjuk: ['Lebar bertambah 3 cm di kiri dan 3 cm di kanan.', 'Bandingkan panjang dengan panjang, lebar dengan lebar.'],
              jawab: '<b>a.</b> 18 cm × 24 cm. <b>b.</b> Tidak sebangun: 18 : 12 = 1,5 tetapi 24 : 18 = 4/3. Menambah ukuran yang sama di setiap sisi tidak menjaga perbandingan.' },
            { id: 'J-02', tp: 'TP2', judul: 'Dua garis sejajar', t: 'Pada ΔABC, D dan F pada AB, E dan G pada AC, dengan DE ∥ FG ∥ BC. AD = DF = FB = 4 cm dan BC = 18 cm.<br><br><b>a.</b> Tentukan DE dan FG.<br><b>b.</b> Berapa perbandingan luas ΔADE dan ΔABC?', petunjuk: ['AD : AB = 4 : 12 dan AF : AB = 8 : 12.', 'Luas berbanding sebagai kuadrat faktor skala.'],
@@ -188,6 +184,14 @@ const SLIDES = [
            { id: 'J-03', tp: 'TP3', judul: 'Tinggi tiang bendera', t: 'Santri setinggi 150 cm berdiri 4 m dari tiang bendera. Ujung bayangan santri tepat berimpit dengan ujung bayangan tiang, 2 m di belakang santri.<br><br><b>a.</b> Gambarlah sketsanya dan sebutkan dua segitiga yang sebangun.<br><b>b.</b> Tentukan tinggi tiang bendera.', petunjuk: ['Bayangan tiang panjangnya 4 m + 2 m.', 'tinggi tiang : 1,5 = 6 : 2.'],
              jawab: '<b>a.</b> Segitiga santri dan bayangannya sebangun dengan segitiga tiang dan bayangannya (sudut siku-siku dan sudut sinar sama). <b>b.</b> t : 1,5 = 6 : 2, jadi t = 4,5 m.' }],
     catatan: 'J-02 bagian b adalah pengayaan perbandingan luas. Soal yang tidak terpakai menjadi tugas asrama.' },
+
+  { tipe: 'karya', id: 'karya', waktu: 7, n: 'Nambahi', p: 3, label: 'Karya', judul: 'Pilih bentuk karyamu', durasi: 300,
+    soal: 'Tunjukkan pemahamanmu dengan cara yang paling kamu sukai. Kelompok 3 atau 4 santri, cukup setengah halaman buku.',
+    pilihan: [
+      { t: '<b>Dua persegi panjang sebangun</b> di kertas berpetak. Tulis faktor skalanya.', c: '2 × 3 petak dan 4 × 6 petak. Faktor skalanya 2, karena 4 : 2 = 6 : 3 = 2.' },
+      { t: '<b>Soal cerita bayangan</b> untuk mencari tinggi benda, lengkap dengan kuncinya.', c: 'Tongkat 1 m berbayangan 2 m, menara berbayangan 30 m. Kunci: tinggi menara 30 : 2 = 15 m.' },
+      { t: 'Jelaskan <b>mengapa semua persegi sebangun</b>, tetapi persegi panjang belum tentu.', c: 'Perbandingan sisi persegi selalu 1 : 1. Persegi panjang 2 × 3 dan 2 × 5 perbandingannya berbeda.' }],
+    catatan: 'Nambahi dan diferensiasi produk: kelompok memilih menggambar, menulis, atau berbicara. Kriterianya sama untuk ketiganya: benar, jelas, ada alasan. 5 menit bekerja, 2 menit bertukar karya dengan kelompok sebelah; yang memilih berbicara menyampaikannya saat bertukar. Ketuk Contoh hanya bila kelompok buntu. Karya yang belum selesai diteruskan di asrama.' },
 
   { tipe: 'refleksi', id: 'refleksi', waktu: 4, n: 'Tutup', p: 3, label: 'Refleksi', judul: 'Sekarang, seberapa penuh gelasmu?',
     tujuan: [{ t: 'Aku bisa memeriksa dua bangun sebangun dan mencari faktor skalanya.', ulang: 'eks1' }, { t: 'Aku bisa memakai syarat segitiga sebangun dan perbandingan pada garis sejajar.', ulang: 'eks2' }, { t: 'Aku bisa menghitung tinggi benda dari bayangannya dan jarak yang sulit diukur.', ulang: 'contoh3' }],
@@ -202,6 +206,10 @@ const SLIDES = [
   { tipe: 'rekap', waktu: 1, n: 'Tutup', p: 3, label: 'Rekap', judul: 'Hasil belajarmu di materi ini', catatan: 'Tutup dengan rekap. Tandai "Materi ini sudah selesai" saat mengakhiri pertemuan.' },
 
   /* ===== TAMBAHAN ===== */
+  { tipe: 'benar-salah', id: 'bs3', waktu: 0, n: 'Tambahan', p: 0, label: 'Kuis cepat', judul: 'Benar atau salah?',
+    pernyataan: [{ t: 'Pada saat yang sama, benda yang lebih tinggi mempunyai bayangan yang lebih panjang.', j: true, a: 'Perbandingan tinggi dan bayangan semua benda sama.' }, { t: 'Tinggi benda dapat dicari dengan menambahkan selisih panjang bayangan.', j: false, a: 'Yang dipakai perbandingan, bukan selisih.' }, { t: 'Pada denah berskala, perbandingan semua jarak sama dengan skalanya.', j: true, a: 'Denah sebangun dengan keadaan sebenarnya.' }, { t: 'Bila keliling dua segitiga sebangun berbanding 1 : 3, sisinya berbanding 1 : 9.', j: false, a: 'Keliling dan sisi berbanding sama, 1 : 3. Luaslah yang berbanding 1 : 9.' }],
+    catatan: 'Pernyataan 4 adalah pengayaan tentang perbandingan keliling dan luas.' },
+
   { tipe: 'kuis', id: 'kuis', waktu: 0, n: 'Tambahan', p: 0, label: 'Kuis', judul: 'Cek pemahamanmu', jumlah: { 1: 2, 2: 2, 3: 1 }, catatan: 'Lima soal acak dari seluruh materi, jadi dipakai sesudah pertemuan 3.' },
   { tipe: 'latihan', id: 'latihan', waktu: 0, n: 'Tambahan', p: 0, label: 'Latihan tambahan', judul: 'Soal selalu baru', levelNama: ['Satu langkah', 'Dua langkah', 'Bernalar'], catatan: 'Soal dibuat acak dengan angka berbeda dari seluruh materi.' }
 ];

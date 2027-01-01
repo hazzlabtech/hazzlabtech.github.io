@@ -137,7 +137,7 @@ const SLIDES = [
     tanya: '<b>Paling banyak berapa buku tulis yang bisa dibeli Ahmad?</b> Tulis model pertidaksamaannya.',
     catatan: 'Model: 18.000 + 4.000b ≤ 50.000, jadi b ≤ 8. Tanyakan: bolehkah b = 8,5? Banyak buku harus bilangan cacah.' },
 
-  { tipe: 'batas', id: 'eks3', waktu: 13, n: 'Niteni', p: 3, label: 'Eksplorasi', judul: 'Mencari batas terbesar dan terkecil',
+  { tipe: 'batas', id: 'eks3', waktu: 12, n: 'Niteni', p: 3, label: 'Eksplorasi', judul: 'Mencari batas terbesar dan terkecil',
     soal: [{ n: '1. Buku tulis', tetap: 18000, per: 4000, batas: 50000, op: '<=', min: 0, max: 12, rupiah: true, nama: 'banyak buku', tanya: 'Tambah banyak buku satu per satu. Cari banyak buku terbesar yang masih memenuhi, dan lihat apa yang terjadi bila ditambah satu lagi.', a: '18.000 + 4.000b ≤ 50.000, jadi 4.000b ≤ 32.000 dan b ≤ 8. Paling banyak 8 buku; buku ke-9 membuat belanja Rp54.000, melebihi uang.' },
            { n: '2. Nilai rata-rata', tetap: 367, per: 1, batas: 450, op: '>=', min: 70, max: 100, mulai: 75, langkah: 5, nama: 'nilai tes ke-5', tanya: 'Nadia mendapat nilai 97, 82, 89, 99. Agar rata-rata lima tes paling sedikit 90, jumlah nilainya harus paling sedikit 450. Cari nilai tes ke-5 terkecil.', a: '367 + n ≥ 450, jadi n ≥ 83. Nadia perlu nilai paling sedikit 83 pada tes ke-5.' }],
     catatan: 'Soal 2 dari Soal Latihan 3.3 nomor 5 buku. Tanyakan mengapa batasnya 450: rata-rata 90 dari 5 tes berarti jumlah 5 × 90.' },
@@ -148,15 +148,11 @@ const SLIDES = [
           { n: 'Salah kaprah', h: '<ul><li><b>b ≤ 18,8 dijawab 19 karung.</b> 19 karung melebihi batas; jawabannya 18.</li><li><b>Lupa batas yang sudah terpakai.</b> Muatan sopir atau barang yang sudah dibeli ikut dihitung.</li></ul>' }],
     catatan: 'Tekankan langkah 4: hasil penyelesaian sering harus dibulatkan ke bawah (paling banyak) atau ke atas (paling sedikit).' },
 
-  { tipe: 'langkah', id: 'contoh3', waktu: 8, n: 'Nirokke', p: 3, label: 'Contoh', judul: 'Dua masalah pertidaksamaan',
+  { tipe: 'langkah', id: 'contoh3', waktu: 7, n: 'Nirokke', p: 3, label: 'Contoh', judul: 'Dua masalah pertidaksamaan',
     soal: '(1) Syarat Pramuka Penggalang: usia di bawah 16 tahun. Bila kamu ingin tetap memenuhi syarat 3 tahun lagi, berapa usiamu sekarang? (2) Mobil bak memuat paling banyak 1.000 kg. Sopirnya 60 kg. Berapa karung beras 50 kg paling banyak bisa diangkut?',
     langkah: [['Pramuka', baris('x + 3 < 16 | x < 13 | usia sekarang di bawah 13 tahun')], ['Model muatan', baris('60 + 50k ≤ 1.000 | 50k ≤ 940 | k ≤ 18,8')], ['Jawab sesuai konteks', baris('banyak karung bilangan cacah | paling banyak 18 karung')]],
     gambar: k => rumusT(k >= 1 ? ['60 + 50k ≤ 1.000', 'k ≤ 18,8', k >= 2 ? 'paling banyak 18 karung' : 'k bilangan cacah?'] : ['x + 3 < 16', 'x < 13'], k >= 1 ? 'Muatan mobil bak' : 'Syarat Pramuka'),
     catatan: 'Soal 1 dari Ayo Bereksplorasi buku bagian D. Tanyakan: mengapa bukan 19 karung? 60 + 50 × 19 = 1.010 kg.' },
-
-  { tipe: 'benar-salah', id: 'bs3', waktu: 4, n: 'Nirokke', p: 3, label: 'Kuis cepat', judul: 'Benar atau salah?',
-    pernyataan: [{ t: '"Minimal 75" ditulis n ≥ 75.', j: true, a: 'Minimal berarti paling sedikit: ≥.' }, { t: 'Bila k ≤ 18,8 dan k banyak karung, maka paling banyak 19 karung.', j: false, a: '19 melebihi 18,8; jawabannya 18 karung.' }, { t: 'Tiket Rp15.000 per orang dan uang Rp100.000 cukup untuk 7 orang.', j: false, a: '15.000 × 7 = 105.000 > 100.000; paling banyak 6 orang.' }, { t: 'Bila n ≥ 82,4 dan n nilai bulat, nilai terkecilnya 83.', j: true, a: '82 kurang dari 82,4; jadi 83.' }],
-    catatan: 'Murid menjawab dulu di buku, baru ketuk jawaban.' },
 
   { tipe: 'penentu', id: 'penentu3', waktu: 5, n: 'Nirokke', p: 3, label: 'Penentu', judul: 'Masalah sehari-hari', tp: ['TP3'], ulang: 'eks3',
     soal: [{ id: 'P-05', tp: 'TP3', soal: 'Lift memuat paling banyak 500 kg. Petugas 70 kg membawa kardus 30 kg per buah. Kardus paling banyak …', kunci: 0, alasan: '70 + 30k ≤ 500, 30k ≤ 430, k ≤ 14,3. Paling banyak 14 kardus.',
@@ -165,7 +161,7 @@ const SLIDES = [
              opsi: [{ t: '84' }, { t: '80', s: 'Rata-rata 80 butuh jumlah 240, bukan nilai 80.' }, { t: '78', s: 'Itu rata-rata 72 dan 84; hitung dari jumlah 240.' }, { t: '88', s: 'Periksa: 72 + 84 + 88 = 244, lebih dari yang perlu.' }] }],
     catatan: PENENTU_CAT },
 
-  { tipe: 'jalur', id: 'jalur3', waktu: 9, n: 'Nirokke', p: 3, label: 'Latihan bertingkat', judul: 'Lanjutkan isi gelasmu', durasi: 420, banyak: [2, 2, 1], tag: 'masalah', soal: 'Kerjakan soal di tingkatmu. <b>Jawab sesuai konteks.</b>', tugas: JALUR_TUGAS, catatan: '7 menit kerja, 2 menit mencocokkan. ' + JALUR_CAT },
+  { tipe: 'jalur', id: 'jalur3', waktu: 8, n: 'Nirokke', p: 3, label: 'Latihan bertingkat', judul: 'Lanjutkan isi gelasmu', durasi: 360, banyak: [2, 2, 1], tag: 'masalah', soal: 'Kerjakan soal di tingkatmu. <b>Jawab sesuai konteks.</b>', tugas: JALUR_TUGAS, catatan: '6 menit kerja, 2 menit mencocokkan. ' + JALUR_CAT },
 
   { tipe: 'juara', id: 'juara', waktu: 6, n: 'Nambahi', p: 3, label: 'Soal juara', judul: 'Pilih satu soal, pikirkan sampai tuntas', durasi: 300,
     aturan: 'Lima menit. Dua menit pertama tanpa petunjuk. Tulis yang sudah dicoba, termasuk yang gagal.',
@@ -176,6 +172,14 @@ const SLIDES = [
            { id: 'J-03', tp: 'TP2', judul: 'Tanda yang terbalik', t: 'Rafi menyelesaikan 6 − 2x > 10 seperti ini: −2x > 4, lalu x > −2.<br><br><b>a.</b> Di mana kesalahan Rafi?<br><b>b.</b> Tuliskan penyelesaian yang benar.<br><b>c.</b> Uji dengan x = 0 dan x = −3 untuk membuktikan jawabanmu.', petunjuk: ['Ada pembagian dengan bilangan negatif.', 'Uji: 6 − 2(0) dan 6 − 2(−3).'],
              jawab: '<b>a.</b> Saat dibagi −2, tanda tidak dibalik. <b>b.</b> x < −2. <b>c.</b> x = 0: 6 > 10 salah; x = −3: 12 > 10 benar. Jadi penyelesaiannya di kiri −2.' }],
     catatan: 'J-01 dan J-02 diadaptasi dari Soal Latihan 3.3 buku. Soal yang tidak terpakai menjadi tugas asrama.' },
+
+  { tipe: 'karya', id: 'karya', waktu: 7, n: 'Nambahi', p: 3, label: 'Karya', judul: 'Pilih bentuk karyamu', durasi: 300,
+    soal: 'Tunjukkan pemahamanmu dengan cara yang paling kamu sukai. Kelompok 3 atau 4 santri, cukup setengah halaman buku.',
+    pilihan: [
+      { t: '<b>Poster "Baca tandanya"</b>: dua kalimat, tanda, dan garis bilangannya.', c: 'Paling banyak 5: x ≤ 5, bulatan penuh. Kurang dari 5: x < 5, bulatan kosong.' },
+      { t: '<b>Soal cerita belanja</b> dengan pertidaksamaan, lengkap dengan kuncinya.', c: 'Uang Rp20.000, satu buku Rp4.500. Kunci: 4.500x ≤ 20.000, x ≤ 4,44…, jadi paling banyak 4 buku.' },
+      { t: 'Jelaskan <b>mengapa tandanya berbalik</b> saat dikali −1.', c: '2 < 5, tetapi −2 > −5. Di garis bilangan, urutannya terbalik setelah dikali −1.' }],
+    catatan: 'Nambahi dan diferensiasi produk: kelompok memilih menggambar, menulis, atau berbicara. Kriterianya sama untuk ketiganya: benar, jelas, ada alasan. 5 menit bekerja, 2 menit bertukar karya dengan kelompok sebelah; yang memilih berbicara menyampaikannya saat bertukar. Ketuk Contoh hanya bila kelompok buntu. Karya yang belum selesai diteruskan di asrama.' },
 
   { tipe: 'refleksi', id: 'refleksi', waktu: 3, n: 'Tutup', p: 3, label: 'Refleksi', judul: 'Sekarang, seberapa penuh gelasmu?',
     tujuan: [{ t: 'Aku bisa membuat model pertidaksamaan dan menggambarnya pada garis bilangan.', ulang: 'eks1' }, { t: 'Aku bisa menyelesaikan pertidaksamaan, termasuk saat tanda harus dibalik.', ulang: 'eks2' }, { t: 'Aku bisa memecahkan masalah sehari-hari dengan pertidaksamaan.', ulang: 'eks3' }],
@@ -190,6 +194,10 @@ const SLIDES = [
   { tipe: 'rekap', waktu: 1, n: 'Tutup', p: 3, label: 'Rekap', judul: 'Hasil belajarmu di materi ini', catatan: 'Tutup dengan rekap. Tandai "Materi ini sudah selesai" saat mengakhiri pertemuan.' },
 
   /* ===== TAMBAHAN ===== */
+  { tipe: 'benar-salah', id: 'bs3', waktu: 0, n: 'Tambahan', p: 0, label: 'Kuis cepat', judul: 'Benar atau salah?',
+    pernyataan: [{ t: '"Minimal 75" ditulis n ≥ 75.', j: true, a: 'Minimal berarti paling sedikit: ≥.' }, { t: 'Bila k ≤ 18,8 dan k banyak karung, maka paling banyak 19 karung.', j: false, a: '19 melebihi 18,8; jawabannya 18 karung.' }, { t: 'Tiket Rp15.000 per orang dan uang Rp100.000 cukup untuk 7 orang.', j: false, a: '15.000 × 7 = 105.000 > 100.000; paling banyak 6 orang.' }, { t: 'Bila n ≥ 82,4 dan n nilai bulat, nilai terkecilnya 83.', j: true, a: '82 kurang dari 82,4; jadi 83.' }],
+    catatan: 'Murid menjawab dulu di buku, baru ketuk jawaban.' },
+
   { tipe: 'kuis', id: 'kuis', waktu: 0, n: 'Tambahan', p: 0, label: 'Kuis', judul: 'Cek pemahamanmu', jumlah: { 1: 2, 2: 2, 3: 1 }, catatan: 'Lima soal acak dari seluruh materi, jadi dipakai sesudah pertemuan 3.' },
   { tipe: 'latihan', id: 'latihan', waktu: 0, n: 'Tambahan', p: 0, label: 'Latihan tambahan', judul: 'Soal selalu baru', levelNama: ['Satu langkah', 'Dua langkah', 'Bernalar'], catatan: 'Soal dibuat acak dengan angka berbeda dari seluruh materi.' }
 ];

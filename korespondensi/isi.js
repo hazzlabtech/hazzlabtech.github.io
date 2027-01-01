@@ -86,12 +86,12 @@ const SLIDES = [
     soal: [{ t: 'Apa dua syarat korespondensi satu-satu dari A ke B?', j: 'Setiap anggota A tepat satu pasangan, dan setiap anggota B tepat satu pasangan.' }, { t: 'A = {a, e, i, o, u} dan B = {1, 2, 3, 4}. Mungkinkah dibuat korespondensi satu-satu?', j: 'Tidak, karena n(A) = 5 dan n(B) = 4.' }, { t: 'Hitung 4 × 3 × 2 × 1.', j: '24' }, { t: 'Soal lama: n(A) = 3 dan n(B) = 3. Berapa banyak fungsi dari A ke B?', j: '3³ = 27' }],
     catatan: 'Nomor 3 dan 4 menyiapkan perbandingan banyak fungsi dan banyak korespondensi.' },
 
-  { tipe: 'relasi', id: 'eks2', waktu: 12, n: 'Niteni', p: 2, label: 'Eksplorasi', judul: 'Ada berapa korespondensi satu-satu?', wajah: ['panah'], fungsi: true,
+  { tipe: 'relasi', id: 'eks2', waktu: 11, n: 'Niteni', p: 2, label: 'Eksplorasi', judul: 'Ada berapa korespondensi satu-satu?', wajah: ['panah'], fungsi: true,
     soal: [{ n: '{p, q} ke {1, 2}', A: ['p', 'q'], B: [1, 2], rel: 'k', P: [], koleksi: true, kss: true, t: 'Buat satu korespondensi satu-satu, tekan Periksa untuk menyimpannya, lalu cari yang lain.', a: 'Ada 2: p bisa ke 1 atau ke 2, lalu q mendapat sisanya.' },
            { n: '{p, q, r} ke {1, 2, 3}', A: ['p', 'q', 'r'], B: [1, 2, 3], rel: 'k', P: [], koleksi: true, kss: true, t: 'Tebak dulu: lebih dari 6 atau kurang? Lalu cari semuanya.', a: 'Ada 6 = 3 × 2 × 1: p punya 3 pilihan, q tinggal 2, r tinggal 1.' }],
     catatan: 'Panah yang belum korespondensi satu-satu tidak disimpan. Bagi kelas dalam kelompok untuk soal 2. Sesudah keduanya selesai, tanyakan: berapa untuk 4 anggota? Tuliskan pola 1, 2, 6, ... di papan seperti Tabel 4.9 buku siswa halaman 195.' },
 
-  { tipe: 'konsep', id: 'konsep2', waktu: 7, n: 'Niteni', p: 2, label: 'Konsep', judul: 'Menghitung banyak korespondensi satu-satu',
+  { tipe: 'konsep', id: 'konsep2', waktu: 6, n: 'Niteni', p: 2, label: 'Konsep', judul: 'Menghitung banyak korespondensi satu-satu',
     tab: [{ n: 'Faktorial', h: '<p class="lead">Bila n(A) = n(B) = n, banyak korespondensi satu-satu dari A ke B adalah</p><p class="formula">n! = n × (n − 1) × … × 2 × 1</p><p>Dibaca "n faktorial". 1! = 1, 2! = 2, 3! = 6, 4! = 24, 5! = 120.</p>' },
           { n: 'Mengapa', h: '<p>Anggota pertama A punya n pilihan. Anggota kedua tinggal n − 1, karena satu anggota B sudah terpakai. Begitu seterusnya sampai anggota terakhir yang tinggal punya 1 pilihan.</p><p>Banyak pilihan setiap langkah dikalikan.</p>' },
           { n: 'Fungsi dan korespondensi', h: '<p>Untuk n(A) = n(B) = 3:</p><p class="formula">banyak fungsi = 3³ = 27<br>banyak korespondensi = 3! = 6</p><p>Pada fungsi, anggota B yang sudah dipilih boleh dipilih lagi. Pada korespondensi satu-satu tidak boleh.</p>' },
@@ -104,15 +104,11 @@ const SLIDES = [
     gambar: k => `<div style="display:grid;gap:.6em;align-content:center;height:100%;font:800 1.7em/1.3 var(--fd);text-align:center">${k >= 1 ? '<p>M = {−2, −1, 0, 1, 2, 3}</p>' : '<p class="soft">M = { … }</p>'}${k >= 2 ? '<p>N = {1, 2, 3, 4, 5, 6}</p>' : '<p class="soft">N = { … }</p>'}${k >= 3 ? '<p style="color:var(--acc)">n(M) = n(N) = 6</p>' : ''}${k >= 4 ? '<p style="color:var(--ok)">6! = 720</p>' : ''}</div>`,
     catatan: 'Contoh 4.14 di buku siswa halaman 197. Kesalahan yang sering muncul: −3 dan 4 ikut dihitung, atau 0 terlewat.' },
 
-  { tipe: 'lengkapi', id: 'lengkapi2', waktu: 8, n: 'Nirokke', p: 2, label: 'Lengkapi langkah', judul: 'Bantuannya makin sedikit. Langkahmu makin banyak.',
+  { tipe: 'lengkapi', id: 'lengkapi2', waktu: 7, n: 'Nirokke', p: 2, label: 'Lengkapi langkah', judul: 'Bantuannya makin sedikit. Langkahmu makin banyak.',
     tahap: [{ n: 'Tinggal satu', kosong: 1, soal: 'K = {a, b, c, d} dan L = {1, 2, 3, 4}. Berapa banyak korespondensi satu-satu dari K ke L?', baris: [['n(K) = n(L) = 4', 'syarat terpenuhi'], ['a: 4 pilihan, b: 3, c: 2, d: 1', 'pilihan berkurang satu'], ['4 × 3 × 2 × 1 = 24', 'dikalikan'], ['ditulis 4! = 24', 'faktorial']], tanya: 'berapa di antaranya yang memasangkan a dengan 1?' },
             { n: 'Tinggal dua', kosong: 2, soal: 'P = {huruf vokal} dan Q = {bilangan cacah antara 1 dan 7}. Berapa banyak korespondensi satu-satu dari P ke Q?', baris: [['P = {a, e, i, o, u}, n(P) = 5', 'huruf vokal'], ['Q = {2, 3, 4, 5, 6}, n(Q) = 5', '1 dan 7 tidak ikut'], ['n(P) = n(Q) = 5', 'syarat terpenuhi'], ['5! = 120', '5 × 4 × 3 × 2 × 1']], tanya: 'bagaimana bila Q = {bilangan cacah kurang dari 7}?' },
             { n: 'Sendiri', kosong: 4, soal: 'A = {faktor dari 8} dan B = {faktor dari 21}. Berapa banyak korespondensi satu-satu dari A ke B?', baris: [['A = {1, 2, 4, 8}, n(A) = 4', 'faktor 8'], ['B = {1, 3, 7, 21}, n(B) = 4', 'faktor 21'], ['n(A) = n(B) = 4', 'syarat terpenuhi'], ['4! = 24', 'banyak korespondensi']], tanya: 'faktor dari berapa yang membuat jawabannya 0?' }],
     catatan: 'Tahap 2 dan 3 dari Soal Latihan 4.4 nomor 9. Jawaban pertanyaan tahap 1: 3! = 6. Pertanyaan tahap 2: Q menjadi {0, 1, ..., 6} dengan 7 anggota, jadi banyaknya 0.' },
-
-  { tipe: 'pasangkan', id: 'pasang2', waktu: 4, n: 'Nirokke', p: 2, label: 'Aktivitas', judul: 'Pasangkan dengan banyak korespondensinya', instruksi: 'Ketuk satu kartu di kiri, lalu banyak korespondensi satu-satu di kanan.',
-    pasangan: [{ k: 'n(A) = n(B) = 1', r: '1' }, { k: 'n(A) = n(B) = 3', r: '6' }, { k: 'n(A) = n(B) = 4', r: '24' }, { k: 'n(A) = n(B) = 5', r: '120' }],
-    catatan: 'Tanyakan: mengapa dari 4 ke 5 hasilnya naik lima kali lipat?' },
 
   { tipe: 'penentu', id: 'penentu2', waktu: 5, n: 'Nirokke', p: 2, label: 'Penentu', judul: 'Berapa banyaknya?', tp: ['TP2'], ulang: 'eks2',
     soal: [{ id: 'P-03', tp: 'TP2', soal: 'n(A) = n(B) = 4. Banyak korespondensi satu-satu dari A ke B adalah …', kunci: 0, alasan: '4! = 4 × 3 × 2 × 1 = 24.',
@@ -133,6 +129,14 @@ const SLIDES = [
              jawab: '<b>a.</b> Ya: −2 → 2, −1 → 1, 0 → 0, 1 → −1, 2 → −2, dan setiap anggota A tepat sekali menjadi hasil. <b>b.</b> Bukan: f(2) = 4 bukan anggota A, jadi f bukan fungsi dari A ke A. Lagi pula f(−1) = f(1). <b>c.</b> Bukan: f(2) = 7 bukan anggota A, dan f(−1) = f(1) = 1.' }],
     catatan: 'J-01 dari Soal Latihan 4.4 nomor 10 dan mengingatkan pada cerita pesan sandi di materi Fungsi. J-03 dari Soal Latihan 4.4 nomor 8. Soal yang tidak terpakai menjadi tugas asrama.' },
 
+  { tipe: 'karya', id: 'karya', waktu: 7, n: 'Nambahi', p: 2, label: 'Karya', judul: 'Pilih bentuk karyamu', durasi: 300,
+    soal: 'Tunjukkan pemahamanmu dengan cara yang paling kamu sukai. Kelompok 3 atau 4 santri, cukup setengah halaman buku.',
+    pilihan: [
+      { t: '<b>Diagram panah</b> korespondensi satu-satu antara empat santri dan empat lemari.', c: 'Setiap santri mempunyai satu panah dan setiap lemari menerima satu panah. Tidak ada yang tersisa.' },
+      { t: '<b>Satu soal</b> banyak korespondensi satu-satu yang jawabannya 24, lengkap dengan kuncinya.', c: 'Empat santri menempati empat lemari, satu santri satu lemari. Berapa cara? Kunci: 4 × 3 × 2 × 1 = 24.' },
+      { t: 'Jelaskan <b>mengapa lima santri dan empat lemari tidak bisa</b> berkorespondensi satu-satu.', c: 'Pasti ada lemari yang dipakai berdua atau santri yang tidak mendapat lemari. Banyak anggotanya harus sama.' }],
+    catatan: 'Nambahi dan diferensiasi produk: kelompok memilih menggambar, menulis, atau berbicara. Kriterianya sama untuk ketiganya: benar, jelas, ada alasan. 5 menit bekerja, 2 menit bertukar karya dengan kelompok sebelah; yang memilih berbicara menyampaikannya saat bertukar. Ketuk Contoh hanya bila kelompok buntu. Karya yang belum selesai diteruskan di asrama.' },
+
   { tipe: 'refleksi', id: 'refleksi', waktu: 3, n: 'Tutup', p: 2, label: 'Refleksi', judul: 'Sekarang, seberapa penuh gelasmu?',
     tujuan: [{ t: 'Aku bisa memeriksa apakah sebuah relasi korespondensi satu-satu.', ulang: 'eks1' }, { t: 'Aku tahu mengapa n(A) = n(B) diperlukan, tetapi belum cukup.', ulang: 'konsep1' }, { t: 'Aku bisa menghitung banyak korespondensi satu-satu dengan faktorial.', ulang: 'eks2' }],
     tiket: 'Jelaskan kepada temanmu: <b>mengapa banyak korespondensi satu-satu lebih sedikit daripada banyak fungsi?</b>',
@@ -146,6 +150,10 @@ const SLIDES = [
   { tipe: 'rekap', waktu: 1, n: 'Tutup', p: 2, label: 'Rekap', judul: 'Hasil belajarmu di materi ini', catatan: 'Tutup dengan rekap. Tandai "Materi ini sudah selesai" saat mengakhiri pertemuan.' },
 
   /* ===== TAMBAHAN ===== */
+  { tipe: 'pasangkan', id: 'pasang2', waktu: 0, n: 'Tambahan', p: 0, label: 'Aktivitas', judul: 'Pasangkan dengan banyak korespondensinya', instruksi: 'Ketuk satu kartu di kiri, lalu banyak korespondensi satu-satu di kanan.',
+    pasangan: [{ k: 'n(A) = n(B) = 1', r: '1' }, { k: 'n(A) = n(B) = 3', r: '6' }, { k: 'n(A) = n(B) = 4', r: '24' }, { k: 'n(A) = n(B) = 5', r: '120' }],
+    catatan: 'Tanyakan: mengapa dari 4 ke 5 hasilnya naik lima kali lipat?' },
+
   { tipe: 'kuis', id: 'kuis', waktu: 0, n: 'Tambahan', p: 0, label: 'Kuis', judul: 'Cek pemahamanmu', jumlah: { 1: 2, 2: 2, 3: 1 }, catatan: 'Lima soal acak dari seluruh materi, jadi dipakai sesudah pertemuan 2.' },
   { tipe: 'latihan', id: 'latihan', waktu: 0, n: 'Tambahan', p: 0, label: 'Latihan tambahan', judul: 'Soal selalu baru', levelNama: ['Satu langkah', 'Dua langkah', 'Bernalar'], catatan: 'Soal dibuat acak dengan angka berbeda dari seluruh materi.' }
 ];

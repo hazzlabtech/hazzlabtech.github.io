@@ -203,25 +203,25 @@ const SLIDES = [
     tanya: '<b>Kotak limas separuh harga. Apakah isinya juga separuh?</b> Mana yang lebih hemat?',
     catatan: 'Biarkan murid menebak. Jawaban ditemukan di eksplorasi berikutnya: isi limas hanya ⅓ balok, jadi kotak balok lebih hemat.' },
 
-  { tipe: 'tuangdatar', id: 'eks4', waktu: 10, n: 'Niteni', p: 4, label: 'Eksplorasi', judul: 'Berapa kali limas mengisi balok?',
+  { tipe: 'tuangdatar', id: 'eks4', waktu: 9, n: 'Niteni', p: 4, label: 'Eksplorasi', judul: 'Berapa kali limas mengisi balok?',
     soal: [{ n: 'Limas ke balok', dari: { bangun: 'limas', s: 4, tl: 6 }, ke: { bangun: 'balok', p: 4, l: 4, t: 6 }, tuang: 3, opsi: ['2 kali', '3 kali', '4 kali'], kunci: 1, tanya: 'Limas berisi beras dituang ke balok yang alas dan tingginya sama. <b>Berapa kali menuang sampai balok penuh?</b>', a: 'Tiga kali. Volume limas = ⅓ × volume prisma (balok) yang alas dan tingginya sama.' },
            { n: 'Limas pendek', dari: { bangun: 'limas', s: 6, tl: 3 }, ke: { bangun: 'balok', p: 6, l: 6, t: 3 }, tuang: 3, opsi: ['2 kali', '3 kali', '6 kali'], kunci: 1, tanya: 'Ukurannya berbeda: alas 6 dan tinggi 3. Apakah hasilnya tetap sama?', a: 'Tetap tiga kali, berapa pun ukurannya, asal alas dan tingginya sama.' }],
     catatan: 'Bila ada karton, buat limas dan prisma tanpa tutup dengan alas dan tinggi sama, lalu tuangkan beras seperti Eksplorasi 2.8 di buku. Kembali ke cerita kurma: kotak limas berisi ⅓ tetapi berharga ½, jadi lebih mahal.' },
 
-  { tipe: 'konsep', id: 'konsep4', waktu: 7, n: 'Niteni', p: 4, label: 'Konsep', judul: 'Volume limas dan perubahan skala',
+  { tipe: 'konsep', id: 'konsep4', waktu: 6, n: 'Niteni', p: 4, label: 'Konsep', judul: 'Volume limas dan perubahan skala',
     tab: [{ n: 'Volume limas', h: '<p class="formula">V = ⅓ × luas alas × t</p><p>t adalah tinggi limas, bukan tinggi sisi tegak (ts).</p>' },
           { n: 'Ringkasan', h: RUMUS },
           { n: 'Perubahan skala', h: '<p>Bila semua ukuran bangun dikali k:</p><ul><li>luas permukaan menjadi k² kali,</li><li>volume menjadi k³ kali.</li></ul>' },
           { n: 'Salah kaprah', h: '<ul><li><b>Lupa ⅓.</b> Tanpa ⅓, yang terhitung volume prisma.</li><li><b>Memakai tinggi sisi tegak untuk volume.</b></li><li><b>Rusuk 2 kali, volume 2 kali.</b> Yang benar 2³ = 8 kali.</li></ul>' }],
     catatan: 'Minta murid menjelaskan k³ dengan kubus satuan: rusuk 2 kali berarti panjang, lebar, dan tinggi masing-masing 2 kali.' },
 
-  { tipe: 'langkah', id: 'contoh4', waktu: 8, n: 'Nirokke', p: 4, label: 'Contoh', judul: 'Volume dan luas limas',
+  { tipe: 'langkah', id: 'contoh4', waktu: 7, n: 'Nirokke', p: 4, label: 'Contoh', judul: 'Volume dan luas limas',
     soal: 'Limas beralas persegi dengan sisi 6 cm dan tinggi 4 cm. Tentukan volume dan luas permukaannya.',
     langkah: [['Volume', baris('V = ⅓ × luas alas × t | = ⅓ × 36 × 4 = 48 cm³')], ['Tinggi sisi tegak', baris('ts² = 4² + 3² = 25 | ts = 5 cm')], ['Luas permukaan', baris('L = 36 + 4 × ½ × 6 × 5 | = 36 + 60 = 96 cm²')]],
     gambar: k => datarSVG([{ bangun: 'limas', s: 6, tl: 4, ts: k >= 2 ? 5 : 0 }], 560, 420, 'Limas alas 6 tinggi 4'),
     catatan: 'Tekankan: volume memakai tinggi limas (4), luas memakai tinggi sisi tegak (5).' },
 
-  { tipe: 'langkah', id: 'contoh5', waktu: 8, n: 'Nirokke', p: 4, label: 'Contoh', judul: 'Kubus diperbesar dua kali',
+  { tipe: 'langkah', id: 'contoh5', waktu: 7, n: 'Nirokke', p: 4, label: 'Contoh', judul: 'Kubus diperbesar dua kali',
     soal: 'Kubus dengan rusuk 2 cm diperbesar sehingga rusuknya 4 cm. Berapa kali luas permukaan dan volumenya bertambah?',
     langkah: [['Luas permukaan', baris('6 × 2² = 24 menjadi 6 × 4² = 96 | 96 : 24 = 4 = 2²')], ['Volume', baris('2³ = 8 menjadi 4³ = 64 | 64 : 8 = 8 = 2³')], ['Kesimpulan', baris('Rusuk × 2: luas × 4, volume × 8')]],
     gambar: () => datarSVG([{ bangun: 'kubus', s: 2 }, { bangun: 'kubus', s: 4 }], 560, 420, 'Kubus rusuk 2 dan 4'),
@@ -234,10 +234,10 @@ const SLIDES = [
              opsi: [{ t: '27 kali semula' }, { t: '3 kali semula', s: 'Setiap ukuran ikut dikali 3: 3 × 3 × 3.' }, { t: '9 kali semula', s: 'Itu perubahan luas permukaan.' }, { t: '6 kali semula', s: 'Perubahannya dikali, bukan ditambah.' }] }],
     catatan: PENENTU_CAT },
 
-  { tipe: 'jalur', id: 'jalur4', waktu: 8, n: 'Nirokke', p: 4, label: 'Latihan bertingkat', judul: 'Lanjutkan isi gelasmu', durasi: 360, banyak: [2, 2, 1], tag: 'limas-skala', soal: 'Kerjakan soal di tingkatmu. <b>Volume limas memakai ⅓ dan tinggi limas.</b>', tugas: JALUR_TUGAS, catatan: '6 menit kerja, 2 menit mencocokkan. ' + JALUR_CAT },
+  { tipe: 'jalur', id: 'jalur4', waktu: 6, n: 'Nirokke', p: 4, label: 'Latihan bertingkat', judul: 'Lanjutkan isi gelasmu', durasi: 240, banyak: [2, 2, 1], tag: 'limas-skala', soal: 'Kerjakan soal di tingkatmu. <b>Volume limas memakai ⅓ dan tinggi limas.</b>', tugas: JALUR_TUGAS, catatan: '4 menit kerja, 2 menit mencocokkan. ' + JALUR_CAT },
 
-  { tipe: 'juara', id: 'juara', waktu: 7, n: 'Nambahi', p: 4, label: 'Soal juara', judul: 'Pilih satu soal, pikirkan sampai tuntas', durasi: 360,
-    aturan: 'Enam menit. Tiga menit pertama tanpa petunjuk. Tulis yang sudah dicoba, termasuk yang gagal.',
+  { tipe: 'juara', id: 'juara', waktu: 6, n: 'Nambahi', p: 4, label: 'Soal juara', judul: 'Pilih satu soal, pikirkan sampai tuntas', durasi: 300,
+    aturan: 'Lima menit. Tiga menit pertama tanpa petunjuk. Tulis yang sudah dicoba, termasuk yang gagal.',
     soal: [{ id: 'J-01', tp: 'TP3', judul: 'Kotak tanpa tutup', t: 'Selembar karton berukuran 30 cm × 20 cm. Di setiap pojoknya dipotong persegi 5 cm × 5 cm, lalu sisinya dilipat ke atas menjadi kotak tanpa tutup.<br><br><b>a.</b> Tentukan ukuran dan volume kotak itu.<br><b>b.</b> Berapa luas karton yang terpakai?', petunjuk: ['Panjang kotak 30 − 2 × 5, lebarnya 20 − 2 × 5, tingginya 5.', 'Karton terpakai = luas karton − 4 potongan pojok.'],
              jawab: '<b>a.</b> 20 × 10 × 5 cm, volume 1.000 cm³. <b>b.</b> 600 − 4 × 25 = 500 cm² (sama dengan luas permukaan kotak tanpa tutup: 200 + 2 × 100 + 2 × 50).' },
            { id: 'J-02', tp: 'TP2', judul: 'Stiker rubik', t: 'Rubik n × n × n ditempeli stiker persegi kecil di semua sisinya, satu stiker per kotak.<br><br><b>a.</b> Berapa stiker untuk rubik 5 × 5 × 5?<br><b>b.</b> Tersedia tepat 294 stiker. Rubik berukuran berapa yang bisa ditempeli semuanya?', petunjuk: ['Setiap sisi berisi n × n stiker, dan ada 6 sisi.', '6n² = 294, jadi n² = 49.'],
@@ -245,6 +245,14 @@ const SLIDES = [
            { id: 'J-03', tp: 'TP3', judul: 'Dua kubus', t: 'Perbandingan rusuk dua kubus adalah 2 : 3.<br><br><b>a.</b> Tentukan perbandingan luas permukaannya.<br><b>b.</b> Tentukan perbandingan volumenya.<br><b>c.</b> Bila volume kubus kecil 16 cm³, berapa volume kubus besar?', petunjuk: ['Luas berbanding sebagai kuadrat rusuk.', 'Volume berbanding sebagai pangkat tiga rusuk: 8 : 27.'],
              jawab: '<b>a.</b> 4 : 9. <b>b.</b> 8 : 27. <b>c.</b> 16 : V = 8 : 27, jadi V = 54 cm³.' }],
     catatan: 'J-01 mengaitkan dengan KBC: merancang kemasan dari karton bekas tanpa sisa yang terbuang. Soal yang tidak terpakai menjadi tugas asrama.' },
+
+  { tipe: 'karya', id: 'karya', waktu: 7, n: 'Nambahi', p: 4, label: 'Karya', judul: 'Pilih bentuk karyamu', durasi: 300,
+    soal: 'Tunjukkan pemahamanmu dengan cara yang paling kamu sukai. Kelompok 3 atau 4 santri, cukup setengah halaman buku.',
+    pilihan: [
+      { t: '<b>Jaring-jaring kubus</b> yang bentuknya bukan salib.', c: 'Empat persegi berjajar, satu persegi di atas yang pertama, dan satu di bawah yang keempat.' },
+      { t: '<b>Satu soal</b> balok yang volumenya 60 cm³, lengkap dengan kuncinya.', c: 'Balok 5 cm × 4 cm × 3 cm. Volumenya 60 cm³, luas permukaannya 2 × (20 + 15 + 12) = 94 cm².' },
+      { t: 'Jelaskan <b>mengapa volumenya menjadi 8 kali</b> bila semua rusuk menjadi 2 kali.', c: 'Panjang, lebar, dan tinggi masing-masing menjadi 2 kali, jadi 2 × 2 × 2 = 8 kali.' }],
+    catatan: 'Nambahi dan diferensiasi produk: kelompok memilih menggambar, menulis, atau berbicara. Kriterianya sama untuk ketiganya: benar, jelas, ada alasan. 5 menit bekerja, 2 menit bertukar karya dengan kelompok sebelah; yang memilih berbicara menyampaikannya saat bertukar. Ketuk Contoh hanya bila kelompok buntu. Karya yang belum selesai diteruskan di asrama.' },
 
   { tipe: 'refleksi', id: 'refleksi', waktu: 3, n: 'Tutup', p: 4, label: 'Refleksi', judul: 'Sekarang, seberapa penuh gelasmu?',
     tujuan: [{ t: 'Aku bisa mengenali jenis bangun ruang, unsurnya, dan jaring-jaringnya.', ulang: 'eks1a' }, { t: 'Aku bisa menghitung luas permukaan kubus, balok, prisma, dan limas.', ulang: 'eks2' }, { t: 'Aku bisa menghitung volume prisma dan limas, termasuk bila ukurannya diperbesar.', ulang: 'eks4' }],

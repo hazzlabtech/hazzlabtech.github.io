@@ -86,13 +86,13 @@ const SLIDES = [
     soal: [{ t: 'Bayangan (3, 5) terhadap sumbu x?', j: '(3, −5)' }, { t: 'Bayangan (−2, 4) terhadap sumbu y?', j: '(2, 4)' }, { t: 'Bayangan (6, −1) terhadap titik asal?', j: '(−6, 1)' }, { t: 'Soal lama: (1, 2) oleh T(3, −5)?', j: '(4, −3)' }],
     catatan: 'Nomor 4 mengingatkan beda translasi dan refleksi.' },
 
-  { tipe: 'cermin', id: 'eks2', waktu: 13, n: 'Niteni', p: 2, label: 'Eksplorasi', judul: 'Cermin miring: garis y = x dan y = −x',
+  { tipe: 'cermin', id: 'eks2', waktu: 12, n: 'Niteni', p: 2, label: 'Eksplorasi', judul: 'Cermin miring: garis y = x dan y = −x',
     soal: [{ n: 'Garis y = x', g: 'y=x', titik: [[4, 1]], nama: ['P'], R: [-6, 6, -6, 6], gerak: true, tebak: true, rumus: true, t: 'Cerminnya garis y = x. Tebak dulu letak P′, lalu cek. Geser P beberapa kali dan perhatikan tabelnya.', a: 'Absis dan ordinat bertukar tempat.' },
            { n: 'Garis y = −x', g: 'y=-x', titik: [[3, 1]], nama: ['P'], R: [-6, 6, -6, 6], gerak: true, tebak: true, rumus: true, t: 'Cerminnya garis y = −x. Tebak, cek, lalu geser P.', a: 'Absis dan ordinat bertukar tempat, lalu keduanya berganti tanda.' },
            { n: 'Segitiga', g: 'y=x', titik: [[2, -1], [5, -1], [2, 2]], nama: ['A', 'B', 'C'], R: [-6, 6, -6, 6], t: 'Segitiga ABC dicerminkan terhadap garis y = x. Sebelum menekan tombol, perkirakan: apakah ukurannya berubah? Apakah urutan A, B, C tetap searah jarum jam?', a: 'Ukuran dan bentuknya tetap, tetapi urutan titiknya berbalik arah, seperti tangan kanan yang tampak menjadi tangan kiri di cermin.' }],
     catatan: 'Untuk soal 1 dan 2, minta murid menebak aturannya dari tabel sebelum aturan muncul. Soal 3 menyiapkan sifat refleksi.' },
 
-  { tipe: 'konsep', id: 'konsep2', waktu: 7, n: 'Niteni', p: 2, label: 'Konsep', judul: 'Garis y = x, garis y = −x, dan sifat refleksi',
+  { tipe: 'konsep', id: 'konsep2', waktu: 6, n: 'Niteni', p: 2, label: 'Konsep', judul: 'Garis y = x, garis y = −x, dan sifat refleksi',
     tab: [{ n: 'Garis y = x', h: '<p class="formula">(x, y) → (y, x)</p><p>Absis dan ordinat bertukar. Contoh: (4, 1) → (1, 4).</p>' },
           { n: 'Garis y = −x', h: '<p class="formula">(x, y) → (−y, −x)</p><p>Bertukar, lalu keduanya berganti tanda. Contoh: (3, 1) → (−1, −3).</p>' },
           { n: 'Sifat', h: '<ul><li>Jarak titik ke cermin sama dengan jarak bayangan ke cermin.</li><li>Bentuk dan ukuran bangun tidak berubah.</li><li>Urutan titik berbalik arah, seperti tulisan di cermin.</li><li>Titik yang terletak pada cermin tidak berpindah.</li></ul>' },
@@ -106,15 +106,11 @@ const SLIDES = [
     gambar: k => gbr('y=-x', [[1, 2], [4, 1], [2, 4]], ['P', 'Q', 'R'], k >= 4),
     catatan: 'Hitung pelan: tukar dulu, lalu ganti tanda. P(1, 2): ditukar (2, 1), diganti tanda (−2, −1). Segitiga di kuadran I berpindah ke kuadran III.' },
 
-  { tipe: 'lengkapi', id: 'lengkapi2', waktu: 8, n: 'Nirokke', p: 2, label: 'Lengkapi langkah', judul: 'Bantuannya makin sedikit. Langkahmu makin banyak.',
+  { tipe: 'lengkapi', id: 'lengkapi2', waktu: 7, n: 'Nirokke', p: 2, label: 'Lengkapi langkah', judul: 'Bantuannya makin sedikit. Langkahmu makin banyak.',
     tahap: [{ n: 'Tinggal satu', kosong: 1, soal: 'Tentukan bayangan A(3, −5) terhadap garis y = x.', baris: [['(x, y) → (y, x)', 'aturan'], ['x = 3, y = −5', 'baca koordinat'], ['A′(−5, 3)', 'tukar tempat']], tanya: 'apakah A′ di kuadran yang sama dengan A?' },
             { n: 'Tinggal dua', kosong: 2, soal: 'Tentukan bayangan B(−2, 6) terhadap garis y = −x.', baris: [['(x, y) → (−y, −x)', 'aturan'], ['tukar: (6, −2)', 'langkah 1'], ['B′(−6, 2)', 'ganti tanda keduanya']], tanya: 'apa jadinya bila tanda lupa diganti?' },
             { n: 'Sendiri', kosong: 3, soal: 'Bayangan titik C terhadap sumbu x adalah C′(4, 7). Tentukan C.', baris: [['(x, y) → (x, −y)', 'aturan sumbu x'], ['(x, −y) = (4, 7)', 'samakan'], ['C(4, −7)', 'x = 4, y = −7']], tanya: 'cerminkan C′ lagi terhadap sumbu x. Apa hasilnya?' }],
     catatan: 'Tahap 3 membalik arah soal: dari bayangan kembali ke titik asal. Refleksi dua kali terhadap cermin yang sama mengembalikan titik ke tempatnya.' },
-
-  { tipe: 'benar-salah', id: 'bs2', waktu: 4, n: 'Nirokke', p: 2, label: 'Kuis cepat', judul: 'Benar atau salah?',
-    pernyataan: [{ t: 'Bayangan (2, 7) terhadap garis y = x adalah (7, 2).', j: true, a: 'Absis dan ordinat bertukar.' }, { t: 'Bayangan (1, 4) terhadap garis y = −x adalah (4, 1).', j: false, a: 'Yang benar (−4, −1).' }, { t: 'Setelah direfleksikan, luas segitiga tidak berubah.', j: true, a: 'Bentuk dan ukurannya tetap.' }, { t: 'Titik (3, 3) tidak berpindah bila dicerminkan terhadap garis y = x.', j: true, a: 'Titik itu terletak pada cermin.' }],
-    catatan: 'Murid menjawab dulu di buku, baru ketuk jawaban.' },
 
   { tipe: 'penentu', id: 'penentu2', waktu: 5, n: 'Nirokke', p: 2, label: 'Penentu', judul: 'Garis y = x, y = −x, dan mencari cermin', tp: ['TP2', 'TP3'], ulang: 'eks2',
     soal: [{ id: 'P-03', tp: 'TP2', soal: 'Bayangan titik (2, −6) terhadap garis y = x adalah …', kunci: 0, alasan: 'Garis y = x: absis dan ordinat bertukar.',
@@ -135,6 +131,14 @@ const SLIDES = [
              jawab: '<b>a.</b> (−1, 1). Aturannya (x, y) → (2h − x, y) = (4 − 5, 1). <b>b.</b> h = (7 + (−3)) : 2 = 2.' }],
     catatan: 'J-03 adalah pengayaan garis x = h. Slide Tambahan "Pengayaan: cermin x = h dan y = k" bisa dipakai untuk membahasnya. Soal yang tidak terpakai menjadi tugas asrama.' },
 
+  { tipe: 'karya', id: 'karya', waktu: 7, n: 'Nambahi', p: 2, label: 'Karya', judul: 'Pilih bentuk karyamu', durasi: 300,
+    soal: 'Tunjukkan pemahamanmu dengan cara yang paling kamu sukai. Kelompok 3 atau 4 santri, cukup setengah halaman buku.',
+    pilihan: [
+      { t: '<b>Segitiga dan bayangannya</b> oleh refleksi terhadap sumbu y.', c: 'A(1, 1), B(3, 1), C(1, 4) menjadi A′(−1, 1), B′(−3, 1), C′(−1, 4).' },
+      { t: '<b>Teka-teki "tebak cerminnya"</b>: tulis titik dan bayangannya, teman menebak.', c: 'P(4, −1) menjadi P′(−1, 4). Cerminnya garis y = x, karena kedua koordinatnya bertukar.' },
+      { t: 'Jelaskan <b>mengapa tulisan AMBULANS di kap mobil dibuat terbalik</b>.', c: 'Pengemudi di depan melihatnya lewat kaca spion. Cermin membaliknya lagi sehingga terbaca benar.' }],
+    catatan: 'Nambahi dan diferensiasi produk: kelompok memilih menggambar, menulis, atau berbicara. Kriterianya sama untuk ketiganya: benar, jelas, ada alasan. 5 menit bekerja, 2 menit bertukar karya dengan kelompok sebelah; yang memilih berbicara menyampaikannya saat bertukar. Ketuk Contoh hanya bila kelompok buntu. Karya yang belum selesai diteruskan di asrama.' },
+
   { tipe: 'refleksi', id: 'refleksi', waktu: 3, n: 'Tutup', p: 2, label: 'Refleksi', judul: 'Sekarang, seberapa penuh gelasmu?',
     tujuan: [{ t: 'Aku bisa mencerminkan titik terhadap sumbu x, sumbu y, dan titik asal.', ulang: 'eks1' }, { t: 'Aku bisa mencerminkan titik terhadap garis y = x dan y = −x serta menyebut sifat refleksi.', ulang: 'eks2' }, { t: 'Aku bisa menentukan cermin bila titik dan bayangannya diketahui.', ulang: 'penentu2' }],
     tiket: 'Jelaskan kepada temanmu: <b>apa beda refleksi terhadap garis y = x dan terhadap titik asal?</b>',
@@ -148,6 +152,10 @@ const SLIDES = [
   { tipe: 'rekap', waktu: 1, n: 'Tutup', p: 2, label: 'Rekap', judul: 'Hasil belajarmu di materi ini', catatan: 'Tutup dengan rekap. Tandai "Materi ini sudah selesai" saat mengakhiri pertemuan.' },
 
   /* ===== TAMBAHAN ===== */
+  { tipe: 'benar-salah', id: 'bs2', waktu: 0, n: 'Tambahan', p: 0, label: 'Kuis cepat', judul: 'Benar atau salah?',
+    pernyataan: [{ t: 'Bayangan (2, 7) terhadap garis y = x adalah (7, 2).', j: true, a: 'Absis dan ordinat bertukar.' }, { t: 'Bayangan (1, 4) terhadap garis y = −x adalah (4, 1).', j: false, a: 'Yang benar (−4, −1).' }, { t: 'Setelah direfleksikan, luas segitiga tidak berubah.', j: true, a: 'Bentuk dan ukurannya tetap.' }, { t: 'Titik (3, 3) tidak berpindah bila dicerminkan terhadap garis y = x.', j: true, a: 'Titik itu terletak pada cermin.' }],
+    catatan: 'Murid menjawab dulu di buku, baru ketuk jawaban.' },
+
   { tipe: 'cermin', id: 'pengayaan', waktu: 0, n: 'Tambahan', p: 0, label: 'Pengayaan', judul: 'Pengayaan: cermin x = h dan y = k',
     soal: [{ n: 'Garis x = 2', g: 'x=h', h: 2, titik: [[5, 1]], nama: ['P'], R: [-6, 6, -6, 6], gerak: true, tebak: true, rumus: true, t: 'Cerminnya garis tegak x = 2. Hitung jarak P ke cermin, lalu tebak bayangannya.', a: 'Ordinat tetap. Absis bayangan = 2 × 2 − x.' },
            { n: 'Garis y = −1', g: 'y=k', h: -1, titik: [[2, 3]], nama: ['P'], R: [-6, 6, -6, 6], gerak: true, tebak: true, rumus: true, t: 'Cerminnya garis mendatar y = −1. Tebak, cek, lalu geser P.', a: 'Absis tetap. Ordinat bayangan = 2 × (−1) − y.' }],

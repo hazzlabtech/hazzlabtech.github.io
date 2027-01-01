@@ -127,19 +127,6 @@ const SLIDES = [
           { n: 'Salah kaprah', h: '<ul><li><b>Akunku dikunci, jadi semua aman dibagikan.</b> Teman di daftar pun bisa menyebarkan tangkapan layar.</li><li><b>Unggahan lama sudah tenggelam.</b> Unggahan lama tetap bisa dicari dan dibaca.</li><li><b>Mindfulness berarti berhenti memakai teknologi.</b> Mindfulness berarti memakainya dengan sadar dan secukupnya.</li></ul>' }],
     catatan: 'Tab 1 sampai 4 merangkum sembilan cara dan IAA di buku. Tab Salah kaprah adalah tambahan.' },
 
-  { tipe: 'pilah', id: 'eks3', waktu: 6, n: 'Nirokke', p: 2, label: 'Aktivitas E01', judul: 'Aman dibagikan atau sebaiknya disembunyikan?',
-    soal: [{ n: 'Delapan isi profil', salah: 'Tanyakan: bila orang asing tahu ini, bisakah ia menemukan, menipu, atau menyamar sebagai pemiliknya?', tanya: 'Ketuk kartu dari profil Nadia, lalu pilih <b>aman</b> atau <b>sembunyikan</b>.', a: 'Data yang bisa dipakai untuk menemukan, menipu, atau menyamar sebaiknya disembunyikan. Hobi dan karya yang tidak menunjukkan identitas umumnya aman.',
-             pilihan: [['aman', 'Aman dibagikan'], ['sembunyi', 'Sembunyikan']],
-             kartu: [{ t: 'Alamat rumah: Jl. Melati No. 7', jawab: 'sembunyi', alasan: 'Orang asing bisa menemukan rumahnya.' },
-                     { t: 'Hobi membaca dan menggambar', jawab: 'aman', alasan: 'Tidak menunjukkan di mana ia berada.' },
-                     { t: 'Nomor WA di bio', jawab: 'sembunyi', alasan: 'Bisa dipakai untuk menipu atau meminta kode OTP.' },
-                     { t: 'Nama sekolah dan kelas', jawab: 'sembunyi', alasan: 'Memudahkan orang asing menemukan dan mendekatinya.' },
-                     { t: 'Foto pemandangan gunung tanpa penanda lokasi', jawab: 'aman', alasan: 'Tidak membuka data pribadi.' },
-                     { t: 'Penanda lokasi bandara dan "rumah kosong seminggu"', jawab: 'sembunyi', alasan: 'Memberi tahu bahwa rumahnya kosong.' },
-                     { t: 'Kutipan motivasi belajar', jawab: 'aman', alasan: 'Konten positif tanpa data pribadi.' },
-                     { t: 'Foto tiket pesawat yang memperlihatkan kode pemesanan', jawab: 'sembunyi', alasan: 'Kode pemesanan bisa disalahgunakan.', salah: 'Perhatikan kode di tiketnya.' }] }],
-    catatan: 'Pengganti langkah 3 Aktivitas IX-KD-E01-I. Untuk murid yang punya akun, minta mereka mengingat apakah ada data serupa di profilnya, tanpa perlu menyebutkannya di kelas.' },
-
   { tipe: 'praktik', id: 'lab2', waktu: 12, n: 'Nirokke', p: 2, label: 'Praktik lab', judul: 'Panduan Privasi Pribadiku',
     soal: [{ n: 'Panduan di Word', tanya: 'Nyalakan komputer, buka Microsoft Word, lalu ikuti langkahnya.',
              langkah: [{ t: 'Tulis judul <b>Panduan Privasi Pribadiku</b>, lalu nama dan kelasmu.', layar: '<b>Panduan Privasi Pribadiku</b><br>Nama: …<br>Kelas: …' },
@@ -170,7 +157,15 @@ const SLIDES = [
              opsi: [{ t: 'menolak, lalu melaporkannya bila mencurigakan' }, { t: 'menerima karena pengikutnya banyak', s: 'Banyak pengikut bukan bukti akun asli.' }, { t: 'menerima, tetapi hanya memberi nama sekolah', s: 'Nama sekolah termasuk data yang sebaiknya tidak dibagikan.' }, { t: 'menerima, lalu menyembunyikan story', s: 'Data di profil dan unggahan lain tetap terlihat.' }] }],
     catatan: PENENTU_CAT },
 
-  { tipe: 'jalur', id: 'jalur2', waktu: 8, n: 'Nirokke', p: 2, label: 'Latihan bertingkat', judul: 'Isi gelasmu dari tempatmu sekarang', durasi: 420, banyak: [2, 2, 1], tag: 'privasi', soal: '<b>Tandai atau tulis langkahnya dulu, baru hitung.</b>', tugas: JALUR_TUGAS, catatan: '7 menit kerja, 1 menit mencocokkan. Mengisi: menghitung data pribadi di profil. Menambah: menghitung tindakan yang mindful. Berbagi: menghitung permintaan teman yang sebaiknya ditolak. ' + JALUR_CAT },
+  { tipe: 'jalur', id: 'jalur2', waktu: 7, n: 'Nirokke', p: 2, label: 'Latihan bertingkat', judul: 'Isi gelasmu dari tempatmu sekarang', durasi: 360, banyak: [2, 2, 1], tag: 'privasi', soal: '<b>Tandai atau tulis langkahnya dulu, baru hitung.</b>', tugas: JALUR_TUGAS, catatan: '6 menit kerja, 1 menit mencocokkan. Mengisi: menghitung data pribadi di profil. Menambah: menghitung tindakan yang mindful. Berbagi: menghitung permintaan teman yang sebaiknya ditolak. ' + JALUR_CAT },
+
+  { tipe: 'karya', id: 'karya', waktu: 7, n: 'Nambahi', p: 2, label: 'Karya', judul: 'Pilih bentuk karyamu', durasi: 300,
+    soal: 'Tunjukkan pemahamanmu dengan cara yang paling kamu sukai. Kelompok 3 atau 4 santri, cukup setengah halaman buku.',
+    pilihan: [
+      { t: '<b>Poster "Jeda sebelum mengirim"</b> berisi langkah sebelum menulis komentar.', c: 'Berhenti, tarik napas, lalu tanyakan: benarkah, bermanfaatkah, menyakitikah? Baru putuskan.' },
+      { t: '<b>Kartu kasus</b> unggahan rekaan. Teman menilainya dengan pertanyaan evaluasi diri.', c: '"Foto teman yang tertidur diberi tulisan mengejek." Menyakiti orang? Ya. Keputusan: jangan diunggah.' },
+      { t: 'Sampaikan <b>nasihat satu menit</b> untuk teman yang sedih karena komentar.', c: 'Dengarkan dulu. Ajak berhenti membaca komentar sejenak, lalu sarankan bercerita kepada ustaz, guru, atau orang tua.' }],
+    catatan: 'Nambahi dan diferensiasi produk: kelompok memilih menggambar, menulis, atau berbicara. Kriterianya sama untuk ketiganya: benar, jelas, ada alasan. 5 menit bekerja, 2 menit bertukar karya dengan kelompok sebelah; yang memilih berbicara menyampaikannya saat bertukar. Ketuk Contoh hanya bila kelompok buntu. Karya yang belum selesai diteruskan di asrama.' },
 
   { tipe: 'refleksi', id: 'refleksi', waktu: 3, n: 'Tutup', p: 2, label: 'Refleksi', judul: 'Sekarang, seberapa penuh gelasmu?',
     tujuan: [{ t: 'Aku bisa mengenali konten positif dan dampak perilaku digital.', ulang: 'eks1' }, { t: 'Aku bisa menentukan data yang sebaiknya tidak kubagikan.', ulang: 'eks3' }, { t: 'Aku bisa memakai IAA untuk tetap tenang saat memakai teknologi.', ulang: 'jeda' }],
@@ -185,6 +180,19 @@ const SLIDES = [
   { tipe: 'rekap', waktu: 1, n: 'Tutup', p: 2, label: 'Rekap', judul: 'Hasil belajarmu hari ini', catatan: 'Tutup dengan rekap. Tandai "Materi ini sudah selesai" saat mengakhiri pertemuan 2. Ini bagian terakhir Bab IV dan bagian terakhir buku Informatika IX. Berikutnya: Uji Kompetensi Bab IV.' },
 
   /* ===== TAMBAHAN ===== */
+  { tipe: 'pilah', id: 'eks3', waktu: 0, n: 'Tambahan', p: 0, label: 'Aktivitas E01', judul: 'Aman dibagikan atau sebaiknya disembunyikan?',
+    soal: [{ n: 'Delapan isi profil', salah: 'Tanyakan: bila orang asing tahu ini, bisakah ia menemukan, menipu, atau menyamar sebagai pemiliknya?', tanya: 'Ketuk kartu dari profil Nadia, lalu pilih <b>aman</b> atau <b>sembunyikan</b>.', a: 'Data yang bisa dipakai untuk menemukan, menipu, atau menyamar sebaiknya disembunyikan. Hobi dan karya yang tidak menunjukkan identitas umumnya aman.',
+             pilihan: [['aman', 'Aman dibagikan'], ['sembunyi', 'Sembunyikan']],
+             kartu: [{ t: 'Alamat rumah: Jl. Melati No. 7', jawab: 'sembunyi', alasan: 'Orang asing bisa menemukan rumahnya.' },
+                     { t: 'Hobi membaca dan menggambar', jawab: 'aman', alasan: 'Tidak menunjukkan di mana ia berada.' },
+                     { t: 'Nomor WA di bio', jawab: 'sembunyi', alasan: 'Bisa dipakai untuk menipu atau meminta kode OTP.' },
+                     { t: 'Nama sekolah dan kelas', jawab: 'sembunyi', alasan: 'Memudahkan orang asing menemukan dan mendekatinya.' },
+                     { t: 'Foto pemandangan gunung tanpa penanda lokasi', jawab: 'aman', alasan: 'Tidak membuka data pribadi.' },
+                     { t: 'Penanda lokasi bandara dan "rumah kosong seminggu"', jawab: 'sembunyi', alasan: 'Memberi tahu bahwa rumahnya kosong.' },
+                     { t: 'Kutipan motivasi belajar', jawab: 'aman', alasan: 'Konten positif tanpa data pribadi.' },
+                     { t: 'Foto tiket pesawat yang memperlihatkan kode pemesanan', jawab: 'sembunyi', alasan: 'Kode pemesanan bisa disalahgunakan.', salah: 'Perhatikan kode di tiketnya.' }] }],
+    catatan: 'Pengganti langkah 3 Aktivitas IX-KD-E01-I. Untuk murid yang punya akun, minta mereka mengingat apakah ada data serupa di profilnya, tanpa perlu menyebutkannya di kelas.' },
+
   { tipe: 'kuis', id: 'kuis', waktu: 0, n: 'Tambahan', p: 0, label: 'Kuis', judul: 'Cek pemahamanmu', jumlah: { 1: 2, 2: 2, 3: 1 }, catatan: 'Lima soal acak dari seluruh materi.' },
   { tipe: 'latihan', id: 'latihan', waktu: 0, n: 'Tambahan', p: 0, label: 'Latihan tambahan', judul: 'Soal selalu baru', levelNama: ['Satu langkah', 'Dua langkah', 'Bernalar'], catatan: 'Soal dibuat acak dengan daftar dan angka yang berbeda.' }
 ];

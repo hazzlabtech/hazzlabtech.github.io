@@ -106,14 +106,14 @@ const SLIDES = [
     soal: [{ t: 'Langkah sesudah produksi, sebelum disebarkan?', j: 'Pengecekan ulang' }, { t: 'Perintah yang kita tulis untuk KA disebut?', j: 'Prompt' }, { t: 'Tiga hal yang perlu disebut dalam prompt?', j: 'Apa yang diminta, untuk siapa, gaya atau batas panjang' }, { t: 'Soal lama: format agar tampilan dokumen tetap sama saat dibagikan?', j: 'PDF' }],
     catatan: 'Nomor 1 sampai 3 mengulang pertemuan 1. Nomor 4 mengulang Penyajian Data. Komputer belum dinyalakan.' },
 
-  { tipe: 'konsep', id: 'konsep3', waktu: 7, n: 'Niteni', p: 2, label: 'Konsep', judul: 'Poster kampanye yang mudah dibaca',
+  { tipe: 'konsep', id: 'konsep3', waktu: 6, n: 'Niteni', p: 2, label: 'Konsep', judul: 'Poster kampanye yang mudah dibaca',
     tab: [{ n: 'Satu pesan', h: '<p>Poster dibaca sambil lewat, kira-kira beberapa detik. Pilih <b>satu pesan utama</b> yang singkat, misalnya "Hemat air wudhu" atau "Kamar rapi, hati tenang".</p>' },
           { n: 'Tata letak', h: '<ul><li><b>Judul besar</b> di atas, terbaca dari jauh.</li><li>Satu <b>gambar</b> yang mendukung pesan.</li><li>Satu atau dua kalimat ajakan, lalu nama pembuat.</li><li>Sisakan <b>ruang kosong</b> agar tidak sesak.</li></ul>' },
           { n: 'Warna dan huruf', h: '<ul><li>Paling banyak 3 warna, dengan <b>kontras</b> tinggi: tulisan gelap di latar terang atau sebaliknya.</li><li>Paling banyak 2 jenis huruf. Hindari huruf tipis atau huruf sambung untuk judul.</li></ul>' },
           { n: 'Peragaan KA', h: '<p>Guru memperagakan di proyektor:</p><ol><li>Kelas menyusun prompt bersama.</li><li>Guru menjalankannya dan menampilkan hasilnya.</li><li>Kelas menilai: benar? santun? sesuai audiens?</li><li>Setiap murid memilih satu saran, lalu <b>menulis ulang</b> dengan kata-katanya sendiri.</li></ol>' }],
     catatan: 'Lakukan peragaan KA di sini atau di langkah 2 praktik. [ASUMSI] Guru memakai alat KA teks seperti ChatGPT dan, bila ada, alat desain seperti Canva atau Microsoft Designer dengan akun guru. Simpan gambar hasil KA yang layak ke folder lab agar bisa dipakai murid tanpa membuka internet.' },
 
-  { tipe: 'pilah', id: 'eks2', waktu: 5, n: 'Nirokke', p: 2, label: 'Aktivitas', judul: 'Prompt yang baik atau perlu diperbaiki?',
+  { tipe: 'pilah', id: 'eks2', waktu: 4, n: 'Nirokke', p: 2, label: 'Aktivitas', judul: 'Prompt yang baik atau perlu diperbaiki?',
     soal: [{ n: 'Enam prompt', salah: 'Periksa lagi: jelaskah permintaannya, aman, dan tetap menyisakan kerja untukmu?', tanya: 'Ketuk kartu. Apakah prompt ini <b>sudah baik</b>, atau <b>perlu diperbaiki</b>?', a: 'Prompt yang baik jelas, aman (tanpa data pribadi dan tanpa menyindir orang), dan memakai KA sebagai alat bantu, bukan pengganti berpikir.',
              pilihan: [['baik', 'Sudah baik'], ['perbaiki', 'Perlu diperbaiki']],
              kartu: [{ t: '"Buat poster."', jawab: 'perbaiki', alasan: 'Terlalu umum: tidak ada tema, audiens, maupun gaya.' },
@@ -124,7 +124,7 @@ const SLIDES = [
                      { t: '"Periksa ejaan kalimat ini: Jagalah kebersihan kamar kita bersama."', jawab: 'baik', alasan: 'KA membantu memeriksa, tulisannya tetap milik kita.' }] }],
     catatan: 'Untuk setiap prompt yang perlu diperbaiki, minta murid mengusulkan versi perbaikannya secara lisan.' },
 
-  { tipe: 'praktik', id: 'lab2', waktu: 34, n: 'Nirokke', p: 2, label: 'Praktik C01', judul: 'Membuat poster kampanye di PowerPoint',
+  { tipe: 'praktik', id: 'lab2', waktu: 30, n: 'Nirokke', p: 2, label: 'Praktik C01', judul: 'Membuat poster kampanye di PowerPoint',
     soal: [{ n: 'Poster kampanye', tanya: 'Tema: <b>kampanye kebaikan di pondok</b>. Kerjakan rencana di kertas dulu, lalu buat posternya di PowerPoint.',
              langkah: [{ t: 'Isi lembar rencana di buku. Komputer belum dinyalakan.', layar: '<table><tr><th>Rencana</th><th>Isianmu</th></tr><tr><td>Tujuan</td><td>mengajak …</td></tr><tr><td>Audiens</td><td>santri kelas …</td></tr><tr><td>Pesan utama</td><td>paling banyak 7 kata</td></tr><tr><td>Tempat tempel</td><td>dekat …</td></tr></table>Contoh tema: kamar rapi, hemat air wudhu, bank sampah, antre dengan tertib, adab kepada ustaz.' },
                { t: 'Perhatikan peragaan KA guru. Salin satu saran slogan atau ide gambar, lalu <b>tulis ulang dengan gayamu</b>.', layar: '<table><tr><th>Saran KA</th><th>Versiku</th></tr><tr><td>…</td><td>…</td></tr></table>Tulis juga di buku: bagian mana yang dibantu KA.' },
@@ -141,7 +141,15 @@ const SLIDES = [
              opsi: [{ t: '80%' }, { t: '32%', s: 'Itu banyak santrinya, belum dibagi 40.' }, { t: '20%', s: 'Itu yang sudah lupa.' }, { t: '8%', s: 'Itu 40 − 32 = 8 santri, bukan persen.' }] }],
     catatan: PENENTU_CAT + ' Jalankan setelah poster disimpan dan monitor diredupkan.' },
 
-  { tipe: 'jalur', id: 'jalur2', waktu: 7, n: 'Nirokke', p: 2, label: 'Latihan bertingkat', judul: 'Isi gelasmu dari tempatmu sekarang', durasi: 360, banyak: [2, 2, 1], tag: 'evaluasi', soal: 'Kerjakan soal di tingkatmu. Soal ini tentang <b>evaluasi konten</b>.', tugas: JALUR_TUGAS, catatan: '6 menit kerja, 1 menit mencocokkan. ' + JALUR_CAT },
+  { tipe: 'jalur', id: 'jalur2', waktu: 6, n: 'Nirokke', p: 2, label: 'Latihan bertingkat', judul: 'Isi gelasmu dari tempatmu sekarang', durasi: 300, banyak: [2, 2, 1], tag: 'evaluasi', soal: 'Kerjakan soal di tingkatmu. Soal ini tentang <b>evaluasi konten</b>.', tugas: JALUR_TUGAS, catatan: '5 menit kerja, 1 menit mencocokkan. ' + JALUR_CAT },
+
+  { tipe: 'karya', id: 'karya', waktu: 7, n: 'Nambahi', p: 2, label: 'Karya', judul: 'Pilih bentuk karyamu', durasi: 300,
+    soal: 'Postermu sudah jadi. Sekarang pilih cara memperluas kampanyenya.',
+    pilihan: [
+      { t: '<b>Sketsa versi kedua</b> postermu untuk audiens lain, misalnya wali murid.', c: 'Pesannya tetap hemat air wudhu, tetapi bahasanya formal dan gambarnya keran yang tertutup rapat.' },
+      { t: '<b>Tiga slogan lain</b>, paling banyak 7 kata. Tandai yang terbaik dan tulis alasannya.', c: '"Tutup keran, jaga amanah." Alasannya: singkat, santun, dan menyebut tindakan yang diminta.' },
+      { t: '<b>Pengumuman 30 detik</b> untuk kampanyemu.', c: '"Teman-teman, keran tempat wudhu sering menetes. Mari kita tutup rapat setiap selesai dipakai."' }],
+    catatan: 'Nambahi dan diferensiasi produk: kelompok memilih menggambar, menulis, atau berbicara. Kriterianya sama untuk ketiganya: benar, jelas, ada alasan. 5 menit bekerja, 2 menit bertukar karya dengan kelompok sebelah; yang memilih berbicara menyampaikannya saat bertukar. Ketuk Contoh hanya bila kelompok buntu. Karya yang belum selesai diteruskan di asrama.' },
 
   { tipe: 'refleksi', id: 'refleksi', waktu: 3, n: 'Tutup', p: 2, label: 'Refleksi', judul: 'Sekarang, seberapa penuh gelasmu?',
     tujuan: [{ t: 'Aku bisa menjelaskan delapan langkah merancang konten.', ulang: 'eks1' }, { t: 'Aku bisa memakai KA dengan bijak dan jujur.', ulang: 'eks2' }, { t: 'Aku bisa membuat poster kampanye yang mudah dibaca.', ulang: 'lab2' }],

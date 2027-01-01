@@ -89,7 +89,7 @@ const SLIDES = [
     tanya: '<b>Apa yang terjadi pada sampah botol sesudah April?</b> Mengapa diagram garis memudahkan melihatnya?',
     catatan: 'Jawaban: turun dari sekitar 120 menjadi 55 botol. Diagram garis cocok untuk perubahan dari waktu ke waktu.' },
 
-  { tipe: 'konsep', id: 'konsep2', waktu: 8, n: 'Niteni', p: 2, label: 'Konsep', judul: 'Jenis diagram dan tujuannya',
+  { tipe: 'konsep', id: 'konsep2', waktu: 7, n: 'Niteni', p: 2, label: 'Konsep', judul: 'Jenis diagram dan tujuannya',
     tab: [{ n: 'Batang', h: '<p><b>Membandingkan</b> data angka, misalnya setoran setiap kamar. Batangnya boleh tegak atau mendatar.</p>' },
           { n: 'Batang grup', h: '<p><b>Membandingkan dalam kelompok</b>, misalnya plastik dan kertas di setiap kamar.</p>' },
           { n: 'Garis', h: '<p>Menunjukkan <b>tren atau perubahan dari waktu ke waktu</b>, misalnya botol plastik setiap bulan.</p>' },
@@ -98,7 +98,7 @@ const SLIDES = [
           { n: 'Di aplikasi', h: '<ol><li>Pilih data (blok tabelnya).</li><li>Klik <b>Insert</b>.</li><li>Pilih jenis grafik.</li><li>Tambahkan judul, label sumbu, dan label data (Add Chart Element).</li></ol>' }],
     catatan: 'Sesuai Gambar 1.15 sampai 1.19 dan langkah membuat grafik di buku. Tanyakan contoh data untuk setiap jenis dari kehidupan pondok.' },
 
-  { tipe: 'pilihdiagram', id: 'eks2', waktu: 14, n: 'Nirokke', p: 2, label: 'Aktivitas', judul: 'Diagram mana yang cocok?',
+  { tipe: 'pilihdiagram', id: 'eks2', waktu: 12, n: 'Nirokke', p: 2, label: 'Aktivitas', judul: 'Diagram mana yang cocok?',
     soal: [{ n: '1. Data pondok', tanya: 'Pilih diagram yang cocok dengan tujuannya.', a: 'Jenis diagram ditentukan oleh tujuan: membandingkan (batang), tren waktu (garis), bagian dari keseluruhan (lingkaran).',
              kasus: [{ t: 'Membandingkan setoran sampah lima kamar pekan ini.', judul: 'Setoran sampah (kg)', jawab: 'batang', alasan: 'Batang paling mudah untuk membandingkan besar data antarkamar.', data: { label: ['Abu Bakar', 'Umar', 'Usman', 'Ali', 'Hamzah'], seri: [{ n: 'kg', v: [12, 8, 15, 6, 10] }] }, salah: { garis: 'Kamar bukan urutan waktu, jadi garisnya tidak bermakna.', lingkaran: 'Lingkaran menunjukkan bagian dari total, bukan perbandingan besar tiap kamar.', grup: 'Hanya ada satu kelompok data.' } },
                      { t: 'Melihat naik-turunnya botol plastik bekas dari Januari sampai Juni.', judul: 'Botol plastik bekas', jawab: 'garis', alasan: 'Garis memperlihatkan perubahan dari bulan ke bulan.', data: { label: BULAN, seri: [{ n: 'botol', v: [120, 125, 118, 80, 60, 55] }] }, salah: { batang: 'Batang bisa membandingkan, tetapi tren waktu lebih jelas dengan garis.', lingkaran: 'Bulan bukan bagian dari satu keseluruhan.' } },
@@ -109,7 +109,7 @@ const SLIDES = [
                      { t: 'Melihat perubahan tabungan dua kamar dari pekan ke pekan.', judul: 'Tabungan kamar (ribu rupiah)', jawab: 'garis', alasan: 'Dua garis memperlihatkan tren kedua kamar sekaligus.', data: { label: ['P1', 'P2', 'P3', 'P4', 'P5'], seri: [{ n: 'Kamar Umar', v: [50, 65, 80, 90, 110] }, { n: 'Kamar Ali', v: [60, 62, 70, 75, 78] }] }, salah: { grup: 'Batang grup bisa membandingkan, tetapi trennya lebih jelas dengan garis.', lingkaran: 'Pekan bukan bagian dari satu keseluruhan.' } }] }],
     catatan: 'Sesuai Aktivitas IX-BK-AD-C01-I dan Tabel 1.3 buku. Minta murid memilih dulu dengan mengangkat jari 1 sampai 5 sebelum guru mengetuk.' },
 
-  { tipe: 'korelasi', id: 'eks2b', waktu: 10, n: 'Niteni', p: 2, label: 'Eksplorasi', judul: 'Membaca diagram pencar',
+  { tipe: 'korelasi', id: 'eks2b', waktu: 9, n: 'Niteni', p: 2, label: 'Eksplorasi', judul: 'Membaca diagram pencar',
     soal: [{ n: 'Empat pasang data', tanya: 'Ke mana arah titik dari kiri ke kanan?', a: 'Positif: satu data makin besar, data lain ikut makin besar. Negatif: satu makin besar, yang lain makin kecil. Pencar menunjukkan kecenderungan, bukan kepastian.',
              kasus: [{ t: 'Lama belajar dan nilai ulangan.', judul: 'Lama belajar dan nilai', xl: 'lama belajar (jam)', yl: 'nilai', x: [1, 1.5, 2, 2.5, 3, 3.5, 4, 4.5], y: [60, 65, 62, 72, 75, 80, 78, 88], jawab: 'positif', alasan: 'Titik naik dari kiri bawah ke kanan atas.' },
                      { t: 'Berapa kali jajan sepekan dan sisa uang saku.', judul: 'Jajan dan sisa uang saku', xl: 'jajan (kali)', yl: 'sisa (ribu)', x: [1, 2, 3, 4, 5, 6, 7, 8], y: [48, 44, 41, 35, 30, 28, 20, 16], jawab: 'negatif', alasan: 'Titik turun dari kiri atas ke kanan bawah.' },
@@ -124,10 +124,10 @@ const SLIDES = [
              opsi: [{ t: 'makin lama belajar, nilai cenderung makin tinggi' }, { t: 'makin lama belajar, nilai makin rendah', s: 'Itu korelasi negatif: titik turun ke kanan.' }, { t: 'jam belajar tidak berhubungan dengan nilai', s: 'Titiknya punya arah yang jelas.' }, { t: 'siapa pun yang belajar lama pasti mendapat nilai 100', s: 'Pencar menunjukkan kecenderungan, bukan kepastian.' }] }],
     catatan: PENENTU_CAT },
 
-  { tipe: 'jalur', id: 'jalur2', waktu: 8, n: 'Nirokke', p: 2, label: 'Latihan bertingkat', judul: 'Lanjutkan isi gelasmu', durasi: 360, banyak: [2, 2, 1], tag: 'diagram', soal: 'Kerjakan soal di tingkatmu. <b>Tulis dulu data yang dipakai.</b>', tugas: JALUR_TUGAS, catatan: '6 menit kerja, 2 menit mencocokkan. ' + JALUR_CAT },
+  { tipe: 'jalur', id: 'jalur2', waktu: 6, n: 'Nirokke', p: 2, label: 'Latihan bertingkat', judul: 'Lanjutkan isi gelasmu', durasi: 240, banyak: [2, 2, 1], tag: 'diagram', soal: 'Kerjakan soal di tingkatmu. <b>Tulis dulu data yang dipakai.</b>', tugas: JALUR_TUGAS, catatan: '4 menit kerja, 2 menit mencocokkan. ' + JALUR_CAT },
 
-  { tipe: 'juara', id: 'juara', waktu: 6, n: 'Nambahi', p: 2, label: 'Soal juara', judul: 'Pilih satu soal, pikirkan sampai tuntas', durasi: 300,
-    aturan: 'Lima menit. Dua menit pertama tanpa petunjuk. Tulis yang sudah dicoba, termasuk yang gagal.',
+  { tipe: 'juara', id: 'juara', waktu: 5, n: 'Nambahi', p: 2, label: 'Soal juara', judul: 'Pilih satu soal, pikirkan sampai tuntas', durasi: 240,
+    aturan: 'Empat menit. Dua menit pertama tanpa petunjuk. Tulis yang sudah dicoba, termasuk yang gagal.',
     soal: [{ id: 'J-01', tp: 'TP2', judul: 'Setoran dua jenis', t: 'Setoran bank sampah (kg): Kamar Abu Bakar plastik 12, kertas 8; Kamar Umar plastik 7, kertas 15; Kamar Usman plastik 10, kertas 10.<br><br><b>a.</b> Diagram apa yang tepat untuk membandingkan plastik dan kertas di setiap kamar?<br><b>b.</b> Gambar diagramnya.<br><b>c.</b> Kamar mana yang setoran totalnya paling banyak? Diagram apa yang cocok untuk menyajikan total itu?', petunjuk: ['Ada dua kelompok di setiap kamar.', 'Jumlahkan plastik dan kertas setiap kamar.'],
              jawab: '<b>a.</b> Batang grup. <b>c.</b> Umar (22 kg; Abu Bakar dan Usman masing-masing 20 kg). Total per kamar cocok disajikan dengan diagram batang.' },
            { id: 'J-02', tp: 'TP1', judul: 'Tabungan yang berantakan', t: 'Tabungan santri (ribu rupiah): Ali 20, Bima 35, Candra (kosong), Dani 50, Bima 35, Eko 35. Candra sedang pulang dan tidak bisa ditanya.<br><br><b>a.</b> Sebutkan masalah pada data itu.<br><b>b.</b> Tulis data yang sudah bersih.<br><b>c.</b> Hitung COUNT, MIN, MAX, dan AVERAGE data bersih.', petunjuk: ['Baris ganda harus sama nama dan nilainya.', 'Eko 35 bukan data ganda.'],
@@ -135,6 +135,14 @@ const SLIDES = [
            { id: 'J-03', tp: 'TP2', judul: 'Diagram lingkaran sampah', t: 'Diagram lingkaran sampah pondok sepekan: organik 50%, plastik 25%, kertas 15%, lainnya 10%. Totalnya 80 kg.<br><br><b>a.</b> Berapa kg sampah plastik?<br><b>b.</b> Bila ingin melihat perubahan sampah organik dari pekan ke pekan, diagram apa yang dipakai?<br><b>c.</b> Usulkan satu tindakan untuk pondok berdasarkan data ini.', petunjuk: ['25% dari 80 kg.', 'Perubahan dari waktu ke waktu.'],
              jawab: '<b>a.</b> 20 kg. <b>b.</b> Diagram garis. <b>c.</b> Contoh: membuat komposter karena sampah organik paling banyak (40 kg).' }],
     catatan: 'J-02 menguji ketelitian: Eko 35 berbeda orang dengan Bima 35, jadi tidak dihapus.' },
+
+  { tipe: 'karya', id: 'karya', waktu: 7, n: 'Nambahi', p: 2, label: 'Karya', judul: 'Pilih bentuk karyamu', durasi: 300,
+    soal: 'Tunjukkan pemahamanmu dengan cara yang paling kamu sukai. Kelompok 3 atau 4 santri, cukup setengah halaman buku.',
+    pilihan: [
+      { t: '<b>Diagram batang</b> dari data kecil buatanmu, lengkap dengan judul dan nama sumbu.', c: 'Buku yang dibaca: Senin 3, Selasa 5, Rabu 2. Sumbu tegaknya dimulai dari 0.' },
+      { t: '<b>Tabel yang belum bersih</b>. Teman mencari dan memperbaiki masalahnya.', c: 'Ali 150, Budi kosong, Ali 150. Hapus baris gandanya. Tanyakan tinggi Budi, jangan dikarang.' },
+      { t: 'Jelaskan <b>kapan memakai diagram garis, batang, dan lingkaran</b>.', c: 'Garis untuk perubahan dari waktu ke waktu, batang untuk membandingkan, lingkaran untuk bagian dari keseluruhan.' }],
+    catatan: 'Nambahi dan diferensiasi produk: kelompok memilih menggambar, menulis, atau berbicara. Kriterianya sama untuk ketiganya: benar, jelas, ada alasan. 5 menit bekerja, 2 menit bertukar karya dengan kelompok sebelah; yang memilih berbicara menyampaikannya saat bertukar. Ketuk Contoh hanya bila kelompok buntu. Karya yang belum selesai diteruskan di asrama.' },
 
   { tipe: 'refleksi', id: 'refleksi', waktu: 3, n: 'Tutup', p: 2, label: 'Refleksi', judul: 'Sekarang, seberapa penuh gelasmu?',
     tujuan: [{ t: 'Aku bisa menyebutkan langkah analisis data dan membersihkan data.', ulang: 'eks1' }, { t: 'Aku bisa memakai COUNT, MIN, MAX, dan AVERAGE.', ulang: 'eks1b' }, { t: 'Aku bisa memilih dan membaca diagram sesuai tujuannya.', ulang: 'eks2' }],

@@ -90,19 +90,19 @@ const SLIDES = [
     tanya: '<b>Setelah berapa jam semua petak terisi?</b> Bagaimana menggambarkan aliran airnya sebagai tree?',
     catatan: 'Ini versi pondok dari aktivitas labirin air di buku (IK-BK-AD-A01-I). Jawaban: 3 jam.' },
 
-  { tipe: 'labirin', id: 'eks2', waktu: 13, n: 'Niteni', p: 2, label: 'Eksplorasi', judul: 'Labirin air dan pohon alirannya',
+  { tipe: 'labirin', id: 'eks2', waktu: 11, n: 'Niteni', p: 2, label: 'Eksplorasi', judul: 'Labirin air dan pohon alirannya',
     soal: [{ n: '1. Sawah pondok', peta: ['...#', '.S..', '#...'], tanya: 'Tekan Jam berikutnya sampai semua petak terisi, lalu lihat pohon alirannya.', a: 'Sumber menjadi akar. Petak yang terisi pada jam ke-k ada di tingkat ke-k di bawah akar. Waktu sampai semua terisi sama dengan banyak jalur dari akar ke daun terjauh.' },
            { n: '2. Labirin besar', peta: ['..#..', '.#...', '..S#.', '#....', '..#..'], tanya: 'Labirin seperti di buku. Tebak dulu ruang mana yang terakhir terisi, lalu periksa.', a: 'Daun terjauh dari akar adalah ruang yang terakhir terisi. Untuk tahu jalur air ke suatu ruang, telusuri tree dari ruang itu naik ke parent sampai akar.' }],
     catatan: 'Bila dua ruang berair sama-sama bersebelahan dengan satu ruang kosong, alat memilih salah satu sebagai parent. Pilihan lain juga benar; yang penting tingkatnya sama.' },
 
-  { tipe: 'konsep', id: 'konsep2', waktu: 7, n: 'Niteni', p: 2, label: 'Konsep', judul: 'Menelusuri tree',
+  { tipe: 'konsep', id: 'konsep2', waktu: 6, n: 'Niteni', p: 2, label: 'Konsep', judul: 'Menelusuri tree',
     tab: [{ n: 'Menelusuri', h: '<p>Bergerak dari akar mengikuti jalur ke child, atau dari suatu simpul naik ke parent sampai akar. Penelusuran dipakai untuk mencari data atau jalur.</p>' },
           { n: 'Tingkat', h: '<p>Banyak jalur dari akar ke suatu simpul. Pada labirin air, tingkat sama dengan jam ruang itu terisi.</p>' },
           { n: 'Pohon aturan', h: '<p>Tree juga bisa menyimpan aturan: setiap simpul berisi pertanyaan, setiap cabang berisi jawaban (ya atau tidak), dan setiap daun berisi keputusan.</p>' },
           { n: 'Salah kaprah', h: '<ul><li><b>Menghitung simpul, bukan jalur.</b> Jam ke-k dihitung dari banyak jalur.</li><li><b>Melompati pertanyaan.</b> Pohon aturan ditelusuri satu per satu dari akar.</li></ul>' }],
     catatan: 'Sambungkan dengan pertanyaan buku: telusuri tree untuk menentukan jalur air menuju suatu ruang.' },
 
-  { tipe: 'keputusan', id: 'eks2b', waktu: 12, n: 'Nirokke', p: 2, label: 'Aktivitas', judul: 'Menelusuri pohon aturan',
+  { tipe: 'keputusan', id: 'eks2b', waktu: 10, n: 'Nirokke', p: 2, label: 'Aktivitas', judul: 'Menelusuri pohon aturan',
     soal: [{ n: '1. Boleh main bola?', pohon: POHON_MAIN, kasus: [{ t: 'Ali sudah salat Asar berjamaah dan sudah setoran, tetapi hujan.', h: 'Main di aula saja' }, { t: 'Budi sudah salat Asar berjamaah, cuaca cerah, tetapi belum setoran.', h: 'Setoran dulu' }, { t: 'Umar belum salat Asar.', h: 'Belum boleh main' }], tanya: 'Telusuri pohon untuk setiap kasus. Jawab Ya atau Tidak di setiap pertanyaan.', a: 'Pohon aturan selalu ditelusuri dari akar. Setiap jawaban memilih satu cabang, sampai tiba di daun yang berisi keputusan.' },
            { n: '2. Pilah sampah', pohon: POHON_SAMPAH, kasus: [{ t: 'Kulit pisang dari dapur pondok.', h: 'Komposter' }, { t: 'Botol plastik bekas air minum.', h: 'Pisahkan untuk daur ulang' }, { t: 'Baterai bekas jam dinding.', h: 'Wadah khusus B3' }, { t: 'Bungkus mi instan berlapis aluminium.', h: 'Tempat sampah anorganik' }], tanya: 'Telusuri pohon pilah sampah untuk keempat sampah.', a: 'Pohon aturan membuat keputusan konsisten: siapa pun yang menelusurinya akan sampai ke keputusan yang sama untuk kasus yang sama.' }],
     catatan: 'Soal 2 diambil dari Ayo, Bereksplorasi buku (penanganan sampah). Bungkus mi berlapis aluminium umumnya tidak diterima pendaur ulang; sesuaikan dengan aturan bank sampah setempat.' },
@@ -114,10 +114,10 @@ const SLIDES = [
              opsi: [{ t: 'Boleh main di lapangan' }, { t: 'Main di aula saja', s: 'Itu untuk cuaca tidak cerah.' }, { t: 'Setoran dulu', s: 'Salma sudah setoran.' }, { t: 'Belum boleh main', s: 'Salma sudah salat Asar berjamaah.' }] }],
     catatan: PENENTU_CAT },
 
-  { tipe: 'jalur', id: 'jalur2', waktu: 8, n: 'Nirokke', p: 2, label: 'Latihan bertingkat', judul: 'Lanjutkan isi gelasmu', durasi: 360, banyak: [2, 2, 1], tag: 'telusur', soal: 'Kerjakan soal di tingkatmu. <b>Hitung jalurnya, bukan simpulnya.</b>', tugas: JALUR_TUGAS, catatan: '6 menit kerja, 2 menit mencocokkan. ' + JALUR_CAT },
+  { tipe: 'jalur', id: 'jalur2', waktu: 7, n: 'Nirokke', p: 2, label: 'Latihan bertingkat', judul: 'Lanjutkan isi gelasmu', durasi: 300, banyak: [2, 2, 1], tag: 'telusur', soal: 'Kerjakan soal di tingkatmu. <b>Hitung jalurnya, bukan simpulnya.</b>', tugas: JALUR_TUGAS, catatan: '5 menit kerja, 2 menit mencocokkan. ' + JALUR_CAT },
 
-  { tipe: 'juara', id: 'juara', waktu: 6, n: 'Nambahi', p: 2, label: 'Soal juara', judul: 'Pilih satu soal, pikirkan sampai tuntas', durasi: 300,
-    aturan: 'Lima menit. Dua menit pertama tanpa petunjuk. Tulis yang sudah dicoba, termasuk yang gagal.',
+  { tipe: 'juara', id: 'juara', waktu: 5, n: 'Nambahi', p: 2, label: 'Soal juara', judul: 'Pilih satu soal, pikirkan sampai tuntas', durasi: 240,
+    aturan: 'Empat menit. Dua menit pertama tanpa petunjuk. Tulis yang sudah dicoba, termasuk yang gagal.',
     soal: [{ id: 'J-01', tp: 'TP2', judul: 'Turnamen antarkamar', t: 'Delapan kamar bertanding sepak bola dengan sistem gugur. Bagan pertandingannya berbentuk tree dengan juara sebagai akar.<br><br><b>a.</b> Berapa pertandingan sampai ada juara?<br><b>b.</b> Berapa babak yang dimainkan?<br><b>c.</b> Bila ada 16 kamar, berapa pertandingan dan berapa babak?', petunjuk: ['Setiap pertandingan menggugurkan satu tim.', 'Setiap babak, banyak tim menjadi setengahnya.'],
              jawab: '<b>a.</b> 7 pertandingan (7 tim gugur). <b>b.</b> 3 babak (8 → 4 → 2 → 1). <b>c.</b> 15 pertandingan dan 4 babak.' },
            { id: 'J-02', tp: 'TP1', judul: 'Folder tugas', t: 'Folder Tugas berisi subfolder Matematika, Informatika, dan Fikih. Folder Matematika berisi Bab1 dan Bab2. Folder Informatika berisi Tree. Folder Bab1 berisi 3 berkas.<br><br><b>a.</b> Gambar tree-nya (berkas boleh ditulis satu simpul "3 berkas").<br><b>b.</b> Tulis jalur dari Tugas menuju berkas di Bab1.<br><b>c.</b> Simpul mana saja yang menjadi daun?', petunjuk: ['Tugas adalah akar.', 'Daun adalah folder kosong atau berkas.'],
@@ -125,6 +125,14 @@ const SLIDES = [
            { id: 'J-03', tp: 'TP2', judul: 'Pohon seragam', t: 'Rancang pohon aturan untuk memilih seragam santri: Senin dan Selasa seragam putih, Rabu dan Kamis batik, Jumat bebas rapi, Sabtu pramuka. Bila ada upacara, selalu seragam putih.<br><br><b>a.</b> Pertanyaan apa yang sebaiknya menjadi akar? Mengapa?<br><b>b.</b> Gambar pohon aturannya.<br><b>c.</b> Telusuri untuk hari Kamis tanpa upacara.', petunjuk: ['Aturan yang mengalahkan aturan lain sebaiknya ditanyakan lebih dulu.', 'Setelah itu tanyakan harinya.'],
              jawab: '<b>a.</b> "Ada upacara?" karena aturan itu berlaku apa pun harinya. <b>c.</b> Upacara? tidak → hari Rabu atau Kamis? ya → batik.' }],
     catatan: 'J-03 jawabannya bisa beragam; nilai susunan pertanyaannya, bukan bentuk gambarnya.' },
+
+  { tipe: 'karya', id: 'karya', waktu: 7, n: 'Nambahi', p: 2, label: 'Karya', judul: 'Pilih bentuk karyamu', durasi: 300,
+    soal: 'Tunjukkan pemahamanmu dengan cara yang paling kamu sukai. Kelompok 3 atau 4 santri, cukup setengah halaman buku.',
+    pilihan: [
+      { t: '<b>Tree pengurus</b> kelas atau kamar. Tandai akar dan daunnya.', c: 'Akar: ketua kamar. Child: seksi kebersihan dan seksi keamanan. Daun: anggota tiap seksi.' },
+      { t: '<b>Tree keputusan</b> dengan dua pertanyaan. Teman menelusurinya.', c: 'Hujan? Ya: pakai payung. Tidak: tanya lagi, panas? Ya: pakai topi. Tidak: langsung berangkat.' },
+      { t: 'Jelaskan <b>mengapa folder di komputer berbentuk tree</b>.', c: 'Ada satu folder utama, lalu bercabang ke folder di dalamnya. Setiap file ditemukan dengan menelusuri cabangnya.' }],
+    catatan: 'Nambahi dan diferensiasi produk: kelompok memilih menggambar, menulis, atau berbicara. Kriterianya sama untuk ketiganya: benar, jelas, ada alasan. 5 menit bekerja, 2 menit bertukar karya dengan kelompok sebelah; yang memilih berbicara menyampaikannya saat bertukar. Ketuk Contoh hanya bila kelompok buntu. Karya yang belum selesai diteruskan di asrama.' },
 
   { tipe: 'refleksi', id: 'refleksi', waktu: 3, n: 'Tutup', p: 2, label: 'Refleksi', judul: 'Sekarang, seberapa penuh gelasmu?',
     tujuan: [{ t: 'Aku bisa menyebut akar, parent, child, dan daun pada tree.', ulang: 'eks1' }, { t: 'Aku bisa menyusun tree dari data bertingkat.', ulang: 'eks1b' }, { t: 'Aku bisa menelusuri tree untuk mencari jalur dan keputusan.', ulang: 'eks2b' }],

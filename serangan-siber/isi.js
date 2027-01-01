@@ -108,7 +108,7 @@ const SLIDES = [
     soal: [{ t: 'Malware yang menyamar sebagai file berguna disebut?', j: 'Trojan horse' }, { t: 'Malware yang memata-matai dan mencuri kata sandi?', j: 'Spyware' }, { t: 'Apa fungsi firewall?', j: 'Menyaring lalu lintas data yang keluar masuk jaringan' }, { t: 'Soal lama: sidik jari termasuk data pribadi apa?', j: 'Spesifik (biometrik)' }],
     catatan: 'Nomor 1 sampai 3 mengulang pertemuan 1. Nomor 4 mengulang Jenis Informasi.' },
 
-  { tipe: 'konsep', id: 'konsep3', waktu: 12, n: 'Niteni', p: 2, label: 'Konsep', judul: 'Serangan lain di dunia digital',
+  { tipe: 'konsep', id: 'konsep3', waktu: 11, n: 'Niteni', p: 2, label: 'Konsep', judul: 'Serangan lain di dunia digital',
     tab: [{ n: 'Phishing', h: '<p>Memancing korban lewat pesan, email, telepon, atau situs palsu agar menyerahkan data, kata sandi, atau kode OTP. Ciri-cirinya:</p><ul><li>mengaku dari pihak tepercaya (bank, sekolah, keluarga),</li><li>mendesak ("dalam 1 jam"), menjanjikan hadiah,</li><li>tautan atau alamat yang <b>hampir mirip</b> aslinya.</li></ul>' },
           { n: 'DDoS', h: '<p><b>Distributed Denial of Service</b>: server dibanjiri permintaan palsu dari banyak perangkat sampai melebihi kemampuannya. Seperti toko yang dipenuhi ribuan orang palsu, sehingga pembeli asli tidak bisa masuk. Akibatnya situs lumpuh.</p>' },
           { n: 'Man in the middle', h: '<p>Pihak ketiga menyadap komunikasi di tengah jalan, terutama di <b>Wi-Fi publik</b>. Data bisa dibaca atau diubah sebelum sampai. Kadang muncul halaman login tiruan saat menyambung Wi-Fi. Perlindungan: hindari login akun penting di Wi-Fi publik, atau pakai VPN yang mengenkripsi koneksi.</p>' },
@@ -127,19 +127,6 @@ const SLIDES = [
                      { t: 'Pesan: "Klik bit.ly/beasiswa-santri, isi NIK dan nama ibu kandung."', jawab: 'phishing', alasan: 'Tautan pendek yang tidak jelas dan meminta data rahasia.', salah: 'Beasiswa resmi tidak meminta data rahasia lewat tautan pendek yang tidak jelas.' }] }],
     catatan: 'Kartu ketiga sengaja memakai huruf I besar pada "beIajar"; minta murid mencari bedanya.' },
 
-  { tipe: 'pilah', id: 'eks3', waktu: 6, n: 'Nirokke', p: 2, label: 'Aktivitas', judul: 'Serangan apa ini?',
-    soal: [{ n: 'Delapan kejadian', salah: 'Perhatikan sasarannya: korban ditipu, server dibanjiri, jalur disadap, atau kata sandi ditebak?', tanya: 'Ketuk kartu, lalu pilih <b>jenis serangannya</b>.', a: 'Phishing menipu korban, DDoS membanjiri server, MitM menyadap di tengah jalan, serangan kata sandi menebak atau mencuri sandi.',
-             pilihan: [['phishing', 'Phishing'], ['ddos', 'DDoS'], ['mitm', 'Man in the middle'], ['sandi', 'Kata sandi']],
-             kartu: [{ t: 'Situs pendaftaran lumpuh karena dibanjiri jutaan permintaan palsu.', jawab: 'ddos', alasan: 'Server kewalahan oleh permintaan palsu.' },
-                     { t: 'Pesan palsu mengaku dari bank meminta kode OTP.', jawab: 'phishing', alasan: 'Korban dipancing menyerahkan data.' },
-                     { t: 'Program mencoba semua PIN dari 0000 sampai 9999.', jawab: 'sandi', alasan: 'Ini brute force attack.' },
-                     { t: 'Sandi akun gim yang bocor dicoba untuk masuk ke email korban.', jawab: 'sandi', alasan: 'Ini credential stuffing.', salah: 'Memakai sandi bocor di akun lain adalah credential stuffing.' },
-                     { t: 'Wi-Fi gratis palsu di kafe merekam data yang dikirim pengunjung.', jawab: 'mitm', alasan: 'Penyerang berada di tengah jalur komunikasi.' },
-                     { t: 'Email berisi tautan ke situs yang tampilannya mirip situs madrasah.', jawab: 'phishing', alasan: 'Situs tiruan untuk memancing korban.' },
-                     { t: 'Program tersembunyi merekam semua tombol yang diketik.', jawab: 'sandi', alasan: 'Keylogger termasuk serangan kata sandi.', salah: 'Buku menggolongkan keylogger sebagai serangan kata sandi.' },
-                     { t: 'Pesan antara dua orang diubah di tengah jalan sebelum diterima.', jawab: 'mitm', alasan: 'Data disadap dan diubah sebelum sampai.' }] }],
-    catatan: 'Sebagian kejadian bisa tumpang tindih; terima alasan murid yang masuk akal.' },
-
   { tipe: 'diskusi', id: 'peran', waktu: 20, n: 'Nambahi', p: 2, label: 'Bermain peran', judul: 'Penyerang lawan tim IT', durasi: 900,
     soal: 'Kelompok tiga orang: <b>1 penyerang, 2 tim IT</b>. Ambil satu kartu skenario.',
     langkah: ['Siapkan 5 menit: penyerang menyusun cara menipu korban, tim IT menyusun pencegahan dan penanganan.', 'Peragakan di depan kelas paling lama 3 menit.', 'Kelompok lain menilai: perannya sesuai? tindakannya tepat?', 'Diskusikan bersama apa yang dipelajari.'],
@@ -156,6 +143,14 @@ const SLIDES = [
 
   { tipe: 'jalur', id: 'jalur2', waktu: 8, n: 'Nirokke', p: 2, label: 'Latihan bertingkat', judul: 'Isi gelasmu dari tempatmu sekarang', durasi: 420, banyak: [2, 2, 1], tag: 'sandi', soal: 'Kerjakan soal di tingkatmu. Soal ini tentang <b>brute force</b>: mencoba semua kombinasi.', tugas: JALUR_TUGAS, catatan: '7 menit kerja, 1 menit mencocokkan. Pesannya: sandi yang lebih panjang membuat kombinasi berlipat sangat banyak. ' + JALUR_CAT },
 
+  { tipe: 'karya', id: 'karya', waktu: 7, n: 'Nambahi', p: 2, label: 'Karya', judul: 'Pilih bentuk karyamu', durasi: 300,
+    soal: 'Tunjukkan pemahamanmu dengan cara yang paling kamu sukai. Kelompok 3 atau 4 santri, cukup setengah halaman buku.',
+    pilihan: [
+      { t: '<b>Poster "Kenali phishing"</b> berisi tiga ciri.', c: 'Pengirimnya tidak jelas, isinya mendesak, dan meminta kata sandi atau OTP lewat tautan.' },
+      { t: '<b>Kartu kejadian</b>: tulis gejalanya, teman menebak serangan dan penanganannya.', c: '"File terkunci dan muncul permintaan uang." Ransomware. Putuskan jaringan, lapor, lalu pulihkan dari backup.' },
+      { t: 'Jelaskan <b>pentingnya backup</b> kepada adik kelas dengan perumpamaan.', c: 'Seperti fotokopi buku catatan. Bila bukunya hilang, catatannya masih ada, asal disimpan di tempat lain.' }],
+    catatan: 'Nambahi dan diferensiasi produk: kelompok memilih menggambar, menulis, atau berbicara. Kriterianya sama untuk ketiganya: benar, jelas, ada alasan. 5 menit bekerja, 2 menit bertukar karya dengan kelompok sebelah; yang memilih berbicara menyampaikannya saat bertukar. Ketuk Contoh hanya bila kelompok buntu. Karya yang belum selesai diteruskan di asrama.' },
+
   { tipe: 'refleksi', id: 'refleksi', waktu: 3, n: 'Tutup', p: 2, label: 'Refleksi', judul: 'Sekarang, seberapa penuh gelasmu?',
     tujuan: [{ t: 'Aku bisa membedakan jenis-jenis malware.', ulang: 'eks1' }, { t: 'Aku bisa mengenali pesan phishing.', ulang: 'eks2' }, { t: 'Aku bisa menentukan cara menghadapi serangan siber.', ulang: 'peran' }],
     tiket: 'Ceritakan kepada temanmu: <b>2 sampai 3 langkah nyata yang akan kamu lakukan untuk mencegah serangan siber.</b>',
@@ -169,6 +164,19 @@ const SLIDES = [
   { tipe: 'rekap', waktu: 1, n: 'Tutup', p: 2, label: 'Rekap', judul: 'Hasil belajarmu di materi ini', catatan: 'Tutup dengan rekap. Tandai "Materi ini sudah selesai" saat mengakhiri pertemuan. Materi berikutnya: Bab IV bagian C, Keamanan Jaringan Nirkabel di Ruang Publik.' },
 
   /* ===== TAMBAHAN ===== */
+  { tipe: 'pilah', id: 'eks3', waktu: 0, n: 'Tambahan', p: 0, label: 'Aktivitas', judul: 'Serangan apa ini?',
+    soal: [{ n: 'Delapan kejadian', salah: 'Perhatikan sasarannya: korban ditipu, server dibanjiri, jalur disadap, atau kata sandi ditebak?', tanya: 'Ketuk kartu, lalu pilih <b>jenis serangannya</b>.', a: 'Phishing menipu korban, DDoS membanjiri server, MitM menyadap di tengah jalan, serangan kata sandi menebak atau mencuri sandi.',
+             pilihan: [['phishing', 'Phishing'], ['ddos', 'DDoS'], ['mitm', 'Man in the middle'], ['sandi', 'Kata sandi']],
+             kartu: [{ t: 'Situs pendaftaran lumpuh karena dibanjiri jutaan permintaan palsu.', jawab: 'ddos', alasan: 'Server kewalahan oleh permintaan palsu.' },
+                     { t: 'Pesan palsu mengaku dari bank meminta kode OTP.', jawab: 'phishing', alasan: 'Korban dipancing menyerahkan data.' },
+                     { t: 'Program mencoba semua PIN dari 0000 sampai 9999.', jawab: 'sandi', alasan: 'Ini brute force attack.' },
+                     { t: 'Sandi akun gim yang bocor dicoba untuk masuk ke email korban.', jawab: 'sandi', alasan: 'Ini credential stuffing.', salah: 'Memakai sandi bocor di akun lain adalah credential stuffing.' },
+                     { t: 'Wi-Fi gratis palsu di kafe merekam data yang dikirim pengunjung.', jawab: 'mitm', alasan: 'Penyerang berada di tengah jalur komunikasi.' },
+                     { t: 'Email berisi tautan ke situs yang tampilannya mirip situs madrasah.', jawab: 'phishing', alasan: 'Situs tiruan untuk memancing korban.' },
+                     { t: 'Program tersembunyi merekam semua tombol yang diketik.', jawab: 'sandi', alasan: 'Keylogger termasuk serangan kata sandi.', salah: 'Buku menggolongkan keylogger sebagai serangan kata sandi.' },
+                     { t: 'Pesan antara dua orang diubah di tengah jalan sebelum diterima.', jawab: 'mitm', alasan: 'Data disadap dan diubah sebelum sampai.' }] }],
+    catatan: 'Sebagian kejadian bisa tumpang tindih; terima alasan murid yang masuk akal.' },
+
   { tipe: 'kuis', id: 'kuis', waktu: 0, n: 'Tambahan', p: 0, label: 'Kuis', judul: 'Cek pemahamanmu', jumlah: { 1: 2, 2: 2, 3: 1 }, catatan: 'Lima soal acak dari seluruh materi, jadi dipakai sesudah pertemuan 2.' },
   { tipe: 'latihan', id: 'latihan', waktu: 0, n: 'Tambahan', p: 0, label: 'Latihan tambahan', judul: 'Soal selalu baru', levelNama: ['Satu langkah', 'Dua langkah', 'Bernalar'], catatan: 'Soal dibuat acak dengan angka berbeda dari seluruh materi.' }
 ];

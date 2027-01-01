@@ -63,6 +63,7 @@ Menu Asesmen di halaman depan membuka `asesmen/`. Soal asesmen hanya ada di spre
 | `lengkapi` | Contoh yang langkahnya makin banyak dikerjakan murid |
 | `ingat` | Mengingat tanpa membuka catatan. Dengan `hitung: true` menjadi tiket keluar. |
 | `juara` | Soal bernalar dengan petunjuk bertahap |
+| `karya` | Diferensiasi produk: tiga pilihan karya (menggambar, menulis, berbicara) dengan kriteria yang sama. `pilihan: [{t, c}]`, `t` tugas dan `c` contoh |
 | `relasi` | Diagram panah, pasangan, dan diagram Cartesius yang saling mengikuti. Muat `../mesin/relasi.js` sebelum `isi.js` |
 | `kelompokkan` | Kartu dipilah ke dua wadah. Memakai berkas yang sama |
 

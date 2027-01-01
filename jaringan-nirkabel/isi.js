@@ -75,19 +75,6 @@ const SLIDES = [
                      { t: 'Isi ulang saldo kartu dengan menempelkannya ke HP', jawab: 'nfc', alasan: 'NFC pada HP bisa membaca dan mengisi kartu yang ditempelkan.' }] }],
     catatan: 'Sebagian remote TV baru memakai Bluetooth; terima jawaban itu bila murid memberi alasan. Murid menjawab dulu di buku dengan huruf W, B, I, atau N.' },
 
-  { tipe: 'pilah', id: 'eks2', waktu: 5, n: 'Nirokke', p: 1, label: 'Aktivitas', judul: 'Di Wi-Fi publik: lebih aman atau berisiko?',
-    soal: [{ n: 'Delapan kegiatan', salah: 'Tanyakan: bila kegiatan ini disadap, apa yang bisa dicuri?', tanya: 'Kamu tersambung ke Wi-Fi gratis tanpa kata sandi. Ketuk kartu, lalu pilih <b>lebih aman</b> atau <b>berisiko</b>.', a: 'Kegiatan yang mengirim kata sandi, data pribadi, atau uang berisiko di Wi-Fi publik. Kegiatan ringan tanpa data rahasia lebih aman, apalagi lewat data seluler.',
-             pilihan: [['aman', 'Lebih aman'], ['risiko', 'Berisiko']],
-             kartu: [{ t: 'Membaca berita di situs berita', jawab: 'aman', alasan: 'Tidak ada data rahasia yang dikirim.' },
-                     { t: 'Masuk ke aplikasi m-banking', jawab: 'risiko', alasan: 'Data bank bisa disadap dan disalahgunakan.' },
-                     { t: 'Mengetik kata sandi email', jawab: 'risiko', alasan: 'Kata sandi bisa dicatat penyadap.' },
-                     { t: 'Melihat peta menuju terminal', jawab: 'aman', alasan: 'Kegiatan ringan tanpa data rahasia.' },
-                     { t: 'Mengisi NIK di formulir daring', jawab: 'risiko', alasan: 'NIK adalah data privat yang bisa dicuri.' },
-                     { t: 'Mematikan Wi-Fi lalu memakai data seluler untuk masuk akun', jawab: 'aman', alasan: 'Data seluler tidak lewat jaringan publik yang bisa disusupi.', salah: 'Data seluler tidak lewat Wi-Fi publik.' },
-                     { t: 'Membuka file kiriman pengguna tak dikenal di jaringan yang sama', jawab: 'risiko', alasan: 'File itu bisa berisi malware.' },
-                     { t: 'Tersambung ke Wi-Fi bernama mirip tanpa bertanya ke petugas', jawab: 'risiko', alasan: 'Bisa jadi Wi-Fi palsu milik penyadap.', salah: 'Nama Wi-Fi mudah ditiru. Tanyakan dulu ke petugas.' }] }],
-    catatan: 'Kata "lebih aman" dipakai karena tidak ada yang benar-benar tanpa risiko. Tanyakan alasan untuk kartu mematikan Wi-Fi.' },
-
   { tipe: 'konsep', id: 'kasus', waktu: 6, n: 'Nirokke', p: 1, label: 'Analisis kasus', judul: 'Tiga kasus jaringan nirkabel',
     tab: [{ n: 'Kasus 1', h: '<p><b>Akun di terminal.</b> Seorang santri masuk ke akun media sosial lewat Wi-Fi gratis tanpa sandi di terminal. Esoknya akunnya mengirim pesan meminta pulsa ke semua teman.</p>' },
           { n: 'Kasus 2', h: '<p><b>"Pembaruan" di kafe.</b> Saat tersambung Wi-Fi kafe, muncul ajakan mengunduh "pembaruan wajib". Kakak mengunduhnya. Laptop menjadi lambat dan beberapa file tugas tidak bisa dibuka.</p>' },
@@ -95,7 +82,7 @@ const SLIDES = [
           { n: 'Tabel analisis', h: '<table><tr><th>Kasus</th><th>Kejadian singkat</th><th>Korban dan dampak</th><th>Pencegahan dan penanganan</th></tr><tr><td>1</td><td>…</td><td>…</td><td>…</td></tr><tr><td>2</td><td>…</td><td>…</td><td>…</td></tr><tr><td>3</td><td>…</td><td>…</td><td>…</td></tr></table><p class="soft">Kerjakan berpasangan di buku, 4 menit.</p>' }],
     catatan: 'Pengganti Aktivitas IX-KD-C01-I (mencari berita) karena murid tidak membawa HP. Kasus rekaan tanpa nama asli; boleh diganti berita sungguhan yang dicetak guru. Kunci singkat: (1) pencurian data dan penyadapan; korban dan teman-temannya ditipu; pakai data seluler untuk akun, ganti sandi, aktifkan verifikasi dua langkah, kabari teman. (2) malware; laptop dan file rusak; jangan unduh file mendadak, pindai antivirus, pulihkan dari backup. (3) kata sandi lemah; Wi-Fi dipakai tanpa izin dan lambat; ganti sandi kuat, aktifkan WPA2 atau WPA3, buat jaringan tamu. Sticky notes di buku diganti: tiap pasangan menulis satu upaya terbaik di papan, kelas memberi tanda centang.' },
 
-  { tipe: 'diskusi', id: 'debat', waktu: 15, n: 'Nambahi', p: 1, label: 'Adu argumen', judul: 'Wi-Fi publik: pakai atau jangan?', durasi: 720,
+  { tipe: 'diskusi', id: 'debat', waktu: 13, n: 'Nambahi', p: 1, label: 'Adu argumen', judul: 'Wi-Fi publik: pakai atau jangan?', durasi: 600,
     soal: 'Mosi: <b>"Santri yang bepergian sebaiknya memakai Wi-Fi publik."</b> Dua kelompok pro, dua kelompok kontra.',
     langkah: ['Siapkan 4 menit: pilih dua argumen dari kartu, tambah satu argumen sendiri beserta contohnya.', 'Pembukaan: pro lalu kontra, masing-masing 1 menit.', 'Tanggapan: tiap tim menjawab argumen lawan, 1 menit.', 'Kelompok lain menambah setelah diberi izin moderator.', 'Simpulkan bersama: kapan boleh, dan bagaimana caranya.'],
     jawab: 'Contoh kesimpulan: Wi-Fi publik boleh dipakai untuk kegiatan ringan di jaringan resmi yang kata sandinya ditanyakan ke petugas. Untuk masuk akun penting, mengisi data pribadi, atau transaksi, pakai data seluler. Matikan berbagi file dan lupakan jaringan setelah selesai.',
@@ -111,6 +98,14 @@ const SLIDES = [
 
   { tipe: 'jalur', id: 'jalur1', waktu: 7, n: 'Nirokke', p: 1, label: 'Latihan bertingkat', judul: 'Isi gelasmu dari tempatmu sekarang', durasi: 360, banyak: [2, 2, 1], tag: 'nirkabel', soal: '<b>Tandai atau tulis langkahnya dulu, baru hitung.</b>', tugas: JALUR_TUGAS, catatan: '6 menit kerja, 1 menit mencocokkan. Mengisi: menghitung perangkat menurut jenis jaringannya. Menambah: menghitung kegiatan berisiko di Wi-Fi publik. Berbagi: menghitung turunnya kecepatan Wi-Fi saat ada pengguna tanpa izin. ' + JALUR_CAT },
 
+  { tipe: 'karya', id: 'karya', waktu: 7, n: 'Nambahi', p: 1, label: 'Karya', judul: 'Pilih bentuk karyamu', durasi: 300,
+    soal: 'Tunjukkan pemahamanmu dengan cara yang paling kamu sukai. Kelompok 3 atau 4 santri, cukup setengah halaman buku.',
+    pilihan: [
+      { t: '<b>Poster "Aman di Wi-Fi publik"</b> berisi tiga aturan.', c: 'Tanyakan nama jaringan resmi ke petugas. Jangan masuk ke akun penting. Lupakan jaringan setelah selesai.' },
+      { t: '<b>Kartu kasus</b>: cerita pendek satu risiko Wi-Fi publik. Teman menebak risiko dan pencegahannya.', c: '"Ali masuk ke jaringan KafeGratis2 tanpa bertanya, lalu mengetik kata sandi." Risiko: jaringan palsu. Cegah: tanyakan nama resminya.' },
+      { t: 'Jelaskan kepada adik kelas <b>beda Bluetooth dan NFC</b>.', c: 'NFC bekerja saat hampir ditempelkan, misalnya kartu uang elektronik. Bluetooth bisa dari jarak beberapa meter, misalnya ke speaker.' }],
+    catatan: 'Nambahi dan diferensiasi produk: kelompok memilih menggambar, menulis, atau berbicara. Kriterianya sama untuk ketiganya: benar, jelas, ada alasan. 5 menit bekerja, 2 menit bertukar karya dengan kelompok sebelah; yang memilih berbicara menyampaikannya saat bertukar. Ketuk Contoh hanya bila kelompok buntu. Karya yang belum selesai diteruskan di asrama.' },
+
   { tipe: 'refleksi', id: 'refleksi', waktu: 3, n: 'Tutup', p: 1, label: 'Refleksi', judul: 'Sekarang, seberapa penuh gelasmu?',
     tujuan: [{ t: 'Aku bisa membedakan Wi-Fi, Bluetooth, inframerah, dan NFC.', ulang: 'eks1' }, { t: 'Aku bisa menjelaskan akibatnya bila keamanan Wi-Fi diabaikan.', ulang: 'konsep1' }, { t: 'Aku bisa memilih cara aman saat memakai jaringan di tempat umum.', ulang: 'eks2' }],
     tiket: 'Ceritakan kepada temanmu: <b>tiga langkah nyata yang akan kamu lakukan untuk melindungi data saat memakai jaringan di tempat umum.</b>',
@@ -124,6 +119,19 @@ const SLIDES = [
   { tipe: 'rekap', waktu: 1, n: 'Tutup', p: 1, label: 'Rekap', judul: 'Hasil belajarmu hari ini', catatan: 'Tutup dengan rekap. Tandai "Materi ini sudah selesai" saat mengakhiri pertemuan. Materi berikutnya: Bab IV bagian D, Perlindungan Data Pribadi.' },
 
   /* ===== TAMBAHAN ===== */
+  { tipe: 'pilah', id: 'eks2', waktu: 0, n: 'Tambahan', p: 0, label: 'Aktivitas', judul: 'Di Wi-Fi publik: lebih aman atau berisiko?',
+    soal: [{ n: 'Delapan kegiatan', salah: 'Tanyakan: bila kegiatan ini disadap, apa yang bisa dicuri?', tanya: 'Kamu tersambung ke Wi-Fi gratis tanpa kata sandi. Ketuk kartu, lalu pilih <b>lebih aman</b> atau <b>berisiko</b>.', a: 'Kegiatan yang mengirim kata sandi, data pribadi, atau uang berisiko di Wi-Fi publik. Kegiatan ringan tanpa data rahasia lebih aman, apalagi lewat data seluler.',
+             pilihan: [['aman', 'Lebih aman'], ['risiko', 'Berisiko']],
+             kartu: [{ t: 'Membaca berita di situs berita', jawab: 'aman', alasan: 'Tidak ada data rahasia yang dikirim.' },
+                     { t: 'Masuk ke aplikasi m-banking', jawab: 'risiko', alasan: 'Data bank bisa disadap dan disalahgunakan.' },
+                     { t: 'Mengetik kata sandi email', jawab: 'risiko', alasan: 'Kata sandi bisa dicatat penyadap.' },
+                     { t: 'Melihat peta menuju terminal', jawab: 'aman', alasan: 'Kegiatan ringan tanpa data rahasia.' },
+                     { t: 'Mengisi NIK di formulir daring', jawab: 'risiko', alasan: 'NIK adalah data privat yang bisa dicuri.' },
+                     { t: 'Mematikan Wi-Fi lalu memakai data seluler untuk masuk akun', jawab: 'aman', alasan: 'Data seluler tidak lewat jaringan publik yang bisa disusupi.', salah: 'Data seluler tidak lewat Wi-Fi publik.' },
+                     { t: 'Membuka file kiriman pengguna tak dikenal di jaringan yang sama', jawab: 'risiko', alasan: 'File itu bisa berisi malware.' },
+                     { t: 'Tersambung ke Wi-Fi bernama mirip tanpa bertanya ke petugas', jawab: 'risiko', alasan: 'Bisa jadi Wi-Fi palsu milik penyadap.', salah: 'Nama Wi-Fi mudah ditiru. Tanyakan dulu ke petugas.' }] }],
+    catatan: 'Kata "lebih aman" dipakai karena tidak ada yang benar-benar tanpa risiko. Tanyakan alasan untuk kartu mematikan Wi-Fi.' },
+
   { tipe: 'kuis', id: 'kuis', waktu: 0, n: 'Tambahan', p: 0, label: 'Kuis', judul: 'Cek pemahamanmu', jumlah: { 1: 2, 2: 2, 3: 1 }, catatan: 'Lima soal acak dari seluruh materi.' },
   { tipe: 'latihan', id: 'latihan', waktu: 0, n: 'Tambahan', p: 0, label: 'Latihan tambahan', judul: 'Soal selalu baru', levelNama: ['Satu langkah', 'Dua langkah', 'Bernalar'], catatan: 'Soal dibuat acak dengan daftar dan angka yang berbeda.' }
 ];

@@ -203,7 +203,7 @@ const SLIDES = [
     soal: [{ t: 'Apa beda function dan procedure?', j: 'Function mengembalikan nilai (ada return); procedure tidak' }, { t: 'Luas segitiga dengan alas 10 dan tinggi 2?', j: '10' }, { t: 'Modul mana yang menjadi titik awal program?', j: 'Modul utama' }, { t: 'Soal lama: pada graph, garis penghubung dua simpul disebut apa?', j: 'Ruas (edge)' }],
     catatan: 'Nomor 1 dan 3 mengulang pertemuan 3. Nomor 2 menyiapkan aktivitas A05. Nomor 4 mengulang materi graph.' },
 
-  { tipe: 'konsep', id: 'konsep4', waktu: 8, n: 'Niteni', p: 4, label: 'Konsep', judul: 'Library: rak modul siap pakai',
+  { tipe: 'konsep', id: 'konsep4', waktu: 7, n: 'Niteni', p: 4, label: 'Konsep', judul: 'Library: rak modul siap pakai',
     tab: [{ n: 'Pengertian', h: '<p><b>Library</b> (pustaka) adalah kumpulan modul program yang sudah dibuat sebelumnya dan siap dipakai ulang. Seperti rak buku: modul yang sudah jadi disimpan, lalu diambil saat dibutuhkan.</p>' },
           { n: 'Gunanya', h: '<ul><li><b>Reusability</b>: kode dipakai ulang, tidak ditulis dari awal.</li><li><b>Abstraction</b>: detail yang rumit tersembunyi, kita cukup tahu cara memanggilnya.</li><li><b>Efficiency</b>: kerja lebih cepat karena modulnya sudah teruji.</li></ul>' },
           { n: 'Standar', h: '<p><b>Library standar</b> sudah tersedia di alatnya. Di Scratch: blok gerakan (move 10 steps), kontrol (repeat 10, if-then), suara, dan tampilan. Di Blockly: logika, perulangan, matematika, teks, dan variabel.</p>' },
@@ -211,7 +211,7 @@ const SLIDES = [
           { n: 'Salah kaprah', h: '<ul><li><b>Library hanya untuk pemrogram ahli.</b> Blok Scratch yang biasa kamu pakai juga library.</li><li><b>Memakai library berarti harus paham semua isinya.</b> Cukup tahu nama, parameter, dan hasilnya; itulah abstraksi.</li></ul>' }],
     catatan: 'Sesuai uraian buku bagian Library dan Gambar 2.8. Tanyakan: blok Scratch mana yang pernah kamu pakai tanpa tahu isinya?' },
 
-  { tipe: 'jalanmodul', id: 'eks4', waktu: 8, n: 'Nirokke', p: 4, label: 'Simulasi', judul: 'Memanggil modul dari library',
+  { tipe: 'jalanmodul', id: 'eks4', waktu: 7, n: 'Nirokke', p: 4, label: 'Simulasi', judul: 'Memanggil modul dari library',
     soal: [{ n: 'Library bangun datar', kx: 20, ky: 352, tumpukan: v => [
                { nama: 'utama', label: 'procedure utama', x: 10, y: 30, inden: true, baris: ['fn:to utama', 'run:tampil'] },
                { nama: 'tampil', label: 'procedure tampil', x: 10, y: 150, inden: true, baris: ['fn:to tampil', `say:print {luasPersegi (${v[0]})}`, `say:print {luasSegitiga (${v[1]}, ${v[2]})}`] },
@@ -227,7 +227,7 @@ const SLIDES = [
              a: 'Function mengembalikan nilai kepada tampil; tampil yang mencetaknya. utama tidak perlu tahu rumusnya: abstraksi.' }],
     catatan: 'Sesuai Tabel 2.15 dan 2.17 buku: s = 10 menghasilkan 100; a = 5, t = 3 menghasilkan 7,5. Minta murid menebak nilai yang dikembalikan sebelum langkahnya dibuka.' },
 
-  { tipe: 'praktik', id: 'lab4', waktu: 22, n: 'Nirokke', p: 4, label: 'Praktik A05', judul: 'Library luas bangun datar',
+  { tipe: 'praktik', id: 'lab4', waktu: 19, n: 'Nirokke', p: 4, label: 'Praktik A05', judul: 'Library luas bangun datar',
     soal: [{ n: 'A05 Luas bangun datar', tanya: 'Buka lagi programmu dari A03, lalu tambah modul baru.',
              langkah: [{ t: 'Isi Tabel 2.14 di buku dulu: nama setiap modul dan rumusnya.', layar: '<table><tr><th>Modul</th><th>Rumus atau tugas</th></tr><tr><td>function luasPersegi</td><td>…</td></tr><tr><td>function luasPersegiPanjang</td><td>…</td></tr><tr><td>function luasSegitiga</td><td>…</td></tr><tr><td>function luasLingkaran</td><td>3,14 × r × r</td></tr><tr><td>procedure tampil</td><td>…</td></tr><tr><td>procedure utama</td><td>…</td></tr></table>' },
                { t: 'Tambahkan function <b>luasPersegi</b> dengan input s.', tumpukan: [{ nama: 'a', label: 'function baru', x: 20, y: 60, inden: true, baris: ['fn:to luasPersegi with: s', 'ret:return {s × s}'] }] },
@@ -240,7 +240,7 @@ const SLIDES = [
              a: 'luasLingkaran dari A03 dipakai ulang: reusability. Tabel 2.18 sampai 2.20: 9, 49; 21, 20; 15, 10,5.' }],
     catatan: LAB_CAT + ' Sesuai Aktivitas A05 dan Tabel 2.14 sampai 2.20 buku. Blockly menulis desimal dengan titik, misalnya 10.5.' },
 
-  { tipe: 'praktik', id: 'lab5', waktu: 13, n: 'Nirokke', p: 4, label: 'Praktik A06', judul: 'Menambah modul keliling ke library',
+  { tipe: 'praktik', id: 'lab5', waktu: 12, n: 'Nirokke', p: 4, label: 'Praktik A06', judul: 'Menambah modul keliling ke library',
     soal: [{ n: 'A06 Tanpa panduan blok', tanya: 'Tambahkan modul keliling ke library-mu sendiri. Tidak ada gambar blok.',
              langkah: [{ t: 'Tambahkan empat function: <b>kelilingPersegi</b>, <b>kelilingPersegiPanjang</b>, <b>kelilingSegitiga</b>, dan <b>kelilingLingkaran</b>.', layar: 'Masukan: sPersegi, p, l, sSegitiga.<br>Segitiga di aktivitas ini sama sisi, jadi kelilingnya 3 × sSegitiga.' },
                { t: 'Ubah procedure tampil agar mencetak kelilingnya. Cocokkan dengan Tabel 2.21 sampai 2.23.', layar: '<table><tr><th>Bangun</th><th>Masukan</th><th>Keliling</th></tr><tr><td>Persegi</td><td>10; 5</td><td>40; 20</td></tr><tr><td>Persegi panjang</td><td>10 dan 2; 5 dan 3</td><td>24; 16</td></tr><tr><td>Segitiga sama sisi</td><td>10; 5</td><td>30; 15</td></tr></table>' },
@@ -249,8 +249,8 @@ const SLIDES = [
              a: 'Library bertambah tanpa mengubah modul lama, dan bisa dipakai di program lain.' }],
     catatan: LAB_CAT + ' Sesuai Aktivitas A06 dan Tabel 2.21 sampai 2.23 buku. Buku tidak memberi contoh masukan untuk keliling lingkaran; sepakati bersama, misalnya r = 10 menghasilkan 62,8 dengan π = 3,14.' },
 
-  { tipe: 'juara', id: 'juara', waktu: 6, n: 'Nambahi', p: 4, label: 'Soal juara', judul: 'Pilih satu soal, pikirkan sampai tuntas', durasi: 300,
-    aturan: 'Lima menit. Dua menit pertama tanpa petunjuk. Tulis yang sudah dicoba, termasuk yang gagal.',
+  { tipe: 'juara', id: 'juara', waktu: 5, n: 'Nambahi', p: 4, label: 'Soal juara', judul: 'Pilih satu soal, pikirkan sampai tuntas', durasi: 240,
+    aturan: 'Empat menit. Dua menit pertama tanpa petunjuk. Tulis yang sudah dicoba, termasuk yang gagal.',
     soal: [{ id: 'J-01', tp: 'TP1', judul: 'Modul yang keliru', t: 'Rafi membuat modul linear1 untuk persamaan 4x − 5 = 15, tetapi rumusnya ditulis <b>nilai x = (k3 − k2) : k1</b>. Modul utama memanggil linear1 (4) (5) (15).<br><br><b>a.</b> Berapa nilai x yang ditampilkan program Rafi?<br><b>b.</b> Berapa nilai x yang benar?<br><b>c.</b> Perbaiki rumusnya dan jelaskan mengapa cukup satu modul yang diubah.', petunjuk: ['Ganti k1, k2, k3 dengan 4, 5, 15.', 'Pindahkan −5 ke ruas kanan: x = (15 + 5) : 4.'],
              jawab: '<b>a.</b> (15 − 5) : 4 = 2,5. <b>b.</b> 5. <b>c.</b> nilai x = (k3 + k2) : k1. Semua pemanggilan memakai modul yang sama, jadi perbaikan di satu modul berlaku untuk semuanya.' },
            { id: 'J-02', tp: 'TP2', judul: 'Volume balok', t: 'Library-mu sudah punya function luasPersegiPanjang(p, l).<br><br><b>a.</b> Rancang function <b>volumeBalok(p, l, t)</b> yang memakai luasPersegiPanjang. Tulis isinya.<br><b>b.</b> Berapa hasil volumeBalok(5, 4, 3)?<br><b>c.</b> volumeBalok termasuk function atau procedure? Jelaskan.', petunjuk: ['Volume = luas alas × tinggi.', 'Luas alas balok = luasPersegiPanjang(p, l).'],
@@ -258,6 +258,14 @@ const SLIDES = [
            { id: 'J-03', tp: 'TP2', judul: 'Satu rak untuk teman', t: 'Kelas IX-B ingin memakai library bangun datar buatan kelas IX-A.<br><br><b>a.</b> Apa saja yang perlu diketahui IX-B agar bisa memakai luasSegitiga tanpa membuka isinya?<br><b>b.</b> Fungsi library mana yang sedang dimanfaatkan IX-B?<br><b>c.</b> Hitung nilai yang dikembalikan luasSegitiga(12, 5).', petunjuk: ['Nama, parameter, dan hasil.', 'Reusability dan abstraction.'],
              jawab: '<b>a.</b> Nama modul, urutan parameternya (alas, tinggi), dan nilai yang dikembalikan. <b>b.</b> Reusability (dipakai ulang) dan abstraction (isinya tidak perlu dipahami). <b>c.</b> 12 × 5 : 2 = 30.' }],
     catatan: 'J-01 sejalan dengan Ayo Berpikir Kritis buku tentang memperbaiki satu modul. J-02 memakai function di dalam function seperti A04.' },
+
+  { tipe: 'karya', id: 'karya', waktu: 7, n: 'Nambahi', p: 4, label: 'Karya', judul: 'Pilih bentuk karyamu', durasi: 300,
+    soal: 'Tunjukkan pemahamanmu dengan cara yang paling kamu sukai. Kelompok 3 atau 4 santri, cukup setengah halaman buku.',
+    pilihan: [
+      { t: '<b>Bagan modul utama</b> dan modul yang dipanggilnya, lengkap dengan nilai yang kembali.', c: 'utama memanggil luasPersegi(6), kembali 36. utama memanggil luasSegitiga(6, 4), kembali 12.' },
+      { t: '<b>Satu function baru</b> untuk library, lengkap dengan contoh hasilnya.', c: 'kelilingPersegi(s): return 4 × s. Contoh: kelilingPersegi(5) menghasilkan 20.' },
+      { t: 'Jelaskan <b>beda function dan procedure</b> dengan contoh di asrama.', c: 'Function mengembalikan jawaban, seperti bertanya "jam berapa?". Procedure hanya menjalankan perintah, seperti "tutup jendela".' }],
+    catatan: 'Nambahi dan diferensiasi produk: kelompok memilih menggambar, menulis, atau berbicara. Kriterianya sama untuk ketiganya: benar, jelas, ada alasan. 5 menit bekerja, 2 menit bertukar karya dengan kelompok sebelah; yang memilih berbicara menyampaikannya saat bertukar. Ketuk Contoh hanya bila kelompok buntu. Karya yang belum selesai diteruskan di asrama.' },
 
   { tipe: 'refleksi', id: 'refleksi', waktu: 3, n: 'Tutup', p: 4, label: 'Refleksi', judul: 'Sekarang, seberapa penuh gelasmu?',
     tujuan: [{ t: 'Aku bisa membuat modul berparameter dan memanggilnya dari modul utama.', ulang: 'eks1' }, { t: 'Aku bisa membedakan function dan procedure.', ulang: 'eks3' }, { t: 'Aku bisa menyusun dan memakai library modul.', ulang: 'eks4' }],

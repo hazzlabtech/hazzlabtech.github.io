@@ -161,10 +161,6 @@ const SLIDES = [
     gambar: k => lingkaranSVG({ r: '14 cm', teta: 45, busur: k >= 2, juring: k >= 1, judul: 'Kue dipotong 8' }),
     catatan: 'Kaitkan dengan KBC: sudut yang sama membuat setiap potong sama besar, jadi pembagiannya adil. Tantang: bila dipotong 6, berapa luas satu potong? (102,67 cm²)' },
 
-  { tipe: 'benar-salah', id: 'bs3', waktu: 4, n: 'Nirokke', p: 3, label: 'Kuis cepat', judul: 'Benar atau salah?',
-    pernyataan: [{ t: 'Busur di hadapan sudut pusat 90° panjangnya seperempat keliling.', j: true, a: '90/360 = 1/4.' }, { t: 'Juring adalah garis lengkung pada lingkaran.', j: false, a: 'Garis lengkungnya busur. Juring adalah daerah.' }, { t: 'Luas juring 60° pada lingkaran berjari-jari 21 cm adalah 231 cm².', j: true, a: 'L = 1.386 cm², 1/6 × 1.386 = 231 cm².' }, { t: 'Bila sudut pusat dijadikan 2 kali, panjang busurnya menjadi 4 kali.', j: false, a: 'Busur sebanding dengan sudut: 2 kali juga.' }],
-    catatan: 'Murid menjawab dulu di buku, baru ketuk jawaban.' },
-
   { tipe: 'penentu', id: 'penentu3', waktu: 5, n: 'Nirokke', p: 3, label: 'Penentu', judul: 'Busur dan juring', tp: ['TP3'], ulang: 'eks3',
     soal: [{ id: 'P-05', tp: 'TP3', soal: 'Panjang busur di hadapan sudut pusat 90° pada lingkaran berjari-jari 14 cm (π = 22/7) adalah …', kunci: 0, alasan: 'K = 88 cm, busur = 90/360 × 88 = 22 cm.',
              opsi: [{ t: '22 cm' }, { t: '154 cm', s: 'Itu luas juringnya.' }, { t: '88 cm', s: 'Itu keliling penuh; ambil 90/360 bagiannya.' }, { t: '44 cm', s: '90/360 = ¼, bukan ½.' }] },
@@ -172,10 +168,10 @@ const SLIDES = [
              opsi: [{ t: '462 cm²' }, { t: '44 cm²', s: 'Itu angka panjang busurnya: ⅓ × 132.' }, { t: '1.386 cm²', s: 'Itu luas lingkaran penuh.' }, { t: '231 cm²', s: '120/360 = ⅓, bukan ⅙.' }] }],
     catatan: PENENTU_CAT },
 
-  { tipe: 'jalur', id: 'jalur3', waktu: 10, n: 'Nirokke', p: 3, label: 'Latihan bertingkat', judul: 'Lanjutkan isi gelasmu', durasi: 480, banyak: [2, 2, 1], tag: 'busur-juring', soal: 'Kerjakan soal di tingkatmu. <b>Sederhanakan dulu pecahan θ/360°.</b>', tugas: JALUR_TUGAS, catatan: '8 menit kerja, 2 menit mencocokkan. ' + JALUR_CAT },
+  { tipe: 'jalur', id: 'jalur3', waktu: 8, n: 'Nirokke', p: 3, label: 'Latihan bertingkat', judul: 'Lanjutkan isi gelasmu', durasi: 360, banyak: [2, 2, 1], tag: 'busur-juring', soal: 'Kerjakan soal di tingkatmu. <b>Sederhanakan dulu pecahan θ/360°.</b>', tugas: JALUR_TUGAS, catatan: '6 menit kerja, 2 menit mencocokkan. ' + JALUR_CAT },
 
-  { tipe: 'juara', id: 'juara', waktu: 7, n: 'Nambahi', p: 3, label: 'Soal juara', judul: 'Pilih satu soal, pikirkan sampai tuntas', durasi: 360,
-    aturan: 'Enam menit. Tiga menit pertama tanpa petunjuk. Tulis yang sudah dicoba, termasuk yang gagal.',
+  { tipe: 'juara', id: 'juara', waktu: 6, n: 'Nambahi', p: 3, label: 'Soal juara', judul: 'Pilih satu soal, pikirkan sampai tuntas', durasi: 300,
+    aturan: 'Lima menit. Tiga menit pertama tanpa petunjuk. Tulis yang sudah dicoba, termasuk yang gagal.',
     soal: [{ id: 'J-01', tp: 'TP1', judul: 'Tujuh putaran tawaf', t: 'Saat tawaf, jamaah berjalan mengelilingi Ka\'bah sebanyak tujuh putaran. Anggap lintasan seorang jamaah berupa lingkaran berjari-jari 21 m (π = 22/7).<br><br><b>a.</b> Berapa meter satu putaran?<br><b>b.</b> Berapa meter tujuh putaran?<br><b>c.</b> Jamaah lain berjalan pada lingkaran berjari-jari 42 m. Berapa kali jarak tempuhnya dibanding jamaah pertama?', petunjuk: ['Satu putaran sama dengan keliling: 2 × 22/7 × 21.', 'Keliling sebanding dengan jari-jari.'],
              jawab: '<b>a.</b> 132 m. <b>b.</b> 7 × 132 = 924 m. <b>c.</b> Keliling 264 m, jadi 2 kali (jari-jari 2 kali, keliling juga 2 kali).' },
            { id: 'J-02', tp: 'TP3', judul: 'Jarum menit jam masjid', t: 'Jarum menit jam dinding masjid panjangnya 21 cm (π = 22/7).<br><br><b>a.</b> Berapa besar sudut yang ditempuh jarum menit dalam 20 menit?<br><b>b.</b> Berapa cm ujung jarum bergerak dalam 20 menit?<br><b>c.</b> Berapa luas daerah yang disapu jarum dalam 15 menit?', petunjuk: ['60 menit = 360°, jadi 1 menit = 6°.', 'Ujung jarum menempuh busur; daerah yang disapu adalah juring.'],
@@ -183,6 +179,14 @@ const SLIDES = [
            { id: 'J-03', tp: 'TP2', judul: 'Jalan di sekeliling kolam', t: 'Kolam bundar berjari-jari 7 m dikelilingi jalan setapak selebar 7 m (π = 22/7).<br><br><b>a.</b> Berapa luas jalan setapak itu?<br><b>b.</b> Berapa keliling tepi luar jalan?', petunjuk: ['Tepi luar jalan adalah lingkaran berjari-jari 7 + 7 = 14 m.', 'Luas jalan = luas lingkaran besar − luas kolam.'],
              jawab: '<b>a.</b> 616 − 154 = 462 m². <b>b.</b> 2 × 22/7 × 14 = 88 m.' }],
     catatan: 'J-01 menghubungkan keliling dengan ibadah tawaf; lintasan nyata tidak tepat lingkaran, jadi tekankan kata "anggap". Soal yang tidak terpakai menjadi tugas asrama.' },
+
+  { tipe: 'karya', id: 'karya', waktu: 7, n: 'Nambahi', p: 3, label: 'Karya', judul: 'Pilih bentuk karyamu', durasi: 300,
+    soal: 'Tunjukkan pemahamanmu dengan cara yang paling kamu sukai. Kelompok 3 atau 4 santri, cukup setengah halaman buku.',
+    pilihan: [
+      { t: '<b>Gambar lingkaran</b> beserta jari-jari, diameter, busur, dan juring, lalu beri nama.', c: 'Diameter melewati pusat. Busur adalah bagian keliling. Juring dibatasi dua jari-jari dan satu busur.' },
+      { t: '<b>Satu soal</b> busur atau juring dengan jari-jari 14 cm, lengkap dengan kuncinya.', c: 'Sudut pusat 90°, π = 22/7. Kunci: busur ¼ × 88 = 22 cm, juring ¼ × 616 = 154 cm².' },
+      { t: 'Jelaskan <b>dari mana π berasal</b>, memakai tali dan tutup gelas.', c: 'Lilitkan tali pada tutup, lalu bagi panjangnya dengan diameter. Hasilnya selalu sekitar 3,14, besar atau kecil tutupnya.' }],
+    catatan: 'Nambahi dan diferensiasi produk: kelompok memilih menggambar, menulis, atau berbicara. Kriterianya sama untuk ketiganya: benar, jelas, ada alasan. 5 menit bekerja, 2 menit bertukar karya dengan kelompok sebelah; yang memilih berbicara menyampaikannya saat bertukar. Ketuk Contoh hanya bila kelompok buntu. Karya yang belum selesai diteruskan di asrama.' },
 
   { tipe: 'refleksi', id: 'refleksi', waktu: 3, n: 'Tutup', p: 3, label: 'Refleksi', judul: 'Sekarang, seberapa penuh gelasmu?',
     tujuan: [{ t: 'Aku bisa menjelaskan unsur lingkaran dan menghitung kelilingnya.', ulang: 'eks1' }, { t: 'Aku bisa menghitung luas lingkaran, termasuk bila yang diketahui diameternya.', ulang: 'eks2' }, { t: 'Aku bisa menghitung panjang busur dan luas juring dari sudut pusatnya.', ulang: 'eks3' }],
@@ -197,6 +201,10 @@ const SLIDES = [
   { tipe: 'rekap', waktu: 1, n: 'Tutup', p: 3, label: 'Rekap', judul: 'Hasil belajarmu di materi ini', catatan: 'Tutup dengan rekap. Tandai "Materi ini sudah selesai" saat mengakhiri pertemuan.' },
 
   /* ===== TAMBAHAN ===== */
+  { tipe: 'benar-salah', id: 'bs3', waktu: 0, n: 'Tambahan', p: 0, label: 'Kuis cepat', judul: 'Benar atau salah?',
+    pernyataan: [{ t: 'Busur di hadapan sudut pusat 90° panjangnya seperempat keliling.', j: true, a: '90/360 = 1/4.' }, { t: 'Juring adalah garis lengkung pada lingkaran.', j: false, a: 'Garis lengkungnya busur. Juring adalah daerah.' }, { t: 'Luas juring 60° pada lingkaran berjari-jari 21 cm adalah 231 cm².', j: true, a: 'L = 1.386 cm², 1/6 × 1.386 = 231 cm².' }, { t: 'Bila sudut pusat dijadikan 2 kali, panjang busurnya menjadi 4 kali.', j: false, a: 'Busur sebanding dengan sudut: 2 kali juga.' }],
+    catatan: 'Murid menjawab dulu di buku, baru ketuk jawaban.' },
+
   { tipe: 'kuis', id: 'kuis', waktu: 0, n: 'Tambahan', p: 0, label: 'Kuis', judul: 'Cek pemahamanmu', jumlah: { 1: 2, 2: 2, 3: 1 }, catatan: 'Lima soal acak dari seluruh materi, jadi dipakai sesudah pertemuan 3.' },
   { tipe: 'latihan', id: 'latihan', waktu: 0, n: 'Tambahan', p: 0, label: 'Latihan tambahan', judul: 'Soal selalu baru', levelNama: ['Satu langkah', 'Dua langkah', 'Bernalar'], catatan: 'Soal dibuat acak dengan angka berbeda dari seluruh materi.' }
 ];

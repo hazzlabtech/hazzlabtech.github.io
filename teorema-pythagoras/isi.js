@@ -185,7 +185,7 @@ const SLIDES = [
     tanya: '<b>Setinggi apa ujung atas tangga menyentuh dinding?</b> Apa yang terjadi bila kakinya digeser makin jauh?',
     catatan: 'Tanah dan dinding membentuk sudut siku-siku; tangga adalah sisi miring. Jawaban: 4 m.' },
 
-  { tipe: 'tangga', id: 'eks4', waktu: 14, n: 'Niteni', p: 4, label: 'Eksplorasi', judul: 'Tangga yang bersandar di dinding',
+  { tipe: 'tangga', id: 'eks4', waktu: 13, n: 'Niteni', p: 4, label: 'Eksplorasi', judul: 'Tangga yang bersandar di dinding',
     soal: [{ n: '1. Tangga 5 m', L: 5, jarak: [3, 4, 1, 2], tanya: 'Pilih jarak kaki tangga, lalu hitung tinggi ujung atasnya. Coba paling sedikit dua jarak.', a: 'Tangga adalah sisi miring, jadi tinggi = √(panjang tangga² − jarak kaki²). Makin jauh kakinya, makin rendah ujung atasnya.' },
            { n: '2. Tangga 13 m', L: 13, jarak: [5, 12, 8, 10], tanya: 'Tangga pemadam 13 m. Coba jarak yang menghasilkan tinggi bulat dan yang tidak.', a: 'Jarak 5 m menghasilkan tinggi 12 m dan jarak 12 m menghasilkan tinggi 5 m, karena 5, 12, 13 tripel Pythagoras. Jarak lain menghasilkan tinggi tidak bulat, misalnya √105 ≈ 10,25 m.' }],
     catatan: 'Tanyakan mengapa tangga tidak boleh terlalu tegak atau terlalu landai. Kaitkan dengan keselamatan saat memasang lampu.' },
@@ -196,15 +196,11 @@ const SLIDES = [
           { n: 'Salah kaprah', h: '<ul><li><b>Langsung menjumlahkan semua angka.</b> Tentukan dulu mana sisi miring.</li><li><b>Satuan berbeda.</b> Samakan dulu, misalnya cm dan m.</li></ul>' }],
     catatan: 'Minta murid menyebut contoh lain di pondok: tiang bendera dengan tali penahan, atap asrama, dan sebagainya.' },
 
-  { tipe: 'langkah', id: 'contoh4', waktu: 8, n: 'Nirokke', p: 4, label: 'Contoh', judul: 'Jalan pintas memotong lapangan',
+  { tipe: 'langkah', id: 'contoh4', waktu: 7, n: 'Nirokke', p: 4, label: 'Contoh', judul: 'Jalan pintas memotong lapangan',
     soal: 'Lapangan pondok berbentuk persegi panjang 40 m × 30 m. Ahmad berjalan dari satu pojok ke pojok seberang lewat pinggir, Bilal lewat diagonal. Berapa meter Bilal lebih pendek?',
     langkah: [['Lewat pinggir', baris('40 + 30 = 70 m')], ['Lewat diagonal', baris('d² = 40² + 30² | = 1.600 + 900 = 2.500 | d = 50 m')], ['Selisih', baris('70 − 50 = 20 m')]],
     gambar: k => segitigaSikuSVG({ x: 40, y: 30, lx: '40 m', ly: '30 m', lc: k >= 1 ? 'd = 50 m' : 'd = ?', judul: 'Lapangan 40 m × 30 m', kotak: k >= 2 ? 'Bilal 20 m lebih pendek' : '' }),
     catatan: 'Ingatkan: memotong taman yang ditanami tetap tidak boleh walaupun lebih pendek.' },
-
-  { tipe: 'benar-salah', id: 'bs4', waktu: 3, n: 'Nirokke', p: 4, label: 'Kuis cepat', judul: 'Benar atau salah?',
-    pernyataan: [{ t: 'Pada soal tangga, tangga adalah sisi miring.', j: true, a: 'Tangga berada di depan sudut siku-siku antara dinding dan tanah.' }, { t: 'Diagonal layar 30 cm × 40 cm adalah 70 cm.', j: false, a: '√(900 + 1.600) = 50 cm.' }, { t: 'Makin jauh kaki tangga dari dinding, makin tinggi ujung atasnya.', j: false, a: 'Panjang tangga tetap, jadi ujung atasnya makin rendah.' }],
-    catatan: 'Murid menjawab dulu di buku, baru ketuk jawaban.' },
 
   { tipe: 'penentu', id: 'penentu4', waktu: 5, n: 'Nirokke', p: 4, label: 'Penentu', judul: 'Penerapan', tp: ['TP4'], ulang: 'eks4',
     soal: [{ id: 'P-07', tp: 'TP4', soal: 'Tangga 10 m bersandar di dinding, kakinya 6 m dari dinding. Tinggi ujung atasnya …', kunci: 0, alasan: '10² − 6² = 100 − 36 = 64, √64 = 8 m.',
@@ -213,7 +209,7 @@ const SLIDES = [
              opsi: [{ t: '20 m' }, { t: '10 m', s: 'Bukan 25 − 15; kuadratnya yang dikurangkan.' }, { t: '40 m', s: 'Tinggi tidak mungkin melebihi panjang benang.' }, { t: '√850 m', s: 'Benang adalah sisi miring, jadi kuadratnya dikurangkan.' }] }],
     catatan: PENENTU_CAT },
 
-  { tipe: 'jalur', id: 'jalur4', waktu: 10, n: 'Nirokke', p: 4, label: 'Latihan bertingkat', judul: 'Lanjutkan isi gelasmu', durasi: 480, banyak: [2, 2, 1], tag: 'penerapan', soal: 'Kerjakan soal di tingkatmu. <b>Gambar sketsanya dulu.</b>', tugas: JALUR_TUGAS, catatan: '8 menit kerja, 2 menit mencocokkan. ' + JALUR_CAT },
+  { tipe: 'jalur', id: 'jalur4', waktu: 8, n: 'Nirokke', p: 4, label: 'Latihan bertingkat', judul: 'Lanjutkan isi gelasmu', durasi: 360, banyak: [2, 2, 1], tag: 'penerapan', soal: 'Kerjakan soal di tingkatmu. <b>Gambar sketsanya dulu.</b>', tugas: JALUR_TUGAS, catatan: '6 menit kerja, 2 menit mencocokkan. ' + JALUR_CAT },
 
   { tipe: 'juara', id: 'juara', waktu: 6, n: 'Nambahi', p: 4, label: 'Soal juara', judul: 'Pilih satu soal, pikirkan sampai tuntas', durasi: 300,
     aturan: 'Lima menit. Dua menit pertama tanpa petunjuk. Tulis yang sudah dicoba, termasuk yang gagal.',
@@ -224,6 +220,14 @@ const SLIDES = [
            { id: 'J-03', tp: 'TP4', judul: 'Jarak dua titik', t: 'Pada denah berpetak, asrama ada di titik A(1, 2) dan masjid di titik B(7, 10). Satu satuan petak mewakili 10 m.<br><br><b>a.</b> Berapa selisih mendatar dan selisih tegak kedua titik?<br><b>b.</b> Berapa jarak lurus A ke B dalam satuan petak?<br><b>c.</b> Berapa meter jarak sebenarnya?', petunjuk: ['Selisih mendatar 7 − 1, selisih tegak 10 − 2.', 'Kedua selisih adalah sisi siku-siku.'],
              jawab: '<b>a.</b> 6 dan 8. <b>b.</b> √(6² + 8²) = 10 satuan. <b>c.</b> 10 × 10 = 100 m.' }],
     catatan: 'J-01 dan J-02 diadaptasi dari Soal Latihan 2.2 buku. J-03 adalah pengayaan rumus jarak. Soal yang tidak terpakai menjadi tugas asrama.' },
+
+  { tipe: 'karya', id: 'karya', waktu: 7, n: 'Nambahi', p: 4, label: 'Karya', judul: 'Pilih bentuk karyamu', durasi: 300,
+    soal: 'Tunjukkan pemahamanmu dengan cara yang paling kamu sukai. Kelompok 3 atau 4 santri, cukup setengah halaman buku.',
+    pilihan: [
+      { t: '<b>Segitiga 3, 4, 5</b> dengan persegi pada setiap sisinya.', c: 'Luas perseginya 9, 16, dan 25. Karena 9 + 16 = 25, Teorema Pythagoras terlihat dari gambarnya.' },
+      { t: '<b>Soal cerita tangga</b> yang bersandar di tembok, lengkap dengan kuncinya.', c: 'Tangga 5 m, kakinya 3 m dari tembok. Kunci: tingginya √(25 − 9) = √16 = 4 m.' },
+      { t: 'Jelaskan <b>cara tukang membuat sudut siku-siku dengan tali</b>.', c: 'Tali dibagi 12 bagian sama panjang, lalu dibentuk segitiga 3, 4, 5. Karena 9 + 16 = 25, sudutnya siku-siku.' }],
+    catatan: 'Nambahi dan diferensiasi produk: kelompok memilih menggambar, menulis, atau berbicara. Kriterianya sama untuk ketiganya: benar, jelas, ada alasan. 5 menit bekerja, 2 menit bertukar karya dengan kelompok sebelah; yang memilih berbicara menyampaikannya saat bertukar. Ketuk Contoh hanya bila kelompok buntu. Karya yang belum selesai diteruskan di asrama.' },
 
   { tipe: 'refleksi', id: 'refleksi', waktu: 3, n: 'Tutup', p: 4, label: 'Refleksi', judul: 'Sekarang, seberapa penuh gelasmu?',
     tujuan: [{ t: 'Aku bisa menghitung sisi segitiga siku-siku dengan Teorema Pythagoras.', ulang: 'eks1' }, { t: 'Aku bisa menentukan jenis segitiga dan mengenali tripel Pythagoras.', ulang: 'eks2' }, { t: 'Aku bisa memakai perbandingan sisi segitiga istimewa.', ulang: 'eks3' }, { t: 'Aku bisa memecahkan masalah sehari-hari dengan Teorema Pythagoras.', ulang: 'eks4' }],
@@ -238,6 +242,10 @@ const SLIDES = [
   { tipe: 'rekap', waktu: 1, n: 'Tutup', p: 4, label: 'Rekap', judul: 'Hasil belajarmu di materi ini', catatan: 'Tutup dengan rekap. Tandai "Materi ini sudah selesai" saat mengakhiri pertemuan.' },
 
   /* ===== TAMBAHAN ===== */
+  { tipe: 'benar-salah', id: 'bs4', waktu: 0, n: 'Tambahan', p: 0, label: 'Kuis cepat', judul: 'Benar atau salah?',
+    pernyataan: [{ t: 'Pada soal tangga, tangga adalah sisi miring.', j: true, a: 'Tangga berada di depan sudut siku-siku antara dinding dan tanah.' }, { t: 'Diagonal layar 30 cm × 40 cm adalah 70 cm.', j: false, a: '√(900 + 1.600) = 50 cm.' }, { t: 'Makin jauh kaki tangga dari dinding, makin tinggi ujung atasnya.', j: false, a: 'Panjang tangga tetap, jadi ujung atasnya makin rendah.' }],
+    catatan: 'Murid menjawab dulu di buku, baru ketuk jawaban.' },
+
   { tipe: 'kuis', id: 'kuis', waktu: 0, n: 'Tambahan', p: 0, label: 'Kuis', judul: 'Cek pemahamanmu', jumlah: { 1: 2, 2: 2, 3: 1 }, catatan: 'Lima soal acak dari seluruh materi, jadi dipakai sesudah pertemuan 4.' },
   { tipe: 'latihan', id: 'latihan', waktu: 0, n: 'Tambahan', p: 0, label: 'Latihan tambahan', judul: 'Soal selalu baru', levelNama: ['Satu langkah', 'Dua langkah', 'Bernalar'], catatan: 'Soal dibuat acak dengan angka berbeda dari seluruh materi.' }
 ];

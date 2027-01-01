@@ -137,26 +137,26 @@ const SLIDES = [
     soal: [{ t: 'Grafik f(x) = x − 3 memotong sumbu y di titik mana?', j: '(0, −3)' }, { t: 'Mengapa grafik fungsi dengan domain {1, 2, 3} tidak dihubungkan?', j: 'Karena tidak ada anggota domain di antara 1, 2, dan 3.' }, { t: 'Titik (2, 5) terletak pada grafik f(x) = 2x + b. Berapa b?', j: 'b = 1' }, { t: 'Soal lama: selesaikan 3a + 2 = 14.', j: 'a = 4' }],
     catatan: 'Nomor 3 dan 4 menyiapkan cara menemukan rumus fungsi.' },
 
-  { tipe: 'grafik', id: 'eks3', waktu: 14, n: 'Niteni', p: 3, label: 'Eksplorasi', judul: 'Atur garisnya sampai melewati kedua titik',
+  { tipe: 'grafik', id: 'eks3', waktu: 12, n: 'Niteni', p: 3, label: 'Eksplorasi', judul: 'Atur garisnya sampai melewati kedua titik',
     soal: [{ n: '(1, 3) dan (3, 7)', cari: [[1, 3], [3, 7]], R: [-2, 5, -3, 9], t: 'Atur a dan b sampai garis f(x) = ax + b melewati kedua titik. Amati apa yang berubah saat a diubah, dan saat b diubah.', a: 'Dari x = 1 ke x = 3, f(x) naik 4, jadi tiap langkah naik 2.' },
            { n: '(−1, −4) dan (2, 5)', cari: [[-1, -4], [2, 5]], R: [-3, 4, -6, 8], t: 'Ini contoh di buku: f(−1) = −4 dan f(2) = 5. Tebak dulu a-nya sebelum mencoba.', a: 'Naik 9 dalam 3 langkah, jadi a = 3.' },
            { n: '(0, 5) dan (2, 1)', cari: [[0, 5], [2, 1]], R: [-2, 5, -4, 7], t: 'Kali ini garisnya turun. Apa tanda a? Lalu, berapa b bila garis melewati (0, 5)?', a: 'Turun 4 dalam 2 langkah, jadi a = −2. Titik (0, 5) ada di sumbu y, jadi b = 5.' }],
     catatan: 'Regu bergantian memberi perintah: "a tambah satu", "b kurang dua". Tanyakan: a mengubah apa, b mengubah apa? Arahkan ke temuan: a = naiknya f(x) dibagi majunya x. Jangan beri rumusnya dulu.' },
 
-  { tipe: 'konsep', id: 'konsep3', waktu: 7, n: 'Niteni', p: 3, label: 'Konsep', judul: 'Menentukan rumus fungsi linear',
+  { tipe: 'konsep', id: 'konsep3', waktu: 6, n: 'Niteni', p: 3, label: 'Konsep', judul: 'Menentukan rumus fungsi linear',
     tab: [{ n: 'Dua nilai cukup', h: '<p class="lead">Fungsi linear f(x) = ax + b punya dua bilangan yang belum diketahui: a dan b. Karena itu cukup dua nilai fungsi untuk menemukannya.</p>' },
           { n: 'Cara selisih', h: '<p class="formula">a = selisih f(x) : selisih x</p><p>Lalu cari b dari salah satu nilai: b = f(p) − a × p.</p><p>Contoh: f(1) = 3 dan f(3) = 7.</p><p class="formula">' + runtut('a = (7 − 3) : (3 − 1) = 4 : 2 = 2 | b = 3 − 2 × 1 = 3 − 2 = 1') + '</p><p>Jadi f(x) = 2x + 1.</p>' },
           { n: 'Cara buku', h: '<p>Tulis dua persamaan, lalu kurangkan supaya b hilang:</p><p class="formula">−a + b = −4<br>2a + b = 5</p><p>Dikurangkan: −3a = −9, jadi a = 3. Substitusi ke 2a + b = 5: b = −1.</p><p class="soft">Contoh 4.10 di buku siswa halaman 182.</p>' },
           { n: 'Salah kaprah', h: '<ul><li><b>Selisih f(x) tidak dibagi.</b> Naik 6 dalam 2 langkah berarti a = 3, bukan 6.</li><li><b>Urutan pengurangan berbeda.</b> Bila f(x) dikurangi dari kanan ke kiri, x juga.</li><li><b>Tidak dicek.</b> Masukkan kedua nilai ke rumus yang ditemukan.</li></ul>' }],
     catatan: 'Cara selisih lebih cepat dipahami; cara buku (eliminasi) dipakai lagi di materi sistem persamaan. Murid boleh memilih salah satu.' },
 
-  { tipe: 'langkah', id: 'contoh3', waktu: 8, n: 'Nirokke', p: 3, label: 'Contoh', judul: 'Rumus dari dua nilai fungsi',
+  { tipe: 'langkah', id: 'contoh3', waktu: 7, n: 'Nirokke', p: 3, label: 'Contoh', judul: 'Rumus dari dua nilai fungsi',
     soal: 'Fungsi linear f bernilai <b>−4</b> ketika x = −1 dan bernilai <b>5</b> ketika x = 2. Tentukan rumusnya.',
     langkah: [['Selisih x', '2 − (−1) = 3'], ['Selisih f(x)', '5 − (−4) = 9'], ['Nilai a', runtut('a = 9 : 3 = 3') + '<br>Setiap x naik 1, f(x) naik 3.'], ['Nilai b', runtut('3 × 2 + b = 5 | 6 + b = 5 | b = 5 − 6 = −1')], ['Rumus dan cek', 'f(x) = 3x − 1. Cek:<br>' + runtut('f(−1) = 3(−1) − 1 = −3 − 1 = −4')]],
     gambar: k => gambarBidang([-3, 4, -6, 8], { titik: [[-1, -4, '(−1, −4)'], [2, 5, '(2, 5)']], garis: k >= 4 ? [3, -1, -5 / 3, 3] : null }),
     catatan: 'Contoh 4.10 di buku siswa halaman 182, dikerjakan dengan cara selisih. Tunjukkan cara buku lewat tab Cara buku bila ada murid yang bertanya.' },
 
-  { tipe: 'lengkapi', id: 'lengkapi3', waktu: 8, n: 'Nirokke', p: 3, label: 'Lengkapi langkah', judul: 'Dari dua nilai ke rumus',
+  { tipe: 'lengkapi', id: 'lengkapi3', waktu: 7, n: 'Nirokke', p: 3, label: 'Lengkapi langkah', judul: 'Dari dua nilai ke rumus',
     tahap: [{ n: 'Tinggal satu', kosong: 1, soal: 'Bak mandi diisi air. Isinya V(t) = V₀ + at liter setelah t menit. V(3) = 23 dan V(7) = 47. Tentukan isi awal V₀.', baris: [['dari menit 3 ke menit 7: 4 menit', 'selisih t'], ['air bertambah 47 − 23 = 24 liter', 'selisih V'], ['a = 24 : 4 = 6 liter per menit', 'laju aliran'], ['V₀ = 23 − 3 × 6 = 5 liter', 'isi sebelum diisi']], tanya: 'berapa isi bak setelah 15 menit?' },
             { n: 'Tinggal dua', kosong: 2, soal: 'Tarif ojek (ribu rupiah) f(x) = ax + b untuk x km. f(2) = 13 dan f(5) = 22. Tentukan rumusnya.', baris: [['selisih x = 5 − 2 = 3', 'jarak bertambah'], ['selisih f(x) = 22 − 13 = 9', 'tarif bertambah'], ['a = 9 : 3 = 3', 'tarif per km'], ['b = 13 − 3 × 2 = 7, jadi f(x) = 3x + 7', 'tarif awal']], tanya: 'apa arti angka 7 pada tarif ojek?' },
             { n: 'Sendiri', kosong: 4, soal: 'Fungsi linear g memenuhi g(1) = 6 dan g(4) = −3. Tentukan rumusnya.', baris: [['selisih x = 4 − 1 = 3', 'x bertambah'], ['selisih g(x) = −3 − 6 = −9', 'g(x) berkurang'], ['a = −9 : 3 = −3', 'grafiknya turun'], ['b = 6 − (−3) × 1 = 9, jadi g(x) = −3x + 9', 'cek: g(4) = −12 + 9 = −3']], tanya: 'mengapa a negatif?' }],
@@ -169,10 +169,10 @@ const SLIDES = [
              opsi: [{ t: '2' }, { t: '8', s: '3 ditambahkan pada 5. Seharusnya 5 − 3.' }, { t: '5', s: 'f(1) belum tentu sama dengan b. b adalah f(0).' }, { t: '−2', s: 'Tanda tertukar. Periksa: 3 − 2 = 1, bukan 5.' }] }],
     catatan: PENENTU_CAT },
 
-  { tipe: 'jalur', id: 'jalur3', waktu: 8, n: 'Nirokke', p: 3, label: 'Latihan bertingkat', judul: 'Lanjutkan isi gelasmu', durasi: 360, banyak: [2, 2, 1], tag: 'cari', soal: 'Kerjakan soal di tingkatmu. <b>Cari a dulu, baru b.</b>', tugas: JALUR_TUGAS, catatan: '6 menit kerja, 2 menit mencocokkan. ' + JALUR_CAT },
+  { tipe: 'jalur', id: 'jalur3', waktu: 7, n: 'Nirokke', p: 3, label: 'Latihan bertingkat', judul: 'Lanjutkan isi gelasmu', durasi: 300, banyak: [2, 2, 1], tag: 'cari', soal: 'Kerjakan soal di tingkatmu. <b>Cari a dulu, baru b.</b>', tugas: JALUR_TUGAS, catatan: '5 menit kerja, 2 menit mencocokkan. ' + JALUR_CAT },
 
-  { tipe: 'juara', id: 'juara', waktu: 7, n: 'Nambahi', p: 3, label: 'Soal juara', judul: 'Pilih satu soal, pikirkan sampai tuntas', durasi: 360,
-    aturan: 'Enam menit. Empat menit pertama tanpa petunjuk. Tulis yang sudah dicoba, termasuk yang gagal.',
+  { tipe: 'juara', id: 'juara', waktu: 6, n: 'Nambahi', p: 3, label: 'Soal juara', judul: 'Pilih satu soal, pikirkan sampai tuntas', durasi: 300,
+    aturan: 'Lima menit. Empat menit pertama tanpa petunjuk. Tulis yang sudah dicoba, termasuk yang gagal.',
     soal: [{ id: 'J-01', tp: 'TP3', judul: 'Lilin', t: 'Sebatang lilin tingginya 20 cm. Setelah menyala 3 jam tingginya 14 cm, dan lilin memendek dengan laju tetap.<br><br><b>a.</b> Tulis rumus tinggi lilin h(t) setelah t jam.<br><b>b.</b> Kapan tingginya 6 cm?<br><b>c.</b> Berapa domain t yang masuk akal, dan seperti apa grafiknya?', petunjuk: ['Dalam 3 jam memendek 6 cm. Berapa per jam?', 'Lilin habis saat h(t) = 0.'],
              jawab: '<b>a.</b> h(t) = 20 − 2t. <b>b.</b> 20 − 2t = 6, jadi t = 7 jam. <b>c.</b> 0 ≤ t ≤ 10, karena lilin habis setelah 10 jam. Grafiknya ruas garis turun dari (0, 20) sampai (10, 0).' },
            { id: 'J-02', tp: 'TP1', judul: 'Semua pasangan a dan b', t: 'Diketahui f(x) = ax + 8 dan f(b) = −10. Salah satu pasangan yang mungkin adalah a = −3 dan b = 6.<br><br><b>a.</b> Tunjukkan bahwa a × b = −18.<br><b>b.</b> Temukan semua pasangan bilangan bulat a dan b yang mungkin. Ada berapa?', petunjuk: ['Tulis f(b) = ab + 8 = −10.', 'Daftar semua pasangan bilangan bulat yang hasil kalinya −18.'],
@@ -180,6 +180,14 @@ const SLIDES = [
            { id: 'J-03', tp: 'TP1', judul: 'Daerah hasil pada selang', t: 'f(x) = 4x − 3 dengan domain −2 ≤ x ≤ 1, x bilangan real.<br><br><b>a.</b> Tentukan daerah hasilnya.<br><b>b.</b> Untuk g(x) = −2x + 1 dengan domain −1 ≤ x ≤ 3, tentukan daerah hasilnya. Apa yang berbeda dari soal a?', petunjuk: ['Hitung nilai fungsi di kedua ujung domain.', 'Bila a negatif, ujung kiri domain menghasilkan nilai terbesar.'],
              jawab: '<b>a.</b> f(−2) = −11 dan f(1) = 1, jadi −11 ≤ f(x) ≤ 1. <b>b.</b> g(−1) = 3 dan g(3) = −5, jadi −5 ≤ g(x) ≤ 3. Karena a negatif, urutannya terbalik: ujung kiri domain memberi nilai terbesar.' }],
     catatan: 'J-02 dari Ayo Berpikir Kreatif dan Soal Latihan 4.3 nomor 5, J-03 dari Contoh 4.11 di buku siswa. Semua murid mencoba; soal yang tidak terpakai menjadi tugas asrama.' },
+
+  { tipe: 'karya', id: 'karya', waktu: 7, n: 'Nambahi', p: 3, label: 'Karya', judul: 'Pilih bentuk karyamu', durasi: 300,
+    soal: 'Tunjukkan pemahamanmu dengan cara yang paling kamu sukai. Kelompok 3 atau 4 santri, cukup setengah halaman buku.',
+    pilihan: [
+      { t: '<b>Grafik f(x) = 2x − 1</b> untuk x = 0, 1, 2, 3.', c: 'Titiknya (0, −1), (1, 1), (2, 3), (3, 5). Cukup titik, karena domainnya hanya empat bilangan itu.' },
+      { t: '<b>Satu soal</b> mencari rumus dari dua nilai fungsi, lengkap dengan kuncinya.', c: 'f(x) = ax + b, f(1) = 5, f(3) = 11. Kunci: a = 6 : 2 = 3 dan b = 5 − 3 = 2, jadi f(x) = 3x + 2.' },
+      { t: 'Untuk f(x) = 5 − 2x, jelaskan <b>mengapa f(−3) = 11</b>, bukan −1.', c: '2 × (−3) = −6. Mengurangi −6 sama dengan menambah 6, jadi 5 + 6 = 11.' }],
+    catatan: 'Nambahi dan diferensiasi produk: kelompok memilih menggambar, menulis, atau berbicara. Kriterianya sama untuk ketiganya: benar, jelas, ada alasan. 5 menit bekerja, 2 menit bertukar karya dengan kelompok sebelah; yang memilih berbicara menyampaikannya saat bertukar. Ketuk Contoh hanya bila kelompok buntu. Karya yang belum selesai diteruskan di asrama.' },
 
   { tipe: 'refleksi', id: 'refleksi', waktu: 3, n: 'Tutup', p: 3, label: 'Refleksi', judul: 'Sekarang, seberapa penuh gelasmu?',
     tujuan: [{ t: 'Aku bisa menghitung nilai fungsi, juga untuk bilangan negatif.', ulang: 'mesin' }, { t: 'Aku bisa menggambar grafik dan tahu kapan titiknya dihubungkan.', ulang: 'eks2' }, { t: 'Aku bisa menemukan rumus fungsi linear dari dua nilainya.', ulang: 'eks3' }],

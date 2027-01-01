@@ -117,7 +117,7 @@ const SLIDES = [
     tanya: '<b>Apa yang membuat Fikri lupa tugasnya?</b> Pengalaman serupa pernahkah kamu alami saat libur?',
     catatan: 'Murid tidak membawa HP di asrama, jadi contoh diambil dari masa libur. Biarkan murid bercerita tanpa menghakimi. Pengalaman yang terlalu pribadi tidak perlu diceritakan di depan kelas.' },
 
-  { tipe: 'konsep', id: 'konsep3', waktu: 8, n: 'Niteni', p: 2, label: 'Konsep', judul: 'Memakai teknologi dengan bijak',
+  { tipe: 'konsep', id: 'konsep3', waktu: 7, n: 'Niteni', p: 2, label: 'Konsep', judul: 'Memakai teknologi dengan bijak',
     tab: [{ n: 'Pendidikan', h: '<p>Teknologi membantu belajar, tetapi notifikasi mengganggu konsentrasi. AI memudahkan, tetapi menyalin jawaban AI membuat kita malas berpikir.<br><b>Bijak</b>: batasi waktu layar, pakai AI untuk inspirasi, lalu kerjakan sendiri.</p>' },
           { n: 'Lingkungan', h: '<p>Gawai yang dibiarkan menyala memboroskan listrik. Gawai bekas yang dibuang sembarangan menjadi <b>limbah elektronik</b> yang mengandung timbal dan merkuri.<br><b>Bijak</b>: matikan perangkat setelah dipakai, perbaiki atau daur ulang gawai rusak.</p>' },
           { n: 'Kesehatan', h: '<p>Terlalu lama menatap layar bisa membuat mata lelah, punggung pegal, dan tidur terganggu.<br><b>Bijak</b>: istirahatkan mata, jaga postur, berhenti memakai gawai menjelang tidur, dan imbangi dengan gerak badan.</p>' },
@@ -125,7 +125,7 @@ const SLIDES = [
           { n: 'Mindfulness', h: '<p><b>Mindfulness</b> berarti sadar penuh atas apa yang sedang kita lakukan. Dengan sadar, kita yang mengendalikan teknologi, bukan teknologi yang mengendalikan kita.</p>' }],
     catatan: 'Sesuai buku bagian A.2 tentang penerapan mindfulness di empat bidang. Bila ada murid yang menunjukkan tanda kecanduan atau gangguan tidur yang serius, bicarakan secara pribadi dan libatkan wali kelas atau BK, bukan di depan kelas.' },
 
-  { tipe: 'pilah', id: 'eks3', waktu: 7, n: 'Nirokke', p: 2, label: 'Aktivitas', judul: 'Bidang mana yang terdampak?',
+  { tipe: 'pilah', id: 'eks3', waktu: 6, n: 'Nirokke', p: 2, label: 'Aktivitas', judul: 'Bidang mana yang terdampak?',
     soal: [{ n: 'Enam kebiasaan', tanya: 'Ketuk kartu, lalu pilih <b>bidang yang paling terdampak</b> oleh kebiasaan itu.', a: 'Satu kebiasaan bisa berdampak ke beberapa bidang, tetapi biasanya ada satu yang paling terasa. Mengenali bidangnya membantu memilih solusi.',
              pilihan: [['didik', 'Pendidikan'], ['ling', 'Lingkungan'], ['sehat', 'Kesehatan'], ['eko', 'Ekonomi']],
              kartu: [{ t: 'Menyalin jawaban AI untuk tugas liburan tanpa membacanya.', jawab: 'didik', alasan: 'Materinya tidak dipahami dan kemampuan berpikir tidak terasah.' },
@@ -136,7 +136,7 @@ const SLIDES = [
                      { t: 'Belajar sambil terus memeriksa notifikasi.', jawab: 'didik', alasan: 'Konsentrasi terpecah sehingga belajar tidak efektif.', salah: 'Yang paling terdampak di sini adalah hasil belajarnya.' }] }],
     catatan: 'Bila murid berargumen sebuah kartu juga masuk bidang lain, terima alasannya; tujuannya berpikir, bukan menghafal kunci.' },
 
-  { tipe: 'praktik', id: 'kel1', waktu: 17, n: 'Nirokke', p: 2, label: 'Kerja kelompok A02', judul: 'Gangguan digital dan solusinya',
+  { tipe: 'praktik', id: 'kel1', waktu: 15, n: 'Nirokke', p: 2, label: 'Kerja kelompok A02', judul: 'Gangguan digital dan solusinya',
     soal: [{ n: 'Tabel 3.1', tanya: 'Kerja kelompok 4 sampai 5 orang. Isi tabel di buku atau kertas plano.',
              langkah: [{ t: 'Bentuk kelompok. Salin kerangka Tabel 3.1 di kertas.', layar: '<table><tr><th>Gangguan digital</th><th>Dampak buruk</th><th>Solusi bijak</th><th>Dampak baik</th></tr><tr><td>Waktu layar berlebih</td><td>…</td><td>…</td><td>…</td></tr><tr><td>Transaksi daring tanpa pantauan orang tua</td><td>…</td><td>…</td><td>…</td></tr><tr><td>Perangkat tidak dimatikan</td><td>…</td><td>…</td><td>…</td></tr><tr><td>Akun palsu di media sosial</td><td>…</td><td>…</td><td>…</td></tr></table>' },
                { t: 'Isi empat baris itu bersama. Setiap anggota wajib mengusulkan minimal satu isian.', layar: 'Contoh baris 1:<br>Dampak negatif: mata lelah, tugas terbengkalai<br>Solusi: batasi waktu layar, pasang pengingat<br>Dampak positif: tidur cukup, tugas selesai' },
@@ -152,7 +152,7 @@ const SLIDES = [
              opsi: [{ t: '42 jam' }, { t: '17 jam', s: 'Itu 3 + 14; seharusnya dikalikan.' }, { t: '21 jam', s: 'Itu 3 × 7, baru satu pekan.' }, { t: '14 jam', s: 'Itu banyak hari, belum dikali 3 jam.' }] }],
     catatan: PENENTU_CAT },
 
-  { tipe: 'jalur', id: 'jalur2', waktu: 10, n: 'Nirokke', p: 2, label: 'Latihan bertingkat', judul: 'Isi gelasmu dari tempatmu sekarang', durasi: 480, banyak: [2, 2, 1], tag: 'bijak', soal: 'Kerjakan soal di tingkatmu. <b>Tulis yang diketahui dan satuannya.</b>', tugas: JALUR_TUGAS, catatan: '8 menit kerja, 2 menit mencocokkan. ' + JALUR_CAT },
+  { tipe: 'jalur', id: 'jalur2', waktu: 7, n: 'Nirokke', p: 2, label: 'Latihan bertingkat', judul: 'Isi gelasmu dari tempatmu sekarang', durasi: 300, banyak: [2, 2, 1], tag: 'bijak', soal: 'Kerjakan soal di tingkatmu. <b>Tulis yang diketahui dan satuannya.</b>', tugas: JALUR_TUGAS, catatan: '5 menit kerja, 2 menit mencocokkan. ' + JALUR_CAT },
 
   { tipe: 'juara', id: 'juara', waktu: 5, n: 'Nambahi', p: 2, label: 'Soal juara', judul: 'Pilih satu soal, pikirkan sampai tuntas', durasi: 240,
     aturan: 'Empat menit. Dua menit pertama tanpa petunjuk. Tulis yang sudah dicoba, termasuk yang gagal.',
@@ -163,6 +163,14 @@ const SLIDES = [
            { id: 'J-03', tp: 'TP2', judul: 'Rencana liburan sehat', t: 'Susun rencana harian pemakaian gawai untuk liburanmu (maksimal 2 jam sehari) yang tetap menyisakan waktu belajar, membantu orang tua, dan bergerak.<br><br><b>a.</b> Tulis jadwalnya.<br><b>b.</b> Hitung total waktu layarmu selama libur 14 hari.<br><b>c.</b> Bidang mana saja yang terbantu oleh rencanamu?', petunjuk: ['Total = jam per hari × 14.'],
              jawab: 'Jawaban beragam. Contoh: 1,5 jam sehari × 14 = 21 jam. Bidang yang terbantu: kesehatan (tidur cukup), pendidikan (tugas selesai), ekonomi (tidak boros kuota).' }],
     catatan: 'J-01 memakai rumus energi listrik dari mata pelajaran IPA. Angka daya komputer di sini contoh untuk latihan, bukan data lab yang sebenarnya.' },
+
+  { tipe: 'karya', id: 'karya', waktu: 7, n: 'Nambahi', p: 2, label: 'Karya', judul: 'Pilih bentuk karyamu', durasi: 300,
+    soal: 'Tunjukkan pemahamanmu dengan cara yang paling kamu sukai. Kelompok 3 atau 4 santri, cukup setengah halaman buku.',
+    pilihan: [
+      { t: '<b>Poster alur</b> input, proses, output, dan penyimpanan dari satu kegiatan.', c: 'Kasir koperasi: ketik harga, jumlahkan, cetak struk, lalu simpan catatannya.' },
+      { t: '<b>Kartu keluhan komputer</b>. Teman menebak penyebab dan solusinya.', c: '"Komputer lambat saat banyak tab dibuka." Penyebab: RAM penuh. Solusi: tutup tab yang tidak dipakai.' },
+      { t: 'Sampaikan <b>satu dampak baik, satu dampak buruk</b>, dan satu aturan usulanmu.', c: 'Baik: mudah mencari materi. Buruk: kurang tidur saat liburan. Aturan: HP disimpan sebelum pukul 21.00.' }],
+    catatan: 'Nambahi dan diferensiasi produk: kelompok memilih menggambar, menulis, atau berbicara. Kriterianya sama untuk ketiganya: benar, jelas, ada alasan. 5 menit bekerja, 2 menit bertukar karya dengan kelompok sebelah; yang memilih berbicara menyampaikannya saat bertukar. Ketuk Contoh hanya bila kelompok buntu. Karya yang belum selesai diteruskan di asrama.' },
 
   { tipe: 'refleksi', id: 'refleksi', waktu: 3, n: 'Tutup', p: 2, label: 'Refleksi', judul: 'Sekarang, seberapa penuh gelasmu?',
     tujuan: [{ t: 'Aku bisa menjelaskan input, proses, output, dan penyimpanan.', ulang: 'eks1' }, { t: 'Aku bisa memilih solusi untuk masalah dasar komputer.', ulang: 'eks2' }, { t: 'Aku bisa menyusun cara memakai teknologi dengan bijak.', ulang: 'eks3' }],
