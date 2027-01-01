@@ -8,7 +8,7 @@
    ===================================================================== */
 const CONFIG = {
   judul: 'Korespondensi Satu-satu', mapel: 'Matematika', kelas: 'VIII', fase: 'D',
-  guru: 'Pak Hazz', sekolah: 'MTs An-Nawawi 01 Berjan', jenjang: 'mts',
+  guru: 'Pak Hazz', sekolah: 'MTs An-Nawawi 01 Berjan', jenjang: 'mts', model: 'discovery',
   id: 'korespondensi', singkat: 'Korespondensi', pertemuan: 2, jp: 2, menitJP: 35, positif: true,
   tp: { TP1: 'Menjelaskan korespondensi satu-satu dan membedakannya dengan fungsi yang bukan korespondensi satu-satu.', TP2: 'Menentukan banyak korespondensi satu-satu antara dua himpunan dengan faktorial.' },
   kbc: { cinta: ['Cinta Diri dan Sesama Manusia', 'Cinta Ilmu'], dpl: ['Kolaborasi', 'Penalaran kritis'],

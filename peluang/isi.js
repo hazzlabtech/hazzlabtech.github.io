@@ -10,7 +10,7 @@
    ===================================================================== */
 const CONFIG = {
   judul: 'Peluang dan Pemilihan Sampel', mapel: 'Matematika', kelas: 'IX', fase: 'D',
-  guru: 'Pak Hazz', sekolah: 'MTs An-Nawawi 01 Berjan', jenjang: 'mts',
+  guru: 'Pak Hazz', sekolah: 'MTs An-Nawawi 01 Berjan', jenjang: 'mts', model: 'discovery',
   id: 'peluang', singkat: 'Peluang', pertemuan: 4, jp: 2, menitJP: 35,
   tp: { TP1: 'Menentukan ruang sampel dan peluang teoretis suatu kejadian, termasuk rentang nilai peluang.', TP2: 'Menentukan frekuensi relatif (peluang empiris) dan menjelaskan hubungannya dengan peluang teoretis.', TP3: 'Menentukan frekuensi harapan suatu kejadian dan memakainya dalam masalah.', TP4: 'Membedakan populasi dan sampel, serta menilai apakah cara memilih sampel menghasilkan sampel yang acak dan representatif.' },
   kbc: { cinta: ['Cinta Ilmu', 'Cinta Diri dan Sesama Manusia'], dpl: ['Penalaran kritis', 'Kewargaan'],

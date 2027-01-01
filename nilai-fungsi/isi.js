@@ -8,7 +8,7 @@
    ===================================================================== */
 const CONFIG = {
   judul: 'Nilai Fungsi dan Grafik', mapel: 'Matematika', kelas: 'VIII', fase: 'D',
-  guru: 'Pak Hazz', sekolah: 'MTs An-Nawawi 01 Berjan', jenjang: 'mts',
+  guru: 'Pak Hazz', sekolah: 'MTs An-Nawawi 01 Berjan', jenjang: 'mts', model: 'discovery',
   id: 'nilai-fungsi', singkat: 'Nilai fungsi', pertemuan: 3, jp: 2, menitJP: 35, positif: false,
   tp: { TP1: 'Menghitung nilai fungsi dan daerah hasilnya dengan substitusi, termasuk untuk bilangan negatif.', TP2: 'Menggambar grafik fungsi pada bidang Cartesius dan menentukan apakah grafiknya berupa titik-titik atau garis.', TP3: 'Menentukan rumus fungsi linear dari dua nilai fungsinya dan memakainya pada masalah sehari-hari.' },
   kbc: { cinta: ['Cinta Lingkungan', 'Cinta Ilmu'], dpl: ['Penalaran kritis', 'Kewargaan'],

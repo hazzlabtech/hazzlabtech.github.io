@@ -10,7 +10,7 @@
    ===================================================================== */
 const CONFIG = {
   judul: 'Kesebangunan', mapel: 'Matematika', kelas: 'IX', fase: 'D',
-  guru: 'Pak Hazz', sekolah: 'MTs An-Nawawi 01 Berjan', jenjang: 'mts',
+  guru: 'Pak Hazz', sekolah: 'MTs An-Nawawi 01 Berjan', jenjang: 'mts', model: 'discovery',
   id: 'sebangun', singkat: 'Sebangun', pertemuan: 3, jp: 2, menitJP: 35,
   tp: { TP1: 'Menjelaskan syarat dua bangun datar sebangun dan menentukan faktor skala serta panjang sisi yang belum diketahui.', TP2: 'Menentukan syarat dua segitiga sebangun dan memakai perbandingan sisi, termasuk segitiga dengan garis sejajar.', TP3: 'Menyelesaikan masalah sehari-hari dengan kesebangunan, seperti tinggi benda dari bayangannya dan jarak yang sulit diukur.' },
   kbc: { cinta: ['Cinta Ilmu', 'Cinta Allah Swt. dan Rasul-Nya'], dpl: ['Penalaran kritis', 'Kemandirian'],

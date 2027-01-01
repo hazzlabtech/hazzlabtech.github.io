@@ -12,7 +12,7 @@
    ===================================================================== */
 const CONFIG = {
   judul: 'Modul, Fungsi, dan Library', mapel: 'Informatika', kelas: 'IX', fase: 'D',
-  guru: 'Pak Hazz', sekolah: 'MTs An-Nawawi 01 Berjan', jenjang: 'mts',
+  guru: 'Pak Hazz', sekolah: 'MTs An-Nawawi 01 Berjan', jenjang: 'mts', model: 'langsung',
   id: 'modul-library', singkat: 'Modul dan Library', pertemuan: 4, jp: 2, menitJP: 35,
   tp: { TP1: 'Membuat program pemrograman visual blok yang terdiri atas beberapa modul berparameter dan menjelaskan cara modul utama memanggil modul lain.',
         TP2: 'Membedakan function dan procedure, lalu menyusun dan memakai library modul untuk menghitung luas dan keliling bangun datar.' },

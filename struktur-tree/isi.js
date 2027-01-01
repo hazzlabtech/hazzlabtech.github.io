@@ -10,7 +10,7 @@
    ===================================================================== */
 const CONFIG = {
   judul: 'Struktur Data Tree', mapel: 'Informatika', kelas: 'IX', fase: 'D',
-  guru: 'Pak Hazz', sekolah: 'MTs An-Nawawi 01 Berjan', jenjang: 'mts',
+  guru: 'Pak Hazz', sekolah: 'MTs An-Nawawi 01 Berjan', jenjang: 'mts', model: 'discovery',
   id: 'struktur-tree', singkat: 'Struktur Data Tree', pertemuan: 2, jp: 2, menitJP: 35,
   tp: { TP1: 'Menjelaskan struktur data tree (akar, simpul, parent, child, daun) dan menyusun tree dari data bertingkat.', TP2: 'Menelusuri struktur data tree untuk menyelesaikan masalah dan menentukan keputusan berdasarkan aturan.' },
   kbc: { cinta: ['Cinta Ilmu', 'Cinta Lingkungan'], dpl: ['Penalaran kritis', 'Kreativitas'],

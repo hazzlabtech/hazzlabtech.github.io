@@ -10,7 +10,7 @@
    ===================================================================== */
 const CONFIG = {
   judul: 'Lingkaran', mapel: 'Matematika', kelas: 'IX', fase: 'D',
-  guru: 'Pak Hazz', sekolah: 'MTs An-Nawawi 01 Berjan', jenjang: 'mts',
+  guru: 'Pak Hazz', sekolah: 'MTs An-Nawawi 01 Berjan', jenjang: 'mts', model: 'discovery',
   id: 'lingkaran', singkat: 'Lingkaran', pertemuan: 3, jp: 2, menitJP: 35,
   tp: { TP1: 'Menjelaskan unsur lingkaran dan π sebagai perbandingan keliling dengan diameter, lalu menentukan keliling lingkaran.', TP2: 'Menentukan luas lingkaran dan memakainya dalam masalah.', TP3: 'Menentukan panjang busur dan luas juring berdasarkan sudut pusat, serta memakainya dalam masalah.' },
   kbc: { cinta: ['Cinta Diri dan Sesama Manusia', 'Cinta Ilmu'], dpl: ['Penalaran kritis', 'Kolaborasi'],

@@ -12,7 +12,7 @@
    ===================================================================== */
 const CONFIG = {
   judul: 'Serangan Siber', mapel: 'Informatika', kelas: 'IX', fase: 'D',
-  guru: 'Pak Hazz', sekolah: 'MTs An-Nawawi 01 Berjan', jenjang: 'mts',
+  guru: 'Pak Hazz', sekolah: 'MTs An-Nawawi 01 Berjan', jenjang: 'mts', model: 'pbl',
   id: 'serangan-siber', singkat: 'Serangan Siber', pertemuan: 2, jp: 2, menitJP: 35,
   tp: { TP1: 'Menjelaskan jenis malware (virus, worm, ransomware, trojan horse, backdoor, spyware) dan dampaknya, serta cara mencegah dan menanganinya dengan antivirus, firewall, dan backup.',
         TP2: 'Mengenali serangan phishing, DDoS, man in the middle, dan serangan kata sandi, lalu menentukan cara menghadapinya.' },

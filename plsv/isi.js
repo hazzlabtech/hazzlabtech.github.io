@@ -10,7 +10,7 @@
    ===================================================================== */
 const CONFIG = {
   judul: 'Persamaan Linear Satu Variabel (PLSV)', mapel: 'Matematika', kelas: 'VIII', fase: 'D',
-  guru: 'Pak Hazz', sekolah: 'MTs An-Nawawi 01 Berjan', jenjang: 'mts',          // 'sd' | 'mts' | 'sma' mengubah warna dan sudut
+  guru: 'Pak Hazz', sekolah: 'MTs An-Nawawi 01 Berjan', jenjang: 'mts', model: 'discovery',          // 'sd' | 'mts' | 'sma' mengubah warna dan sudut
   id: 'plsv', singkat: 'PLSV', pertemuan: 2, jp: 2, menitJP: 35, positif: true,   // 2 pertemuan x 2 JP x 35 menit = 140 menit (jam pelajaran madrasah 07.20 sampai 07.55). positif: semua jawaban hitungan > 0
   tp: { TP1: 'Memaknai variabel dan penyelesaian persamaan memakai model neraca.', TP2: 'Menyelesaikan PLSV dengan prinsip kesetaraan, lengkap dengan alasan tiap langkah.', TP3: 'Menyusun dan menyelesaikan model PLSV dari masalah sehari-hari, lalu memeriksa jawaban.' },
   kbc: { cinta: ['Cinta Allah Swt. dan Rasul-Nya', 'Cinta Diri dan Sesama Manusia'], dpl: ['Keimanan dan ketakwaan terhadap Tuhan Yang Maha Esa', 'Penalaran kritis'],

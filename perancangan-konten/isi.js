@@ -12,7 +12,7 @@
    ===================================================================== */
 const CONFIG = {
   judul: 'Perancangan Konten', mapel: 'Informatika', kelas: 'IX', fase: 'D',
-  guru: 'Pak Hazz', sekolah: 'MTs An-Nawawi 01 Berjan', jenjang: 'mts',
+  guru: 'Pak Hazz', sekolah: 'MTs An-Nawawi 01 Berjan', jenjang: 'mts', model: 'pjbl',
   id: 'perancangan-konten', singkat: 'Perancangan Konten', pertemuan: 2, jp: 2, menitJP: 35,
   tp: { TP1: 'Menjelaskan langkah-langkah perancangan konten digital, dari menentukan tujuan dan audiens sampai evaluasi, serta memakai kecerdasan artifisial (KA) secara bijak dan jujur.',
         TP2: 'Merancang dan membuat konten digital sederhana berupa poster kampanye yang sesuai tujuan dan audiens, lalu memeriksa dan mengevaluasinya.' },

@@ -11,7 +11,7 @@
    ===================================================================== */
 const CONFIG = {
   judul: 'Translasi (Pergeseran)', mapel: 'Matematika', kelas: 'IX', fase: 'D',
-  guru: 'Pak Hazz', sekolah: 'MTs An-Nawawi 01 Berjan', jenjang: 'mts',          // 'sd' | 'mts' | 'sma' mengubah warna dan sudut
+  guru: 'Pak Hazz', sekolah: 'MTs An-Nawawi 01 Berjan', jenjang: 'mts', model: 'discovery',          // 'sd' | 'mts' | 'sma' mengubah warna dan sudut
   id: 'translasi', singkat: 'Translasi', pertemuan: 2, jp: 2, menitJP: 35,   // 2 pertemuan x 2 JP x 35 menit = 140 menit (jam pelajaran madrasah 07.20 sampai 07.55)
   tp: { TP1: 'Menentukan koordinat bayangan titik hasil translasi T(a, b) pada bidang Kartesius.', TP2: 'Menentukan bayangan garis dan bangun datar hasil translasi serta menjelaskan sifatnya.', TP3: 'Menyelesaikan masalah kontekstual yang berkaitan dengan translasi.' },
   kbc: { cinta: ['Cinta Diri dan Sesama Manusia', 'Cinta Lingkungan'], dpl: ['Kolaborasi', 'Penalaran kritis'],

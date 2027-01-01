@@ -9,7 +9,7 @@
    ===================================================================== */
 const CONFIG = {
   judul: 'Refleksi (Pencerminan)', mapel: 'Matematika', kelas: 'IX', fase: 'D',
-  guru: 'Pak Hazz', sekolah: 'MTs An-Nawawi 01 Berjan', jenjang: 'mts',
+  guru: 'Pak Hazz', sekolah: 'MTs An-Nawawi 01 Berjan', jenjang: 'mts', model: 'discovery',
   id: 'refleksi', singkat: 'Refleksi', pertemuan: 2, jp: 2, menitJP: 35,
   tp: { TP1: 'Menentukan koordinat bayangan titik dan bangun datar hasil refleksi terhadap sumbu x, sumbu y, dan titik asal.', TP2: 'Menentukan bayangan hasil refleksi terhadap garis y = x dan garis y = −x, serta menjelaskan sifat-sifat refleksi.', TP3: 'Menyelesaikan masalah yang berkaitan dengan refleksi, termasuk menentukan cermin dari titik dan bayangannya.' },
   kbc: { cinta: ['Cinta Allah Swt. dan Rasul-Nya', 'Cinta Diri dan Sesama Manusia'], dpl: ['Penalaran kritis', 'Kreativitas'],

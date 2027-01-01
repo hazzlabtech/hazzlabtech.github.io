@@ -11,7 +11,7 @@
    ===================================================================== */
 const CONFIG = {
   judul: 'Bilangan Berpangkat', mapel: 'Matematika', kelas: 'VIII', fase: 'D',
-  guru: 'Pak Hazz', sekolah: 'MTs An-Nawawi 01 Berjan', jenjang: 'mts',
+  guru: 'Pak Hazz', sekolah: 'MTs An-Nawawi 01 Berjan', jenjang: 'mts', model: 'discovery',
   id: 'bilangan-berpangkat', singkat: 'Bilangan Berpangkat', pertemuan: 4, jp: 2, menitJP: 35,
   tp: { TP1: 'Menjelaskan arti bilangan berpangkat dan memakai sifat perkalian, pembagian, dan perpangkatan bilangan berpangkat.', TP2: 'Menentukan nilai bilangan berpangkat nol, berpangkat negatif, dan pecahan berpangkat.', TP3: 'Mengubah pangkat pecahan ke bentuk akar, menyederhanakan, dan mengoperasikan bentuk akar.', TP4: 'Merasionalkan penyebut bentuk akar dan menuliskan bilangan sangat besar atau sangat kecil dalam bentuk baku.' },
   kbc: { cinta: ['Cinta Allah Swt. dan Rasul-Nya', 'Cinta Ilmu'], dpl: ['Penalaran kritis', 'Komunikasi'],

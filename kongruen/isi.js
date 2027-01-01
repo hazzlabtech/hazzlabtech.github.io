@@ -10,7 +10,7 @@
    ===================================================================== */
 const CONFIG = {
   judul: 'Kekongruenan', mapel: 'Matematika', kelas: 'IX', fase: 'D',
-  guru: 'Pak Hazz', sekolah: 'MTs An-Nawawi 01 Berjan', jenjang: 'mts',
+  guru: 'Pak Hazz', sekolah: 'MTs An-Nawawi 01 Berjan', jenjang: 'mts', model: 'discovery',
   id: 'kongruen', singkat: 'Kongruen', pertemuan: 2, jp: 2, menitJP: 35,
   tp: { TP1: 'Menjelaskan arti dua bangun kongruen dan menentukan panjang sisi serta besar sudut yang bersesuaian.', TP2: 'Menjelaskan dan memakai syarat dua segitiga kongruen (s.s.s, s.sd.s, sd.s.sd, sd.sd.s).', TP3: 'Menyelesaikan masalah sehari-hari yang berkaitan dengan kekongruenan.' },
   kbc: { cinta: ['Cinta Diri dan Sesama Manusia', 'Cinta Allah Swt. dan Rasul-Nya'], dpl: ['Penalaran kritis', 'Kolaborasi'],

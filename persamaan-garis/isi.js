@@ -10,7 +10,7 @@
    ===================================================================== */
 const CONFIG = {
   judul: 'Persamaan Garis Lurus', mapel: 'Matematika', kelas: 'VIII', fase: 'D',
-  guru: 'Pak Hazz', sekolah: 'MTs An-Nawawi 01 Berjan', jenjang: 'mts',
+  guru: 'Pak Hazz', sekolah: 'MTs An-Nawawi 01 Berjan', jenjang: 'mts', model: 'discovery',
   id: 'persamaan-garis', singkat: 'Persamaan garis', pertemuan: 4, jp: 2, menitJP: 35, positif: false,
   tp: { TP1: 'Menentukan persamaan garis yang melalui satu titik dengan gradien tertentu.', TP2: 'Menentukan persamaan garis yang melalui dua titik.', TP3: 'Menentukan persamaan garis yang sejajar atau tegak lurus garis lain dan menuliskannya dalam bentuk lain.', TP4: 'Menyusun persamaan garis dari situasi sehari-hari dan memakainya untuk menjawab pertanyaan.' },
   kbc: { cinta: ['Cinta Lingkungan', 'Cinta Diri dan Sesama Manusia'], dpl: ['Penalaran kritis', 'Kemandirian'],

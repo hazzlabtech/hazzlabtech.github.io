@@ -43,7 +43,7 @@ document.body.insertAdjacentHTML('afterbegin', `
 
 <dialog id="dg" aria-labelledby="dgt">
   <div class="dh"><h2 id="dgt">Panel guru</h2><button class="btn o s" data-x>Tutup ✕</button></div>
-  <div class="tabs" role="tablist"><button class="chip" role="tab" data-tab="alat" aria-selected="true">Alat kelas</button><button class="chip" role="tab" data-tab="cat" aria-selected="false">Catatan slide</button><button class="chip" role="tab" data-tab="wkt" aria-selected="false">Rencana waktu</button><button class="chip" role="tab" data-tab="pkt" aria-selected="false">Generator paket soal</button></div>
+  <div class="tabs" role="tablist"><button class="chip" role="tab" data-tab="alat" aria-selected="true">Alat kelas</button><button class="chip" role="tab" data-tab="cat" aria-selected="false">Catatan slide</button><button class="chip" role="tab" data-tab="wkt" aria-selected="false">Rencana waktu</button><button class="chip" role="tab" data-tab="mdl" aria-selected="false" id="t-mdl" hidden>Model dan diferensiasi</button><button class="chip" role="tab" data-tab="pkt" aria-selected="false">Generator paket soal</button></div>
   <section data-p="alat" style="display:grid;gap:12px">
     <label><input type="checkbox" id="o-kunci"> <b>Tampilkan kunci jawaban.</b> <span class="soft">Matikan sebelum siswa mengerjakan.</span></label>
     <label>Tampilan jenjang <select id="o-jenjang"><option value="sd">SD</option><option value="mts">MTs</option><option value="sma">SMA/SMK</option></select></label>
@@ -56,6 +56,7 @@ document.body.insertAdjacentHTML('afterbegin', `
   </section>
   <section data-p="cat" hidden><p class="eb" id="cat-meta"></p><p id="cat-isi" class="lead"></p><p class="soft" id="kisi" style="margin-top:1em"></p></section>
   <section data-p="wkt" hidden><p class="soft" id="wkt-ket" aria-live="polite"></p><div style="overflow-x:auto"><table id="wkt-tab"></table></div></section>
+  <section data-p="mdl" hidden><div id="mdl-isi"></div></section>
   <section data-p="pkt" hidden>
     <p class="soft">Buat paket soal acak berjenjang dari bank soal. Soal hitungan memakai angka baru setiap kali dibuat.</p>
     <div class="aksi" style="margin:10px 0">
@@ -184,6 +185,54 @@ const DIAM = matchMedia('(prefers-reduced-motion: reduce)');
 function pewaktu() { let a = []; return { nanti(f, ms) { if (DIAM.matches) { f(); return; } const id = setTimeout(f, ms); a.push(id); TIM.add(id); }, batal() { a.forEach(clearTimeout); a = []; } }; }
 
 
+/* ---------- Model pembelajaran: CONFIG.model = 'discovery' | 'pbl' | 'pjbl' | 'langsung'. Pilih yang cocok dengan alur slidenya. ----------
+   Tiap sintaks: [nama, kegiatan, f(slide, indeks) yang memilih slide]. Nomor slide di Panel guru dihitung otomatis dari SLIDES. */
+const MAIN_ = (s, i) => s.tipe === 'kelompokkan' && !SLIDES.slice(0, i).some(x => x.p === s.p && x.tipe === 'konsep');   // mengelompokkan sebelum konsep = eksplorasi
+const TP_ = (...t) => s => t.includes(s.tipe), AWAL_ = s => s.tipe === 'ingat' && s.n === 'Ingat', AKHIR_ = s => s.tipe === 'refleksi' || (s.tipe === 'ingat' && s.n !== 'Ingat');
+const UMUM_ = ['judul', 'materi', 'cek', 'cerita', 'ingat', 'jembatan', 'konsep', 'flipcard', 'langkah', 'lengkapi', 'variasi', 'tinjau', 'benar-salah', 'pasangkan', 'kelompokkan', 'urutkan', 'pilah', 'penentu', 'jalur', 'juara', 'diskusi', 'lkpd', 'kuis', 'refleksi', 'rekap', 'praktik', 'latihan'];
+const ALAT_ = (s, i) => !UMUM_.includes(s.tipe) || MAIN_(s, i), LANJUT_ = (s, i) => s.tipe === 'praktik' && SLIDES.slice(0, i).some(x => x.p === s.p && x.tipe === 'penentu');
+const MODEL = {
+  discovery: { n: 'Discovery Learning', arti: 'amati, coba, lalu temukan sendiri aturannya', s: [
+    ['Stimulasi', 'Murid mengamati kejadian sehari-hari atau mengingat pelajaran sebelumnya. Guru belum menjelaskan rumus.', s => TP_('cerita', 'jembatan')(s) || AWAL_(s)],
+    ['Identifikasi masalah', 'Murid menulis dugaan atas pertanyaan di akhir cerita atau di awal eksplorasi.', (s, i) => TP_('cerita')(s) || ALAT_(s, i)],
+    ['Pengumpulan data', 'Murid mencoba lewat alat di layar dan mencatat hasilnya di buku.', ALAT_],
+    ['Pengolahan data', 'Murid mencari pola dari catatannya, lalu membandingkan dengan bagian Temuan.', ALAT_],
+    ['Pembuktian', 'Temuan murid dicocokkan dengan konsep dan istilah yang tepat.', TP_('konsep', 'flipcard')],
+    ['Generalisasi', 'Murid memakai aturan yang ditemukan pada soal lain, sesuai jalurnya.', (s, i) => TP_('langkah', 'lengkapi', 'variasi', 'tinjau', 'benar-salah', 'pasangkan', 'kelompokkan', 'penentu', 'jalur', 'juara', 'diskusi', 'lkpd')(s) && !MAIN_(s, i)]] },
+  pbl: { n: 'Problem-Based Learning', arti: 'berangkat dari masalah nyata, lalu cari jalan keluarnya', s: [
+    ['Orientasi pada masalah', 'Murid membaca kasus, lalu menulis dugaan penyebab dan jalan keluarnya.', TP_('cerita')],
+    ['Mengorganisasi murid untuk belajar', 'Murid mengetahui jalurnya dari cek awal dan mengumpulkan bekal konsep untuk membahas kasus.', TP_('cek', 'konsep')],
+    ['Membimbing penyelidikan', 'Murid memilah contoh, menguji dugaan, dan memberi alasan. Guru berkeliling dan bertanya balik.', (s, i) => TP_('pilah', 'benar-salah', 'urutkan')(s) || ALAT_(s, i) || (s.tipe === 'diskusi' && s.n !== 'Nambahi')],
+    ['Mengembangkan dan menyajikan hasil', 'Murid mengerjakan solusi, lalu menyampaikan atau mencocokkan hasilnya.', s => TP_('praktik', 'jalur', 'juara')(s) || (s.tipe === 'diskusi' && s.n === 'Nambahi')],
+    ['Menganalisis dan mengevaluasi', 'Kelas memeriksa pemahaman, lalu kembali ke kasus awal: apakah jalan keluarnya sudah tepat?', s => s.tipe === 'penentu' || AKHIR_(s)]] },
+  pjbl: { n: 'Project-Based Learning', arti: 'belajar sambil membuat karya', s: [
+    ['Pertanyaan mendasar', 'Murid membandingkan contoh karya dan menemukan apa yang membuatnya berhasil.', TP_('cerita')],
+    ['Merancang proyek', 'Murid mempelajari langkah perancangan dan menentukan tujuan serta sasaran karyanya.', TP_('konsep', 'urutkan', 'pilah')],
+    ['Menyusun jadwal', 'Guru menyampaikan batas waktu tiap langkah praktik sebelum murid mulai.', TP_('praktik')],
+    ['Memantau kemajuan', 'Murid membuat karya. Guru berkeliling dan memeriksa kemajuannya.', TP_('praktik')],
+    ['Menguji hasil', 'Karya dan pemahaman murid diperiksa.', TP_('penentu', 'jalur', 'benar-salah')],
+    ['Mengevaluasi pengalaman', 'Murid menulis apa yang berhasil dan apa yang akan diperbaiki.', AKHIR_]] },
+  langsung: { n: 'Pembelajaran Langsung', arti: 'lihat contoh, berlatih bersama, lalu kerjakan sendiri', s: [
+    ['Menyampaikan tujuan dan menyiapkan murid', 'Guru membacakan tujuan dan mengaitkannya dengan cerita atau pelajaran sebelumnya.', s => s.id === 'tujuan' || s.tipe === 'cerita' || AWAL_(s)],
+    ['Mendemonstrasikan', 'Guru menjelaskan konsep dan menjalankan contoh langkah demi langkah.', s => TP_('konsep', 'jalanmodul', 'terjemah')(s)],
+    ['Membimbing latihan', 'Murid berlatih mengikuti langkah di layar. Guru berkeliling.', (s, i) => TP_('benar-salah', 'pilah', 'telusur')(s) || (s.tipe === 'praktik' && !LANJUT_(s, i))],
+    ['Mengecek pemahaman', 'Jawaban kartu A-B-C-D menentukan lanjut atau diulas dulu.', TP_('penentu')],
+    ['Latihan lanjutan', 'Murid mengerjakan sendiri sesuai jalurnya.', (s, i) => TP_('jalur', 'juara')(s) || LANJUT_(s, i)]] } };
+const ADA_JALUR = SLIDES.some(s => s.tipe === 'jalur');
+function isiModel() {
+  const m = MODEL[CONFIG.model]; $('#t-mdl').hidden = !m; if (!m) return;
+  const tombol = f => { const a = {}; SLIDES.forEach((s, i) => { if (s.p && f(s, i)) (a[s.p] = a[s.p] || []).push(i); }); const k = Object.keys(a);
+    return k.length ? k.map(p => `<div class="mdl-p">${CONFIG.pertemuan > 1 ? `<small>P${p}</small> ` : ''}${a[p].map(i => `<button type="button" class="btn o s" data-ke="${i}" title="${esc(polos(SLIDES[i].judul || ''))}">${i + 1}</button>`).join(' ')}</div>`).join('') : '<span class="soft">Tidak ada slide khusus</span>'; };
+  const produk = s => /diferensiasi produk/i.test(s.catatan || '');
+  const dif = [['Asesmen awal', 'Hasil cek awal menempatkan murid di jalur ' + JALUR.map(j => `<b>${j.n}</b> (${j.b})`).join(', ') + '. Jalur bukan label tetap; murid pindah begitu siap.', TP_('cek')],
+    ['Proses', 'Tujuannya sama, titik mulai dan bantuannya berbeda di latihan bertingkat. Dampingi dulu kelompok Mengisi.', TP_('jalur')],
+    ['Keputusan di tengah pelajaran', 'Jawaban kartu A-B-C-D menunjukkan apakah kelas siap lanjut atau perlu ulasan.', TP_('penentu')],
+    SLIDES.some(produk) ? ['Produk', 'Kelompok memilih bentuk karyanya; kriteria penilaiannya sama.', produk] : ['Produk', 'Slide materi ini belum menyediakan pilihan bentuk karya. Bila perlu, guru dapat memberi pilihan sendiri, misalnya poster, penjelasan lisan, atau soal buatan murid.', null]];
+  const baris = (a, no) => `<tr><td>${no ? no + '. ' : ''}<b>${a[0]}</b></td><td>${a[1]}</td><td>${a[2] ? tombol(a[2]) : '<span class="soft">Belum ada</span>'}</td></tr>`;
+  const tabel = (h, r) => `<div style="overflow-x:auto"><table class="mdl-t"><thead><tr><th>${h}</th><th>Kegiatan</th><th>Nomor slide</th></tr></thead><tbody>${r}</tbody></table></div>`;
+  $('#mdl-isi').innerHTML = `<p><b>${m.n}</b>: ${m.arti}. Ketuk nomor untuk membuka slidenya.</p>${tabel('Sintaks', m.s.map((a, i) => baris(a, i + 1)).join(''))}${ADA_JALUR ? `<h3 style="margin:1em 0 .3em">Pembelajaran berdiferensiasi (menurut kesiapan belajar)</h3>${tabel('Bagian', dif.map(a => baris(a)).join(''))}` : ''}`;
+}
+
 /* ---------- Bank soal dari spreadsheet: ID yang sama menggantikan soal bawaan, ID baru menambah, Aktif = tidak mematikan ---------- */
 const SHEET_SOAL = Sheet.untuk(CONFIG.id);
 SHEET_SOAL.latihan.forEach(b => { const i = BANK.findIndex(x => x.id === b.id); if (i < 0) BANK.push(b); else BANK[i] = { ...BANK[i], ...b }; });
@@ -202,7 +251,8 @@ const RENDER = {
   materi(s, el) {
     const k = s.id === 'tujuan' && CONFIG.kbc;
     el.innerHTML = kpl(s) + `<ol class="kol">${s.poin.map((p, i) => `<li class="kartu"><b style="color:var(--acc)">${s.penanda === 'TP' ? 'TP' + (i + 1) : '•'}</b> ${p}</li>`).join('')}</ol>`
-      + (k ? `<div class="kbc"><span><b>Panca Cinta:</b> ${k.cinta.map(c => `<span class="kc">${c}</span>`).join(' ')}</span><span><b>Profil lulusan:</b> ${k.dpl.join(', ')}</span></div>` : '');
+      + (k ? `<div class="kbc"><span><b>Panca Cinta:</b> ${k.cinta.map(c => `<span class="kc">${c}</span>`).join(' ')}</span><span><b>Profil lulusan:</b> ${k.dpl.join(', ')}</span></div>` : '')
+      + (s.id === 'tujuan' && MODEL[CONFIG.model] ? `<div class="kbc mdl"><span><b>Model belajar:</b> <span class="kc">${MODEL[CONFIG.model].n}</span> ${MODEL[CONFIG.model].arti}</span>${ADA_JALUR ? `<span><b>Berdiferensiasi:</b> tiga jalur sesuai kesiapan (${JALUR.map(j => j.n).join(', ')})</span>` : ''}</div>` : '');
   },
   simulasi(s, el) {
     const v = {}, rows = [], MAXB = 8; let sudah = false, buka = !s.tebak, alat = null;
@@ -573,6 +623,7 @@ function tampilTahap(i) { const pt = pitaKini().p; $$('.tahap').forEach((b, k) =
 if (CONFIG.kbc) { const k = CONFIG.kbc, t = SLIDES.find(s => s.id === 'tujuan'), r = SLIDES.find(s => s.tipe === 'refleksi');
   if (t) t.catatan = `${t.catatan || ''} KBC. Topik Panca Cinta: ${k.cinta.join(' dan ')}. Materi integrasi KBC: ${k.integrasi} Dimensi profil lulusan: ${k.dpl.join(' dan ')}.`.trim();
   if (r && k.nilai) r.catatan = `${r.catatan || ''} Renungan (KBC) dibahas lisan 1 menit setelah tiket keluar; tidak dinilai.`.trim(); }
+if (MODEL[CONFIG.model]) { const t = SLIDES.find(s => s.id === 'tujuan'); if (t) t.catatan = `${t.catatan || ''} Model pembelajaran: ${MODEL[CONFIG.model].n}. Sintaks, nomor slide, dan diferensiasinya ada di Panel guru, tab Model dan diferensiasi.`.trim(); }
 function renderSemua() {
   TIM.forEach(clearInterval); TIM.clear(); TIM_PN.forEach(clearInterval); TIM_PN.clear(); stage.innerHTML = ''; ONSHOW.length = 0;
   SLIDES.forEach((s, i) => { const el = document.createElement('section'); el.className = 'slide'; el.dataset.tipe = s.tipe; el.hidden = true; el.setAttribute('aria-label', `Slide ${i + 1}: ${polos(s.judul || '')}`);
@@ -595,8 +646,9 @@ function bukaMenu() { const tot = SLIDES.reduce((a, s) => a + (s.waktu || 0), 0)
   $('#mg').innerHTML = SLIDES.map((s, i) => `${PITA && (!i || SLIDES[i - 1].p !== s.p) ? `<h3>${s.p ? 'Pertemuan ' + s.p : 'Tambahan'}</h3>` : ''}<button type="button" data-ke="${i}" ${i === S.aktif ? 'aria-current="true"' : ''}><small>${i + 1} · ${s.n}${s.p ? ' · Pertemuan ' + s.p : ''} · ${s.label || s.tipe}${s.waktu ? ' · ' + s.waktu + ' mnt' : ''}</small>${esc(polos(s.judul || ''))}</button>`).join(''); dm.showModal(); }
 function tabGuru(n) { $$('[data-tab]', dg).forEach(b => b.setAttribute('aria-selected', b.dataset.tab === n)); $$('[data-p]', dg).forEach(p => p.hidden = p.dataset.p !== n); }
 function bukaGuru(n = 'alat') { const s = SLIDES[S.aktif]; $('#cat-meta').textContent = `Slide ${S.aktif + 1} · ${s.label || s.tipe}${s.waktu ? ' · sekitar ' + s.waktu + ' menit' : ''}`; $('#cat-isi').textContent = s.catatan || 'Belum ada catatan untuk slide ini.';
-  const per = l => BANK.filter(b => b.level === l).length; $('#kisi').textContent = `Bank soal: Level 1 = ${per(1)} butir, Level 2 = ${per(2)}, Level 3 = ${per(3)}${per(4) ? `, Pengayaan = ${per(4)}` : ''}. Total ${BANK.length} butir (soal bertipe gen menghasilkan angka baru setiap kali). Dari spreadsheet: ${SHEET_SOAL.latihan.length + SHEET_SOAL.penentu.length + SHEET_SOAL.ingat.length + SHEET_SOAL.juara.length} soal.`; isiRencana(); tabGuru(n); if (!dg.open) dg.showModal(); }
+  const per = l => BANK.filter(b => b.level === l).length; $('#kisi').textContent = `Bank soal: Level 1 = ${per(1)} butir, Level 2 = ${per(2)}, Level 3 = ${per(3)}${per(4) ? `, Pengayaan = ${per(4)}` : ''}. Total ${BANK.length} butir (soal bertipe gen menghasilkan angka baru setiap kali). Dari spreadsheet: ${SHEET_SOAL.latihan.length + SHEET_SOAL.penentu.length + SHEET_SOAL.ingat.length + SHEET_SOAL.juara.length} soal.`; isiRencana(); isiModel(); tabGuru(n); if (!dg.open) dg.showModal(); }
 [dm, dg].forEach(d => d.addEventListener('click', e => { if (e.target === d || e.target.closest('[data-x]')) d.close(); }));
+$('#mdl-isi').onclick = e => { const b = e.target.closest('[data-ke]'); if (b) { dg.close(); go(+b.dataset.ke); } };
 $('#mg').onclick = e => { const b = e.target.closest('[data-ke]'); if (b) { dm.close(); go(+b.dataset.ke); } };
 $$('[data-tab]', dg).forEach(b => b.onclick = () => tabGuru(b.dataset.tab));
 $('#o-kunci').onchange = e => document.body.classList.toggle('kunci', e.target.checked);

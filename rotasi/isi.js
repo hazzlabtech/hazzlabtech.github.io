@@ -9,7 +9,7 @@
    ===================================================================== */
 const CONFIG = {
   judul: 'Rotasi (Perputaran)', mapel: 'Matematika', kelas: 'IX', fase: 'D',
-  guru: 'Pak Hazz', sekolah: 'MTs An-Nawawi 01 Berjan', jenjang: 'mts',
+  guru: 'Pak Hazz', sekolah: 'MTs An-Nawawi 01 Berjan', jenjang: 'mts', model: 'discovery',
   id: 'rotasi', singkat: 'Rotasi', pertemuan: 2, jp: 2, menitJP: 35,
   tp: { TP1: 'Menentukan koordinat bayangan titik dan bangun datar hasil rotasi 90° dan 180° dengan pusat O(0, 0), searah maupun berlawanan arah jarum jam.', TP2: 'Menentukan bayangan hasil rotasi 270° dan menjelaskan sifat-sifat rotasi, termasuk bedanya dengan refleksi.', TP3: 'Menyelesaikan masalah yang berkaitan dengan rotasi, termasuk menentukan sudut putar dari titik dan bayangannya.' },
   kbc: { cinta: ['Cinta Allah Swt. dan Rasul-Nya', 'Cinta Ilmu'], dpl: ['Penalaran kritis', 'Kemandirian'],
